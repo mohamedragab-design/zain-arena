@@ -37,6 +37,7 @@
       var f = document.querySelector('footer');
       if (f) f.parentNode.insertBefore(s, f); else document.body.appendChild(s);
     }
+    s.style.position = 'relative'; s.style.zIndex = '1';
     var keep = s.getAttribute('data-l') === lang() ? s.querySelector('.be-count') : null;
     var count = keep ? keep.textContent : '';
     s.setAttribute('data-l', lang()); s.setAttribute('dir', rtl ? 'rtl' : 'ltr');
