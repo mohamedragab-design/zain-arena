@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /admin.html
 
 Sitemap: https://mohamedragab-design.github.io/zain-arena/sitemap.xml
