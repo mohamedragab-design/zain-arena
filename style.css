@@ -325,3 +325,10 @@ footer{background:rgba(31,47,74,.9)!important}
 .play-qr span{color:var(--mut);font-size:13px;line-height:1.6}
 @media(max-width:960px){.play-qr{justify-content:center}}
 @media(max-width:600px){.play-qr{display:none}}
+
+/* Articles section */
+a.art-card{text-decoration:none;color:inherit;display:block}
+.art-card h3{color:var(--txt)}
+.art-all{background:linear-gradient(160deg,var(--lime),var(--lime2))}
+.art-all h3,.art-all p{color:#04110a}
+#articles h2{font-size:clamp(30px,4.2vw,46px)}
