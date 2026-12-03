@@ -536,11 +536,23 @@ function renderNews(d){
   if(n.time_ago)c.appendChild(el('span','ntime',n.time_ago));
   list.appendChild(c)})}
 function fallback(id,txt){var b=document.getElementById(id);if(b)b.innerHTML='<p class="mload">'+txt+'</p>'}
+function fetchJSON(url,cb,fb){
+ var done=false;
+ function attempt(n){
+  var ctrl=('AbortController' in window)?new AbortController():null;
+  var t=setTimeout(function(){if(ctrl)ctrl.abort()},12000);
+  fetch(url+(url.indexOf('?')>-1?'&':'?')+'v='+(new Date().getTime()),{cache:'no-store',signal:ctrl?ctrl.signal:undefined})
+  .then(function(r){if(!r.ok)throw new Error('http');return r.json()})
+  .then(function(d){if(done)return;done=true;clearTimeout(t);try{cb(d)}catch(e){fb()}})
+  .catch(function(){clearTimeout(t);if(!done&&n<1){attempt(n+1)}else if(!done){done=true;fb()}})}
+ attempt(0)}
 function load(){
- fetch('data/matches.json',{cache:'no-store'}).then(function(r){return r.json()}).then(renderMatches).catch(function(){fallback('m-list','الماتشات متاحة لايف في التطبيق.')});
- fetch('data/news.json',{cache:'no-store'}).then(function(r){return r.json()}).then(renderNews).catch(function(){fallback('n-list','الأخبار متاحة في التطبيق.')})}
-load();setInterval(load,300000);
+ if(!('fetch' in window)){fallback('m-list','الماتشات متاحة لايف في التطبيق.');fallback('n-list','الأخبار متاحة في التطبيق.');return}
+ fetchJSON('data/matches.json',renderMatches,function(){fallback('m-list','الماتشات متاحة لايف في التطبيق.')});
+ fetchJSON('data/news.json',renderNews,function(){fallback('n-list','الأخبار متاحة في التطبيق.')})}
+try{load()}catch(e){fallback('m-list','الماتشات متاحة لايف في التطبيق.');fallback('n-list','الأخبار متاحة في التطبيق.')}
+setInterval(function(){try{load()}catch(e){}},300000);
 })();
 </script>
 </body>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       </html>
+</html>
