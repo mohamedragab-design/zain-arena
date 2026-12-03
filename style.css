@@ -377,3 +377,10 @@ a.art-card{text-decoration:none;color:inherit;display:block}
 .star figcaption small{display:block;font-size:10px;line-height:1.4;opacity:.7;word-break:break-word}
 .star figcaption small a{color:inherit;text-decoration:underline}
 .stars-note{font-size:11px;opacity:.65;margin-top:14px}
+
+.plus-benefits{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;max-width:1100px;margin:0 auto 34px}
+.pb{background:linear-gradient(160deg,#f2f7ff,#dbe8fa);color:#12243f;border-radius:18px;padding:16px 16px 14px;text-align:right;border:1px solid rgba(255,255,255,.7);box-shadow:0 12px 28px -18px rgba(0,0,0,.5)}
+.pb-ico{display:inline-flex;width:42px;height:42px;align-items:center;justify-content:center;border-radius:13px;background:#fff;font-size:22px;margin-bottom:8px;box-shadow:0 6px 14px -8px rgba(0,0,0,.4)}
+.pb h3{font-size:16px;font-weight:900;margin:0 0 4px;color:#12243f}
+.pb p{font-size:13.5px;line-height:1.6;margin:0;color:#34496b}
+.plus-note{text-align:center;font-size:12px;opacity:.7;margin:14px auto 0;max-width:640px}
