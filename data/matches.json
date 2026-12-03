@@ -1,33 +1,33 @@
 {
- "fetched_at": "2026-12-03T15:16:20.886525Z",
+ "fetched_at": "2026-12-03T16:07:32.715308Z",
  "today": {
   "date": "2026-12-03",
   "live": [
    {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "Al Shabab",
+    "home": "الشباب",
     "home_logo": "https://media.api-sports.io/football/teams/2940.png",
     "away": "الاتفاق",
     "away_logo": "https://media.api-sports.io/football/teams/2934.png",
     "time": "٤:٤٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٥'",
+    "minute": "٦٠'",
     "hs": 0,
     "as": 0
    },
    {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "Al Taawon",
+    "home": "التعاون",
     "home_logo": "https://media.api-sports.io/football/teams/2936.png",
-    "away": "Abha",
+    "away": "أبها",
     "away_logo": "https://media.api-sports.io/football/teams/2951.png",
     "time": "٤:٤٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٠'",
+    "minute": "٥٦'",
     "hs": 1,
     "as": 0
    },
@@ -41,18 +41,18 @@
     "time": "٥:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٢'",
+    "minute": "HT",
     "hs": 0,
-    "as": 0
+    "as": 1
    }
   ],
   "upcoming": [
    {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "Al-Hilal Saudi FC",
+    "home": "الهلال",
     "home_logo": "https://media.api-sports.io/football/teams/2932.png",
-    "away": "Al Diriyah",
+    "away": "الدرعية",
     "away_logo": "https://media.api-sports.io/football/teams/26738.png",
     "time": "٧:٣٠ م",
     "status": "scheduled",
@@ -78,9 +78,9 @@
    {
     "league": "الدوري الإنجليزي الممتاز",
     "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
-    "home": "Tottenham",
+    "home": "توتنهام",
     "home_logo": "https://media.api-sports.io/football/teams/47.png",
-    "away": "Fulham",
+    "away": "فولهام",
     "away_logo": "https://media.api-sports.io/football/teams/36.png",
     "time": "١٠:٠٠ م",
     "status": "scheduled",
