@@ -25,3 +25,42 @@ news=[{'title':n['title'],'snippet':(n.get('content') or '')[:220],'time_ago':n.
        'image':n.get('cover_url') or n.get('media_url')} for n in h['latest_news'][:12]]
 json.dump({'fetched_at':now,'news':news},open('data/news.json','w'),ensure_ascii=False,indent=1)
 print('synced', now)
+
+# --- bake static HTML into index.html so first paint needs no JS/fetch ---
+import re
+def esc(s):
+    return (str(s or '')).replace('&','&amp;').replace('<','&lt;').replace('>','&gt;').replace('"','&quot;')
+def mrow(m,live):
+    lg='<div class="lg">'+esc(m['league'])
+    if live: lg+=' <span class="mlive-tag">'+((str(m['minute'])+'\u2032 ') if m['minute'] else '')+'لايف</span>'
+    lg+='</div>'
+    ht='<div class="mteam home">'+('<img src="%s" alt="" loading="lazy">'%esc(m['home_logo']) if m.get('home_logo') else '')+'<span>'+esc(m['home'])+'</span></div>'
+    at='<div class="mteam away"><span>'+esc(m['away'])+'</span>'+('<img src="%s" alt="" loading="lazy">'%esc(m['away_logo']) if m.get('away_logo') else '')+'</div>'
+    if m['status']=='finished' or live:
+        hs=m['hs'] if m['hs'] is not None else 0
+        as_=m['as'] if m['as'] is not None else 0
+        small=(str(m['minute'])+'\u2032') if live and m['minute'] else ('لايف' if live else (m['status_label'] or 'انتهت'))
+        res='<div class="mres">%s - %s<small>%s</small></div>'%(hs,as_,esc(small))
+    else:
+        res='<div class="mres">%s<small>%s</small></div>'%(esc(m['time']),esc(m['status_label']))
+    return '<div class="mrow">'+lg+'<div class="mteams">'+ht+res+at+'</div></div>'
+live_html=''.join(mrow(m,True) for m in out['today']['live'])
+today_rows=out['today']['live']+out['today']['upcoming']+out['today']['finished']
+mlist=''.join(mrow(m,False) for m in today_rows) or '<p class="mload">مفيش ماتشات في اليوم ده.</p>'
+ncards=''
+for n in news[:9]:
+    img='<img src="%s" alt="" loading="lazy" onerror="this.remove()">'%esc(n['image']) if n.get('image') else ''
+    sn=n.get('snippet') or ''
+    if len(sn)>140: sn=sn[:140]+'...'
+    ncards+='<div class="ncard">'+img+'<h3>'+esc(n['title'])+'</h3>'+('<p>'+esc(sn)+'</p>' if sn else '')+('<span class="ntime">'+esc(n['time_ago'])+'</span>' if n.get('time_ago') else '')+'</div>'
+def bake(html,tag,content):
+    return re.sub(r'(<!--%s-->).*?(<!--/%s-->)'%(tag,tag), lambda mo: mo.group(1)+content+mo.group(2), html, flags=re.S)
+idx=open('index.html').read()
+if '<!--MLIST-->' in idx:
+    idx=bake(idx,'MLIVE',live_html)
+    idx=bake(idx,'MLIST',mlist)
+    idx=bake(idx,'NLIST',ncards)
+    open('index.html','w').write(idx)
+    print('baked static html into index.html')
+else:
+    print('bake markers missing in index.html, skipped')
