@@ -73,6 +73,8 @@
     </a>
     <nav class="links">
       <a href="#features">الأقسام</a>
+      <a href="#matches">المباريات</a>
+      <a href="#news">الأخبار</a>
       <a href="#showcase">لقطات</a>
       <a href="#contests">المسابقات</a>
       <a href="#plus">بلس</a>
@@ -152,6 +154,20 @@
 </div>
 
 <!-- KICK -->
+<section id="matches" class="section livesec">
+<div class="sec-head"><h2>المباريات <span class="grad">لايف</span></h2><p>ماتشات النهاردة وبكرة والنتايج أول بأول، من نفس مصدر بيانات التطبيق.</p></div>
+<div id="m-live"></div>
+<div class="mtabs"><button type="button" id="mt-t" class="mon">النهاردة</button><button type="button" id="mt-m">بكرة</button></div>
+<div id="m-list" class="mlist"><p class="mload">بنحمّل الماتشات...</p></div>
+<p class="mnote">النتايج بتتحدث كل ربع ساعة تقريبًا. النتيجة لحظة بلحظة وإشعارات الأهداف الفورية في التطبيق.</p>
+<div class="sec-cta"><a class="btn btn-lime magnetic" href="https://play.google.com/store/apps/details?id=com.zainarena.sports">تابع لايف في التطبيق</a></div>
+</section>
+<section id="news" class="section livesec">
+<div class="sec-head"><h2>آخر <span class="grad">الأخبار</span></h2><p>أحدث أخبار الكورة من نشرة ZAIN ARENA.</p></div>
+<div id="n-list" class="nlist"><p class="mload">بنحمّل الأخبار...</p></div>
+<p class="mnote">الأخبار الكاملة والريلز اليومية في التطبيق.</p>
+<div class="sec-cta"><a class="btn btn-lime magnetic" href="https://play.google.com/store/apps/details?id=com.zainarena.sports">اقرا كل الأخبار في التطبيق</a></div>
+</section>
 <section id="kick" class="kick">
   <div class="kick-pitch"><div class="kp-line kp-mid"></div><div class="kp-circle"></div><div class="kp-box"></div></div>
   <div class="goal"><div class="goal-net"></div></div>
@@ -454,5 +470,77 @@
 <script src="site.js"></script>
 <script src="backend.js"></script>
 <button id="to-top" aria-label="أعلى">↑</button>
+<style>
+.livesec .sec-head p{opacity:.85}
+.mtabs{display:flex;gap:10px;margin:14px 0}
+.mtabs button{background:#141b33;color:#e8ecf5;border:1px solid #2a3a5f;border-radius:999px;padding:8px 22px;font:inherit;font-weight:700;cursor:pointer}
+.mtabs button.mon{background:#c6ff3d;color:#0b1020;border-color:#c6ff3d}
+.mlist{display:flex;flex-direction:column;gap:10px;max-height:560px;overflow-y:auto;padding-left:6px}
+.mrow{background:#141b33;border:1px solid #223055;border-radius:14px;padding:10px 14px}
+.mrow .lg{font-size:13px;opacity:.75;margin-bottom:6px}
+.mteams{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.mteam{display:flex;align-items:center;gap:8px;flex:1;min-width:0}
+.mteam.away{justify-content:flex-end;text-align:left}
+.mteam img{width:26px;height:26px;object-fit:contain;flex:none}
+.mteam span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mres{min-width:86px;text-align:center;font-weight:800;color:#c6ff3d;flex:none}
+.mres small{display:block;font-weight:400;font-size:12px;color:#e8ecf5;opacity:.7}
+.mlive-tag{display:inline-block;background:#d21f3c;color:#fff;border-radius:8px;padding:1px 8px;font-size:12px;font-weight:800;margin-bottom:4px}
+#m-live{display:flex;flex-direction:column;gap:10px;margin-bottom:6px}
+#m-live .mrow{border-color:#d21f3c}
+.mnote{font-size:14px;opacity:.7;margin-top:12px}
+.mload{opacity:.7}
+.nlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.ncard{background:#141b33;border:1px solid #223055;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.ncard img{width:100%;height:120px;object-fit:cover;border-radius:10px;background:#0e1730}
+.ncard h3{margin:0;font-size:16px;line-height:1.6}
+.ncard p{margin:0;font-size:14px;opacity:.8;line-height:1.8}
+.ncard .ntime{font-size:12px;opacity:.6}
+</style>
+<script>
+(function(){
+var PLAY='https://play.google.com/store/apps/details?id=com.zainarena.sports';
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function mrow(m,live){
+ var r=el('div','mrow');
+ var lg=el('div','lg',m.league||'');r.appendChild(lg);
+ if(live){var t=el('span','mlive-tag',(m.minute?m.minute+'\u2032 ':'')+'لايف');lg.appendChild(document.createTextNode(' '));lg.appendChild(t)}
+ var w=el('div','mteams');
+ var ht=el('div','mteam home');if(m.home_logo){var i=new Image();i.src=m.home_logo;i.alt='';i.loading='lazy';ht.appendChild(i)}ht.appendChild(el('span',null,m.home));
+ var res=el('div','mres');
+ if(m.status==='finished'||live){res.appendChild(document.createTextNode((m.hs!=null?m.hs:0)+' - '+(m.as!=null?m.as:0)));res.appendChild(el('small',null,live?(m.minute?m.minute+'\u2032':'لايف'):(m.status_label||'انتهت')))}
+ else{res.appendChild(document.createTextNode(m.time||''));res.appendChild(el('small',null,m.status_label||''))}
+ var at=el('div','mteam away');at.appendChild(el('span',null,m.away));if(m.away_logo){var i2=new Image();i2.src=m.away_logo;i2.alt='';i2.loading='lazy';at.appendChild(i2)}
+ w.appendChild(ht);w.appendChild(res);w.appendChild(at);r.appendChild(w);
+ return r}
+function renderMatches(d){
+ var liveBox=document.getElementById('m-live');liveBox.innerHTML='';
+ (d.today.live||[]).forEach(function(m){liveBox.appendChild(mrow(m,true))});
+ var list=document.getElementById('m-list');
+ function show(day){
+  list.innerHTML='';
+  var rows=(d[day].upcoming||[]).concat(d[day].finished||[]);
+  if(!rows.length&&!(d[day].live||[]).length){list.appendChild(el('p','mload','مفيش ماتشات في اليوم ده.'));return}
+  (d[day].live||[]).concat(rows).forEach(function(m){list.appendChild(mrow(m,false))})}
+ var bt=document.getElementById('mt-t'),bm=document.getElementById('mt-m');
+ bt.onclick=function(){bt.className='mon';bm.className='';show('today')};
+ bm.onclick=function(){bm.className='mon';bt.className='';show('tomorrow')};
+ show('today')}
+function renderNews(d){
+ var list=document.getElementById('n-list');list.innerHTML='';
+ (d.news||[]).slice(0,9).forEach(function(n){
+  var c=el('div','ncard');
+  if(n.image){var i=new Image();i.src=n.image;i.alt='';i.loading='lazy';i.onerror=function(){i.remove()};c.appendChild(i)}
+  c.appendChild(el('h3',null,n.title));
+  if(n.snippet)c.appendChild(el('p',null,n.snippet.length>140?n.snippet.slice(0,140)+'...':n.snippet));
+  if(n.time_ago)c.appendChild(el('span','ntime',n.time_ago));
+  list.appendChild(c)})}
+function fallback(id,txt){var b=document.getElementById(id);if(b)b.innerHTML='<p class="mload">'+txt+'</p>'}
+function load(){
+ fetch('data/matches.json',{cache:'no-store'}).then(function(r){return r.json()}).then(renderMatches).catch(function(){fallback('m-list','الماتشات متاحة لايف في التطبيق.')});
+ fetch('data/news.json',{cache:'no-store'}).then(function(r){return r.json()}).then(renderNews).catch(function(){fallback('n-list','الأخبار متاحة في التطبيق.')})}
+load();setInterval(load,300000);
+})();
+</script>
 </body>
-</html>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       </html>
