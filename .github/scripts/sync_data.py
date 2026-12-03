@@ -7,11 +7,13 @@ def get(u):
     return json.load(urllib.request.urlopen(r,timeout=30))
 today=datetime.date.today().isoformat()
 tom=(datetime.date.today()+datetime.timedelta(days=1)).isoformat()
+TEAMS_AR={'Abha':'أبها','Al Diriyah':'الدرعية','Al Shabab':'الشباب','Al Taawon':'التعاون','Al-Hilal Saudi FC':'الهلال','Fulham':'فولهام','Tottenham':'توتنهام'}
+def tar(n): return TEAMS_AR.get(n,n)
 def day(dt):
     d=get(f'{H}/client/matches?date={dt}&tz={TZ}')['data']
     keep=lambda ms:[{'league':m['league']['name_ar'],'lg_logo':m['league']['logo_url'],
-      'home':m['home_team']['name_ar'],'home_logo':m['home_team']['logo_url'],
-      'away':m['away_team']['name_ar'],'away_logo':m['away_team']['logo_url'],
+      'home':tar(m['home_team']['name_ar']),'home_logo':m['home_team']['logo_url'],
+      'away':tar(m['away_team']['name_ar']),'away_logo':m['away_team']['logo_url'],
       'time':m['formatted_time'],'status':m['status'],'status_label':m['status_label'],
       'minute':m.get('live_minute'),'hs':m['home_score'],'as':m['away_score']} for m in ms]
     return {'date':dt,'live':keep(d.get('live_matches') or d.get('live') or []),
