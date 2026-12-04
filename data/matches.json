@@ -1,51 +1,8 @@
 {
- "fetched_at": "2026-12-04T21:34:48.216063Z",
+ "fetched_at": "2026-12-04T22:36:58.837390Z",
  "today": {
   "date": "2026-12-04",
-  "live": [
-   {
-    "league": "الدوري الإيطالي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
-    "home": "Bologna",
-    "home_logo": "https://media.api-sports.io/football/teams/500.png",
-    "away": "AS Roma",
-    "away_logo": "https://media.api-sports.io/football/teams/497.png",
-    "time": "٩:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٧'",
-    "hs": 1,
-    "as": 0
-   },
-   {
-    "league": "الدوري الفرنسي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/61.png",
-    "home": "Toulouse",
-    "home_logo": "https://media.api-sports.io/football/teams/96.png",
-    "away": "Paris Saint Germain",
-    "away_logo": "https://media.api-sports.io/football/teams/85.png",
-    "time": "٩:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٧'",
-    "hs": 0,
-    "as": 2
-   },
-   {
-    "league": "الدوري الإسباني",
-    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
-    "home": "Alaves",
-    "home_logo": "https://media.api-sports.io/football/teams/542.png",
-    "away": "Espanyol",
-    "away_logo": "https://media.api-sports.io/football/teams/540.png",
-    "time": "١٠:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٦٦'",
-    "hs": 1,
-    "as": 1
-   }
-  ],
+  "live": [],
   "upcoming": [],
   "finished": [
    {
@@ -159,6 +116,48 @@
     "minute": null,
     "hs": 1,
     "as": 0
+   },
+   {
+    "league": "الدوري الإيطالي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
+    "home": "Bologna",
+    "home_logo": "https://media.api-sports.io/football/teams/500.png",
+    "away": "AS Roma",
+    "away_logo": "https://media.api-sports.io/football/teams/497.png",
+    "time": "٩:٤٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 0
+   },
+   {
+    "league": "الدوري الفرنسي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/61.png",
+    "home": "Toulouse",
+    "home_logo": "https://media.api-sports.io/football/teams/96.png",
+    "away": "Paris Saint Germain",
+    "away_logo": "https://media.api-sports.io/football/teams/85.png",
+    "time": "٩:٤٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 2
+   },
+   {
+    "league": "الدوري الإسباني",
+    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
+    "home": "Alaves",
+    "home_logo": "https://media.api-sports.io/football/teams/542.png",
+    "away": "Espanyol",
+    "away_logo": "https://media.api-sports.io/football/teams/540.png",
+    "time": "١٠:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 2
    }
   ]
  },
