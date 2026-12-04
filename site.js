@@ -26,7 +26,7 @@
       var st=document.createElement('style');st.textContent=
         '.ad-slot{max-width:960px;margin:14px auto;padding:0 14px;position:relative;z-index:2}'+
         '.ad-ban{display:block;position:relative;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.15)}'+
-        '.ad-ban img{width:100%;display:block}'+
+        '.ad-ban img{width:100%;display:block;height:200px;object-fit:cover}'+'video.ad-ban{width:100%;display:block;border-radius:14px;height:200px;object-fit:cover;background:#000}'+'@media(min-width:700px){.ad-ban img,video.ad-ban{height:300px}}'+
         '.ad-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:44px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.8);pointer-events:none}'+
         '.ad-tag{display:block;font-size:11px;opacity:.55;margin-top:4px}'+
         '.news-toast{position:fixed;bottom:14px;left:14px;right:14px;max-width:520px;margin:0 auto;background:#22334f;color:#f4f7ff;border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:12px 14px;z-index:9999;box-shadow:0 10px 30px rgba(0,0,0,.4);font-size:14px}'+
