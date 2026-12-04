@@ -1,22 +1,8 @@
 {
- "fetched_at": "2026-12-04T16:38:42.467592Z",
+ "fetched_at": "2026-12-04T17:39:02.540491Z",
  "today": {
   "date": "2026-12-04",
   "live": [
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "الأهلي السعودي",
-    "home_logo": "https://media.api-sports.io/football/teams/2929.png",
-    "away": "الفيصلي",
-    "away_logo": "https://media.api-sports.io/football/teams/2930.png",
-    "time": "٥:١٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٣'",
-    "hs": 2,
-    "as": 0
-   },
    {
     "league": "كأس الكونفدرالية الأفريقية",
     "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
@@ -27,12 +13,10 @@
     "time": "٦:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٠'",
+    "minute": "٧٢'",
     "hs": 0,
     "as": 0
-   }
-  ],
-  "upcoming": [
+   },
    {
     "league": "الدوري التركي",
     "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
@@ -41,12 +25,14 @@
     "away": "Rizespor",
     "away_logo": "https://media.api-sports.io/football/teams/1007.png",
     "time": "٧:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
+    "hs": 2,
     "as": 0
-   },
+   }
+  ],
+  "upcoming": [
    {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
@@ -160,6 +146,20 @@
     "minute": null,
     "hs": 2,
     "as": 2
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
+    "home": "الأهلي السعودي",
+    "home_logo": "https://media.api-sports.io/football/teams/2929.png",
+    "away": "الفيصلي",
+    "away_logo": "https://media.api-sports.io/football/teams/2930.png",
+    "time": "٥:١٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 1
    }
   ]
  },
