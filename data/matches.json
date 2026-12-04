@@ -1,38 +1,8 @@
 {
- "fetched_at": "2026-12-04T14:28:17.508678Z",
+ "fetched_at": "2026-12-04T15:35:48.654012Z",
  "today": {
   "date": "2026-12-04",
   "live": [
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "نيوم",
-    "home_logo": "https://media.api-sports.io/football/teams/10513.png",
-    "away": "Al Kholood",
-    "away_logo": "https://media.api-sports.io/football/teams/10509.png",
-    "time": "٢:٤٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧٤'",
-    "hs": 1,
-    "as": 3
-   },
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "Al Khaleej Saihat",
-    "home_logo": "https://media.api-sports.io/football/teams/2928.png",
-    "away": "الاتحاد السعودي",
-    "away_logo": "https://media.api-sports.io/football/teams/2938.png",
-    "time": "٢:٥٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٦٠'",
-    "hs": 1,
-    "as": 1
-   }
-  ],
-  "upcoming": [
    {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
@@ -41,12 +11,14 @@
     "away": "الفيصلي",
     "away_logo": "https://media.api-sports.io/football/teams/2930.png",
     "time": "٥:١٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٤'",
     "hs": 0,
     "as": 0
-   },
+   }
+  ],
+  "upcoming": [
    {
     "league": "كأس الكونفدرالية الأفريقية",
     "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
@@ -160,7 +132,36 @@
     "as": 0
    }
   ],
-  "finished": []
+  "finished": [
+   {
+    "league": "دوري روشن السعودي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
+    "home": "نيوم",
+    "home_logo": "https://media.api-sports.io/football/teams/10513.png",
+    "away": "Al Kholood",
+    "away_logo": "https://media.api-sports.io/football/teams/10509.png",
+    "time": "٢:٤٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 3
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
+    "home": "Al Khaleej Saihat",
+    "home_logo": "https://media.api-sports.io/football/teams/2928.png",
+    "away": "الاتحاد السعودي",
+    "away_logo": "https://media.api-sports.io/football/teams/2938.png",
+    "time": "٢:٥٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 2
+   }
+  ]
  },
  "tomorrow": {
   "date": "2026-12-05",
