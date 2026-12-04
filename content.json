@@ -207,20 +207,7 @@
   }
  ],
  "news": [],
- "banners": [
-  {
-   "id": "btall",
-   "kind": "image",
-   "title": "اختبار ارتفاع",
-   "img": "assets/shot-home.png",
-   "vid": "",
-   "url": "https://play.google.com/apps/details?id=com.zainarena.sports",
-   "start": "",
-   "end": "",
-   "place": "top",
-   "active": true
-  }
- ],
+ "banners": [],
  "texts": {},
  "stats": {},
  "push": {}
