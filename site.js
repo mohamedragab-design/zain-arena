@@ -109,8 +109,8 @@
   if(t){window.addEventListener('scroll',function(){t.classList.toggle('show',scrollY>900)},{passive:true});t.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});}
 
   // ===== Web push opt-in (activates once the Supabase backend is live) =====
-  var PUSH_ENABLED=false; // flip to true after push_subscriptions table exists
-  var VAPID_PUBLIC='BJPrSJxNgJ-gwOVdt3STaqODHfLKkg0eWE84DxXjvW7QU6UWU4GRIx6z9wI2K43aOx8mdjT-ZXlrzMT1sl5P5HY';
+  var PUSH_ENABLED=true;
+  var VAPID_PUBLIC='BAQllUbEwVYWFkEQxyC4ttNdW7KDmrHglGj-FOufc1WNtI1iJqO8sWCTc6LwnIlmYsUfuqUBsgEegjIZm0RZCqM';
   var SB_URL='https://ggfszanqfmipjusvmyta.supabase.co';
   var SB_KEY='sb_publishable_e9vphZwluitGN0wxdQkEGQ_d9tN4Ikg';
   function b64toU8(s){var p='='.repeat((4-s.length%4)%4),b=atob((s+p).replace(/-/g,'+').replace(/_/g,'/')),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u;}
