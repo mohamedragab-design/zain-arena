@@ -1,5 +1,5 @@
 /* Admin PWA service worker: network-first shell with offline fallback. Scope: /admin/ */
-var CACHE='za-admin-v2';
+var CACHE='za-admin-v3';
 var SHELL=['./','./index.html','./admin.css','./admin.js','./manifest.webmanifest','/assets/logo.png'];
 self.addEventListener('install',function(e){self.skipWaiting();e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(SHELL)}))});
 self.addEventListener('activate',function(e){e.waitUntil(self.clients.claim())});
