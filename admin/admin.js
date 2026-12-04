@@ -38,7 +38,10 @@ function kick(){PW='';sessionStorage.removeItem('za_pw');location.reload()}
 $('save').onclick=function(){
   if(UP>0){PEND=true;msg('الملف لسه بيترفع — هيتحفظ لوحده أول ما يخلص ⏳');return;}
   msg('جاري الحفظ...');
-  api('save',{sha:SHA,content:C}).then(function(j){SHA=j.sha;msg('اتحفظ ✅ هيظهر على الموقع بعد دقيقة-دقيقتين.');notifyPush()}).catch(function(e){if(e.auth)return kick();msg(mapErr(e),'err')});};
+  api('save',{sha:SHA,content:C}).then(function(j){SHA=j.sha;
+    if(TAB==='banners'&&!C.banners.length)msg('اتحفظ، بس خد بالك: لسه مفيش بانر متضاف — البانر بيتضاف بزرار «إضافة البانر» ولازم توصلك رسالة «اتضاف» الأول','err');
+    else msg('اتحفظ ✅ هيظهر على الموقع بعد دقيقة-دقيقتين.');
+    notifyPush()}).catch(function(e){if(e.auth)return kick();msg(mapErr(e),'err')});};
 /* بعد الحفظ: لو فيه خبر جديد اتضاف، ابعت إشعار push لكل المشتركين (بيشتغل أول ما دالة الإرسال تتنصب على Supabase) */
 function notifyPush(){try{
   if(!C.news.length)return;
@@ -92,7 +95,7 @@ var PLACES=[{v:'top',t:'فوق (تحت الشريط)'},{v:'mid',t:'النص (ب�
 function render(){var h='';
  if(TAB==='news'){
   h+='<div class="card"><b>➕ خبر جديد</b><input id="ntitle" placeholder="عنوان الخبر"><textarea id="nbody" placeholder="نص الخبر"></textarea>'+
-   '<input id="nimg" placeholder="لينك صورة (اختياري)"><input id="nfile" type="file" accept="image/*">'+
+   '<input id="nimg" placeholder="لينك صورة (اختياري)"><input id="nfile" type="file" accept="image/*,.heic,.heif">'+
    '<input id="nsrc" placeholder="لينك المصدر (اختياري)"><select id="ncat">'+CATS.map(function(o){return '<option value="'+o.v+'">'+o.t+'</option>'}).join('')+'</select>'+
    '<button id="nadd" class="primary">إضافة الخبر</button><small class="muted">الأخبار اللي هنا بتغطي على الأخبار الأوتوماتيك في الموقع. امسحها كلها لو عايز ترجع الأوتوماتيك.</small></div>';
   if(!C.news.length)h+='<p class="muted">مفيش أخبار يدوية — الموقع شغال بالنشرة الأوتوماتيك دلوقتي.</p>';
@@ -106,7 +109,7 @@ function render(){var h='';
   h+='<div class="card"><b>➕ بانر جديد</b> <span class="chip">'+C.banners.length+' / 10</span>'+
    '<select id="bkind"><option value="image">صورة</option><option value="video">فيديو (لينك يوتيوب/انستا)</option><option value="video_file">فيديو مرفوع (mp4 من موبايلك)</option></select>'+
    '<input id="btitle" placeholder="اسم العميل / عنوان البانر">'+
-   '<input id="bimg" placeholder="لينك صورة البانر"><input id="bfile" type="file" accept="image/*"><small class="muted">ارفع صورة من موبايلك أو حط لينك جاهز.</small>'+
+   '<input id="bimg" placeholder="لينك صورة البانر"><input id="bfile" type="file" accept="image/*,.heic,.heif"><small class="muted">ارفع صورة من موبايلك أو حط لينك جاهز.</small>'+
    '<input id="bvid" placeholder="لينك الفيديو (لو النوع لينك فيديو)">'+
    '<input id="bvidfile" type="file" accept="video/mp4"><small class="muted">الفيديو المرفوع: mp4 لحد ١٢ ميجا.</small>'+
    '<input id="burl" placeholder="لينك العميل (اللي يفتح لما حد يدوس)">'+
@@ -168,17 +171,48 @@ function loadStats(){var box=$('stats-box');if(!box)return;
 $('view').addEventListener('input',function(e){var t=e.target;if(t.dataset.p)setp(t.dataset.p,t.value)});
 $('view').addEventListener('change',function(e){var t=e.target;if(t.dataset.c)setp(t.dataset.c,t.checked);else if(t.dataset.p&&t.tagName==='SELECT')setp(t.dataset.p,t.value)});
 
+function shrinkImage(file,cb,fallback){
+  try{
+    var url=URL.createObjectURL(file),img=new Image();
+    img.onload=function(){
+      try{
+        var w=img.naturalWidth,h=img.naturalHeight;
+        if(!w||!h){URL.revokeObjectURL(url);return fallback()}
+        var max=1920;
+        if(Math.max(w,h)>max){var r=max/Math.max(w,h);w=Math.round(w*r);h=Math.round(h*r)}
+        var cv=document.createElement('canvas');cv.width=w;cv.height=h;
+        cv.getContext('2d').drawImage(img,0,0,w,h);
+        URL.revokeObjectURL(url);
+        cv.toBlob(function(b){
+          if(!b||b.size>=file.size)return cb(file);
+          cb(new File([b],file.name.replace(/\.[a-z0-9]+$/i,'')+'.jpg',{type:'image/jpeg'}));
+        },'image/jpeg',0.85);
+      }catch(e){try{URL.revokeObjectURL(url)}catch(_){}fallback()}
+    };
+    img.onerror=function(){try{URL.revokeObjectURL(url)}catch(_){}fallback()};
+    img.src=url;
+  }catch(e){fallback()}
+}
 function uploadAsset(file,prefix,maxMB,cb,errcb){
-  if(file.size>maxMB*1e6)return errcb('الملف كبير (أقصى '+maxMB+' ميجا)');
+  if(file.size>maxMB*1e6)return errcb('الملف كبير: '+(file.size/1e6).toFixed(1)+' ميجا (الحد '+maxMB+' ميجا)');
   UP++;
-  var ext=(file.name.match(/\.[a-z0-9]+$/i)||['.bin'])[0].toLowerCase();
-  var name='assets/'+prefix+'-'+Date.now()+ext,rd=new FileReader();
-  msg('جاري الرفع...');
   var done=function(){UP--;if(UP===0&&PEND){PEND=false;$('save').click();}};
-  rd.onload=function(){var s=rd.result.split(',')[1];
-    api('upload',{path:name,b64:s}).then(function(){cb(name);done()}).catch(function(x){errcb(mapErr(x));done()});};
-  rd.onerror=function(){errcb('مش قادر أقرأ الملف');done()};
-  rd.readAsDataURL(file);}
+  var readAndSend=function(f){
+    var ext=(f.name.match(/\.[a-z0-9]+$/i)||['.jpg'])[0].toLowerCase();
+    var name='assets/'+prefix+'-'+Date.now()+ext,rd=new FileReader();
+    msg('جاري الرفع...');
+    rd.onload=function(){var s=rd.result.split(',')[1];
+      api('upload',{path:name,b64:s}).then(function(){cb(name);done()}).catch(function(x){errcb(mapErr(x));done()});};
+    rd.onerror=function(){
+      var em=(rd.error&&(rd.error.message||rd.error.name))||'سبب غير معروف';
+      errcb('مش قادر أقرأ الملف "'+f.name+'" ('+(f.type||'نوع غير معروف')+'، '+(f.size/1e6).toFixed(1)+' ميجا): '+em+' — جرب تعمل للصورة سكرين شوت وارفع السكرين');
+      done()};
+    rd.readAsDataURL(f);
+  };
+  var isImg=/^image\//i.test(file.type)||/\.(jpe?g|png|webp|heic|heif)$/i.test(file.name);
+  if(isImg&&!/gif|svg/i.test(file.type)){msg('جاري تجهيز الصورة...');shrinkImage(file,readAndSend,function(){readAndSend(file)});}
+  else readAndSend(file);
+}
 
 $('view').addEventListener('click',function(e){
  var b=e.target.closest('[data-a],#nadd,#badd,#vadd,#pw-go');if(!b)return;
@@ -193,11 +227,15 @@ $('view').addEventListener('click',function(e){
  if(b.id==='nadd'){var t=$('ntitle').value.trim();if(!t)return msg('اكتب عنوان الخبر','err');
    var n={title:t,body:$('nbody').value.trim(),img:$('nimg').value.trim(),src:$('nsrc').value.trim(),cat:$('ncat').value,ts:new Date().toISOString()};
    var f=$('nfile').files[0];
-   if(f){uploadAsset(f,'newsimg',5,function(name){n.img=name;C.news.unshift(n);render();msg('اترفعت الصورة. دوس حفظ ونشر.')},function(x){msg(x,'err')});}
+   if(f){uploadAsset(f,'newsimg',20,function(name){n.img=name;C.news.unshift(n);render();msg('اترفعت الصورة. دوس حفظ ونشر.')},function(x){msg(x,'err')});}
    else{C.news.unshift(n);render();msg('اتضاف. دوس حفظ ونشر.')}return;}
 
  if(b.id==='badd'){if(C.banners.length>=10)return msg('وصلت الحد الأقصى (10 بانرات). امسح واحد الأول.','err');
    var kind=$('bkind').value,bt=$('btitle').value.trim(),bu=$('burl').value.trim(),bv=$('bvid').value.trim();
+   if(bu){var bu0=bu;
+     if(bu.indexOf('/')===0)bu='https://play.google.com'+bu;
+     else if(!/^https?:\/\//i.test(bu))bu='https://'+bu;
+     if(bu!==bu0)msg('كمّلت اللينك لـ: '+bu);}
    if(kind==='video'&&!bv)return msg('حط لينك الفيديو','err');
    if(kind==='video_file'&&!$('bvidfile').files[0])return msg('اختار ملف الفيديو من موبايلك','err');
    if(kind==='image'&&!$('bimg').value.trim()&&!$('bfile').files[0])return msg('حط صورة البانر (رفع أو لينك)','err');
@@ -206,7 +244,7 @@ $('view').addEventListener('click',function(e){
    var done=function(){C.banners.push(nb);render();msg('اتضاف. دوس حفظ ونشر.')};
    if(kind==='video_file'){uploadAsset($('bvidfile').files[0],'bannervid',12,function(name){nb.vid=name;if(!nb.url)nb.url='';done()},function(x){msg(x,'err')});return;}
    var bf=$('bfile').files[0];
-   if(bf){uploadAsset(bf,'banner',5,function(name){nb.img=name;done()},function(x){msg(x,'err')});}
+   if(bf){uploadAsset(bf,'banner',20,function(name){nb.img=name;done()},function(x){msg(x,'err')});}
    else{done()}return;}
 
  if(b.id==='vadd'){var vf=$('vfile').files[0],vt=$('vtitle').value.trim()||'فيديو جديد';if(!vf)return msg('اختار ملف فيديو','err');
