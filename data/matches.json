@@ -1,36 +1,8 @@
 {
- "fetched_at": "2026-12-04T20:42:32.790626Z",
+ "fetched_at": "2026-12-04T21:34:48.216063Z",
  "today": {
   "date": "2026-12-04",
   "live": [
-   {
-    "league": "دوري أبطال أفريقيا",
-    "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
-    "home": "مولودية الجزائر",
-    "home_logo": "https://media.api-sports.io/football/teams/906.png",
-    "away": "الزمالك",
-    "away_logo": "https://media.api-sports.io/football/teams/1040.png",
-    "time": "٩:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٦'",
-    "hs": 0,
-    "as": 1
-   },
-   {
-    "league": "الدوري الألماني",
-    "lg_logo": "https://media.api-sports.io/football/leagues/78.png",
-    "home": "Bayern München",
-    "home_logo": "https://media.api-sports.io/football/teams/157.png",
-    "away": "SC Paderborn 07",
-    "away_logo": "https://media.api-sports.io/football/teams/185.png",
-    "time": "٩:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٤٥'",
-    "hs": 1,
-    "as": 0
-   },
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -41,8 +13,8 @@
     "time": "٩:٤٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٩'",
-    "hs": 0,
+    "minute": "٨٧'",
+    "hs": 1,
     "as": 0
    },
    {
@@ -55,9 +27,9 @@
     "time": "٩:٤٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٠'",
+    "minute": "٨٧'",
     "hs": 0,
-    "as": 1
+    "as": 2
    },
    {
     "league": "الدوري الإسباني",
@@ -69,9 +41,9 @@
     "time": "١٠:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "LIVE",
+    "minute": "٦٦'",
     "hs": 1,
-    "as": 0
+    "as": 1
    }
   ],
   "upcoming": [],
@@ -154,6 +126,34 @@
     "away": "Al-Qadisiyah FC",
     "away_logo": "https://media.api-sports.io/football/teams/2933.png",
     "time": "٧:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 0
+   },
+   {
+    "league": "دوري أبطال أفريقيا",
+    "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
+    "home": "مولودية الجزائر",
+    "home_logo": "https://media.api-sports.io/football/teams/906.png",
+    "away": "الزمالك",
+    "away_logo": "https://media.api-sports.io/football/teams/1040.png",
+    "time": "٩:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 1
+   },
+   {
+    "league": "الدوري الألماني",
+    "lg_logo": "https://media.api-sports.io/football/leagues/78.png",
+    "home": "Bayern München",
+    "home_logo": "https://media.api-sports.io/football/teams/157.png",
+    "away": "SC Paderborn 07",
+    "away_logo": "https://media.api-sports.io/football/teams/185.png",
+    "time": "٩:٣٠ م",
     "status": "finished",
     "status_label": "انتهت",
     "minute": null,
