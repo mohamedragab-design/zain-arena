@@ -1,7 +1,7 @@
 /* ZAIN ARENA control panel (PWA) — edits content.json through the admin-api function.
    No GitHub token anywhere in this page: the token lives server-side only. */
 var FN='https://ggfszanqfmipjusvmyta.supabase.co/functions/v1/admin-api';
-var PW='',C=null,SHA='',TAB='news';
+var PW='',C=null,SHA='',TAB='news',UP=0,PEND=false;
 
 function $(i){return document.getElementById(i)}
 function msg(t,k){var m=$('msg');m.textContent=t;m.className=k||'ok';clearTimeout(m._t);if(k!=='err')m._t=setTimeout(function(){m.className=''},5000)}
@@ -35,7 +35,9 @@ function load(){return api('load').then(function(j){SHA=j.sha;C=j.content;
   C.news=C.news||[];C.banners=C.banners||[];C.texts=C.texts||{};C.stats=C.stats||{};C.push=C.push||{};C.videos=C.videos||[];C.plans=C.plans||[];C.faq=C.faq||[];C.links=C.links||{app:[],me:[]};C.links.app=C.links.app||[];C.links.me=C.links.me||[];});}
 function start(){msg('جاري التحميل...');load().then(function(){$('login').classList.add('hide');$('app').classList.remove('hide');msg('');render()}).catch(function(e){PW='';sessionStorage.removeItem('za_pw');msg(mapErr(e),'err')})}
 function kick(){PW='';sessionStorage.removeItem('za_pw');location.reload()}
-$('save').onclick=function(){msg('جاري الحفظ...');
+$('save').onclick=function(){
+  if(UP>0){PEND=true;msg('الملف لسه بيترفع — هيتحفظ لوحده أول ما يخلص ⏳');return;}
+  msg('جاري الحفظ...');
   api('save',{sha:SHA,content:C}).then(function(j){SHA=j.sha;msg('اتحفظ ✅ هيظهر على الموقع بعد دقيقة-دقيقتين.');notifyPush()}).catch(function(e){if(e.auth)return kick();msg(mapErr(e),'err')});};
 /* بعد الحفظ: لو فيه خبر جديد اتضاف، ابعت إشعار push لكل المشتركين (بيشتغل أول ما دالة الإرسال تتنصب على Supabase) */
 function notifyPush(){try{
@@ -168,12 +170,14 @@ $('view').addEventListener('change',function(e){var t=e.target;if(t.dataset.c)se
 
 function uploadAsset(file,prefix,maxMB,cb,errcb){
   if(file.size>maxMB*1e6)return errcb('الملف كبير (أقصى '+maxMB+' ميجا)');
+  UP++;
   var ext=(file.name.match(/\.[a-z0-9]+$/i)||['.bin'])[0].toLowerCase();
   var name='assets/'+prefix+'-'+Date.now()+ext,rd=new FileReader();
   msg('جاري الرفع...');
+  var done=function(){UP--;if(UP===0&&PEND){PEND=false;$('save').click();}};
   rd.onload=function(){var s=rd.result.split(',')[1];
-    api('upload',{path:name,b64:s}).then(function(){cb(name)}).catch(function(x){errcb(mapErr(x))});};
-  rd.onerror=function(){errcb('مش قادر أقرأ الملف')};
+    api('upload',{path:name,b64:s}).then(function(){cb(name);done()}).catch(function(x){errcb(mapErr(x));done()});};
+  rd.onerror=function(){errcb('مش قادر أقرأ الملف');done()};
   rd.readAsDataURL(file);}
 
 $('view').addEventListener('click',function(e){
