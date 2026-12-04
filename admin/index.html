@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src https:; connect-src 'self' https://api.github.com https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src https:; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#16233a">
@@ -19,19 +19,16 @@
   <div class="login-card">
     <img src="/assets/logo.png" alt="ZAIN ARENA" class="logo">
     <h1>تحكم زين أرينا</h1>
-    <p class="muted" id="login-sub">سجل دخولك عشان تعدل على الموقع</p>
+    <p class="muted" id="login-sub">لحظة واحدة...</p>
     <div id="setup-fields" class="hide">
-      <input id="su-user" placeholder="اسم المستخدم" autocomplete="username">
-      <input id="su-pass" type="password" placeholder="الباسورد" autocomplete="new-password">
+      <input id="su-pass" type="password" placeholder="الباسورد (٦ حروف على الأقل)" autocomplete="new-password">
       <input id="su-pass2" type="password" placeholder="تأكيد الباسورد" autocomplete="new-password">
-      <input id="su-tok" type="password" placeholder="توكن جيت هوب (github_pat_...)" autocomplete="off">
-      <small class="muted">التوكن بيتحفظ على جهازك بس، ومش بيتبعت لأي حد غير GitHub.</small>
-      <button id="su-go" class="primary">إنشاء ودخول</button>
+      <input id="su-boot" type="password" placeholder="كود الإعداد" autocomplete="off">
+      <small class="muted">كود الإعداد بيتكتب مرة واحدة بس — هيوصلك من اللي جهّزلك اللوحة.</small>
+      <button id="su-go" class="primary">إنشاء الباسورد ودخول</button>
     </div>
     <div id="login-fields" class="hide">
-      <input id="li-user" placeholder="اسم المستخدم" autocomplete="username">
       <input id="li-pass" type="password" placeholder="الباسورد" autocomplete="current-password">
-      <input id="li-tok" type="password" placeholder="توكن جيت هوب" autocomplete="off" class="hide">
       <button id="li-go" class="primary">دخول</button>
     </div>
   </div>
@@ -41,6 +38,7 @@
   <header class="topbar">
     <img src="/assets/logo.png" alt="" class="logo-sm">
     <b>تحكم زين أرينا</b>
+    <button id="pwbtn" class="ghost" title="تغيير الباسورد">🔑</button>
     <button id="out" class="ghost">خروج</button>
   </header>
   <main id="view"></main>
