@@ -1,22 +1,8 @@
 {
- "fetched_at": "2026-12-04T17:39:02.540491Z",
+ "fetched_at": "2026-12-04T18:38:12.845810Z",
  "today": {
   "date": "2026-12-04",
   "live": [
-   {
-    "league": "كأس الكونفدرالية الأفريقية",
-    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
-    "home": "Durban City",
-    "home_logo": "https://media.api-sports.io/football/teams/24757.png",
-    "away": "Azam",
-    "away_logo": "https://media.api-sports.io/football/teams/8057.png",
-    "time": "٦:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧٢'",
-    "hs": 0,
-    "as": 0
-   },
    {
     "league": "الدوري التركي",
     "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
@@ -27,12 +13,10 @@
     "time": "٧:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٠'",
-    "hs": 2,
-    "as": 0
-   }
-  ],
-  "upcoming": [
+    "minute": "٧٠'",
+    "hs": 3,
+    "as": 1
+   },
    {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
@@ -41,12 +25,14 @@
     "away": "Al-Qadisiyah FC",
     "away_logo": "https://media.api-sports.io/football/teams/2933.png",
     "time": "٧:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
     "hs": 0,
     "as": 0
-   },
+   }
+  ],
+  "upcoming": [
    {
     "league": "دوري أبطال أفريقيا",
     "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
@@ -159,6 +145,20 @@
     "status_label": "انتهت",
     "minute": null,
     "hs": 2,
+    "as": 1
+   },
+   {
+    "league": "كأس الكونفدرالية الأفريقية",
+    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
+    "home": "Durban City",
+    "home_logo": "https://media.api-sports.io/football/teams/24757.png",
+    "away": "Azam",
+    "away_logo": "https://media.api-sports.io/football/teams/8057.png",
+    "time": "٦:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
     "as": 1
    }
   ]
