@@ -207,32 +207,7 @@
   }
  ],
  "news": [],
- "banners": [
-  {
-   "id": "be2e1",
-   "kind": "image",
-   "title": "بانر تجريبي E2E",
-   "img": "assets/bannertest-1796415476194.jpg",
-   "vid": "",
-   "url": "https://play.google.com/apps/details?id=com.zainarena.sports",
-   "start": "",
-   "end": "",
-   "place": "top",
-   "active": true
-  },
-  {
-   "id": "be2e2",
-   "kind": "image",
-   "title": "بانر تجريبي E2E كبير",
-   "img": "assets/bannertest-1796415499348.jpg",
-   "vid": "",
-   "url": "/apps/details?id=com.zainarena.sports",
-   "start": "",
-   "end": "",
-   "place": "top",
-   "active": true
-  }
- ],
+ "banners": [],
  "texts": {},
  "stats": {},
  "push": {}
