@@ -233,7 +233,9 @@ $('view').addEventListener('click',function(e){
  if(b.id==='badd'){if(C.banners.length>=10)return msg('وصلت الحد الأقصى (10 بانرات). امسح واحد الأول.','err');
    var kind=$('bkind').value,bt=$('btitle').value.trim(),bu=$('burl').value.trim(),bv=$('bvid').value.trim();
    if(bu){var bu0=bu;
-     if(bu.indexOf('/')===0)bu='https://play.google.com'+bu;
+     if(/^\/store\/apps\//i.test(bu))bu='https://play.google.com'+bu;
+     else if(/^\/apps\//i.test(bu))bu='https://play.google.com/store'+bu;
+     else if(bu.indexOf('/')===0)msg('اللينك ناقص ومش واضح وجهته — اكتب اللينك كامل يبدأ بـ https://','err');
      else if(!/^https?:\/\//i.test(bu))bu='https://'+bu;
      if(bu!==bu0)msg('كمّلت اللينك لـ: '+bu);}
    if(kind==='video'&&!bv)return msg('حط لينك الفيديو','err');
