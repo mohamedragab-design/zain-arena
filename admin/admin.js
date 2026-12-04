@@ -8,6 +8,7 @@ function msg(t,k){var m=$('msg');m.textContent=t;m.className=k||'ok';clearTimeou
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function hdr(){return {'Authorization':'Bearer '+TOK,'Accept':'application/vnd.github+json'}}
 function b64(s){return btoa(unescape(encodeURIComponent(s)))}
+function fmtTs(ts){if(ts==null||ts==='')return'';var d=new Date(isNaN(Number(ts))?ts:Number(ts));if(isNaN(d))return'';try{return d.toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'})+' - '+d.toLocaleTimeString('ar-EG',{hour:'numeric',minute:'2-digit'})}catch(e){return d.toISOString().slice(0,10)}}
 function sha256(s){return crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')})}
 
 /* ---------- load / save ---------- */
@@ -76,7 +77,7 @@ function render(){var h='';
    '<button id="nadd" class="primary">إضافة الخبر</button><small class="muted">الأخبار اللي هنا بتغطي على الأخبار الأوتوماتيك في الموقع. امسحها كلها لو عايز ترجع الأوتوماتيك.</small></div>';
   if(!C.news.length)h+='<p class="muted">مفيش أخبار يدوية — الموقع شغال بالنشرة الأوتوماتيك دلوقتي.</p>';
   C.news.forEach(function(n,i){h+='<div class="card">'+(n.img?'<img class="thumb" src="'+esc(n.img)+'">':'')+
-    '<span class="chip">'+esc(n.cat||'عام')+'</span> <small class="muted">'+esc(n.ts||'')+'</small>'+
+    '<span class="chip">'+esc(n.cat||'عام')+'</span> <small class="muted">'+esc(fmtTs(n.ts))+'</small>'+
     inp('news.'+i+'.title',n.title,'العنوان')+inp('news.'+i+'.body',n.body,'النص',1)+inp('news.'+i+'.img',n.img,'لينك الصورة')+inp('news.'+i+'.src',n.src,'لينك المصدر')+
     sel('news.'+i+'.cat',n.cat||'عام',CATS)+
     '<div class="row"><span class="s"><button class="g mini" data-a="upn" data-i="'+i+'">↑</button> <button class="g mini" data-a="dnn" data-i="'+i+'">↓</button></span><span class="s"><button class="danger mini" data-a="deln" data-i="'+i+'">حذف الخبر</button></span></div></div>';});}
