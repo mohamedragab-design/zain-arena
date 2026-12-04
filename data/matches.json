@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T13:03:50.350200Z",
+ "fetched_at": "2026-12-04T14:28:17.508678Z",
  "today": {
   "date": "2026-12-04",
   "live": [
@@ -13,9 +13,9 @@
     "time": "٢:٤٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٠'",
-    "hs": 0,
-    "as": 0
+    "minute": "٧٤'",
+    "hs": 1,
+    "as": 3
    },
    {
     "league": "دوري روشن السعودي",
@@ -27,9 +27,9 @@
     "time": "٢:٥٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤'",
-    "hs": 0,
-    "as": 0
+    "minute": "٦٠'",
+    "hs": 1,
+    "as": 1
    }
   ],
   "upcoming": [
