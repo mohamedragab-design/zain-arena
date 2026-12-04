@@ -219,6 +219,18 @@
    "end": "",
    "place": "top",
    "active": true
+  },
+  {
+   "id": "be2e2",
+   "kind": "image",
+   "title": "بانر تجريبي E2E كبير",
+   "img": "assets/bannertest-1796415499348.jpg",
+   "vid": "",
+   "url": "/apps/details?id=com.zainarena.sports",
+   "start": "",
+   "end": "",
+   "place": "top",
+   "active": true
   }
  ],
  "texts": {},
