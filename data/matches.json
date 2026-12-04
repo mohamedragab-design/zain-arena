@@ -1,97 +1,6 @@
 {
- "fetched_at": "2026-12-03T23:54:54.010772Z",
+ "fetched_at": "2026-12-04T01:56:28.654148Z",
  "today": {
-  "date": "2026-12-03",
-  "live": [],
-  "upcoming": [],
-  "finished": [
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "الشباب",
-    "home_logo": "https://media.api-sports.io/football/teams/2940.png",
-    "away": "الاتفاق",
-    "away_logo": "https://media.api-sports.io/football/teams/2934.png",
-    "time": "٤:٤٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 1,
-    "as": 0
-   },
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "التعاون",
-    "home_logo": "https://media.api-sports.io/football/teams/2936.png",
-    "away": "أبها",
-    "away_logo": "https://media.api-sports.io/football/teams/2951.png",
-    "time": "٤:٤٥ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 2,
-    "as": 1
-   },
-   {
-    "league": "كأس الرابطة المصرية",
-    "lg_logo": "https://media.api-sports.io/football/leagues/895.png",
-    "home": "بترول أسيوط",
-    "home_logo": "https://media.api-sports.io/football/teams/18021.png",
-    "away": "المقاولون العرب",
-    "away_logo": "https://media.api-sports.io/football/teams/1575.png",
-    "time": "٥:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 0,
-    "as": 2
-   },
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "الهلال",
-    "home_logo": "https://media.api-sports.io/football/teams/2932.png",
-    "away": "الدرعية",
-    "away_logo": "https://media.api-sports.io/football/teams/26738.png",
-    "time": "٧:٣٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 3,
-    "as": 0
-   },
-   {
-    "league": "كأس الرابطة المصرية",
-    "lg_logo": "https://media.api-sports.io/football/leagues/895.png",
-    "home": "طلائع الجيش",
-    "home_logo": "https://media.api-sports.io/football/teams/1039.png",
-    "away": "الاتحاد السكندري",
-    "away_logo": "https://media.api-sports.io/football/teams/1572.png",
-    "time": "٨:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 1,
-    "as": 1
-   },
-   {
-    "league": "الدوري الإنجليزي الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
-    "home": "توتنهام",
-    "home_logo": "https://media.api-sports.io/football/teams/47.png",
-    "away": "فولهام",
-    "away_logo": "https://media.api-sports.io/football/teams/36.png",
-    "time": "١٠:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 1,
-    "as": 1
-   }
-  ]
- },
- "tomorrow": {
   "date": "2026-12-04",
   "live": [],
   "upcoming": [
@@ -264,6 +173,12 @@
     "as": 0
    }
   ],
+  "finished": []
+ },
+ "tomorrow": {
+  "date": "2026-12-05",
+  "live": [],
+  "upcoming": [],
   "finished": []
  }
 }
