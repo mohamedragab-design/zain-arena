@@ -1,26 +1,42 @@
-/* ZAIN ARENA control panel (PWA) — edits content.json in the repo via GitHub Contents API */
-var REPO='mohamedragab-design/zain-arena';
-var API='https://api.github.com/repos/'+REPO+'/contents/';
-var TOK='',C=null,SHA='',TAB='news';
+/* ZAIN ARENA control panel (PWA) — edits content.json through the admin-api function.
+   No GitHub token anywhere in this page: the token lives server-side only. */
+var FN='https://ggfszanqfmipjusvmyta.supabase.co/functions/v1/admin-api';
+var PW='',C=null,SHA='',TAB='news';
 
 function $(i){return document.getElementById(i)}
 function msg(t,k){var m=$('msg');m.textContent=t;m.className=k||'ok';clearTimeout(m._t);if(k!=='err')m._t=setTimeout(function(){m.className=''},5000)}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function hdr(){return {'Authorization':'Bearer '+TOK,'Accept':'application/vnd.github+json'}}
-function b64(s){return btoa(unescape(encodeURIComponent(s)))}
 function fmtTs(ts){if(ts==null||ts==='')return'';var d=new Date(isNaN(Number(ts))?ts:Number(ts));if(isNaN(d))return'';try{return d.toLocaleDateString('ar-EG',{day:'numeric',month:'long',year:'numeric'})+' - '+d.toLocaleTimeString('ar-EG',{hour:'numeric',minute:'2-digit'})}catch(e){return d.toISOString().slice(0,10)}}
-function sha256(s){return crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)).then(function(b){return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')})}
+
+/* ---------- server calls ---------- */
+function api(action,extra){
+  var body={action:action,password:PW};
+  if(extra)for(var k in extra)body[k]=extra[k];
+  return fetch(FN,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){
+    return r.json().catch(function(){return {error:'bad reply'}}).then(function(j){
+      if(r.status===401){var e=new Error('auth');e.auth=true;throw e}
+      if(!r.ok)throw new Error(j.error||('خطأ '+r.status));
+      return j;
+    });
+  });
+}
+function mapErr(e){
+  if(e.auth)return 'الباسورد غلط';
+  if(e.message==='bad bootstrap')return 'كود الإعداد غلط';
+  if(e.message==='already set')return 'الباسورد اتعمل قبل كده — سجل دخولك من فورم الدخول';
+  if(e.message==='password too short')return 'الباسورد لازم ٦ حروف على الأقل';
+  if(e.message==='db'||e.message==='server not configured')return 'مشكلة في السيرفر — جرب تاني بعد شوية';
+  if(String(e.message||'').indexOf('github')===0)return 'مشكلة في حفظ الملفات على المستودع ('+e.message+')';
+  return 'حصل خطأ: '+(e.message||'غير معروف');
+}
 
 /* ---------- load / save ---------- */
-function load(){return fetch(API+'content.json?ref=main&t='+Date.now(),{headers:hdr()}).then(function(r){
-  if(!r.ok)throw new Error(r.status===401||r.status===403?'التوكن مش صالح أو مالوش صلاحية':'مش قادر أقرأ الملف ('+r.status+')');
-  return r.json()}).then(function(j){SHA=j.sha;C=JSON.parse(decodeURIComponent(escape(atob(j.content.replace(/\n/g,'')))));
+function load(){return api('load').then(function(j){SHA=j.sha;C=j.content;
   C.news=C.news||[];C.banners=C.banners||[];C.texts=C.texts||{};C.stats=C.stats||{};C.push=C.push||{};C.videos=C.videos||[];C.plans=C.plans||[];C.faq=C.faq||[];C.links=C.links||{app:[],me:[]};C.links.app=C.links.app||[];C.links.me=C.links.me||[];});}
-function start(){msg('جاري التحميل...');load().then(function(){$('login').classList.add('hide');$('app').classList.remove('hide');msg('');render()}).catch(function(e){msg(e.message,'err')})}
+function start(){msg('جاري التحميل...');load().then(function(){$('login').classList.add('hide');$('app').classList.remove('hide');msg('');render()}).catch(function(e){PW='';sessionStorage.removeItem('za_pw');msg(mapErr(e),'err')})}
+function kick(){PW='';sessionStorage.removeItem('za_pw');location.reload()}
 $('save').onclick=function(){msg('جاري الحفظ...');
-  fetch(API+'content.json',{method:'PUT',headers:hdr(),body:JSON.stringify({message:'admin: update content',content:b64(JSON.stringify(C,null,1)),sha:SHA,branch:'main'})}).then(function(r){
-    if(!r.ok)throw new Error('فشل الحفظ ('+r.status+')'+(r.status===404?' - التوكن محتاج صلاحية Contents: Read and write':''));
-    return r.json()}).then(function(j){SHA=j.content.sha;msg('اتحفظ ✅ هيظهر على الموقع بعد دقيقة-دقيقتين.');notifyPush()}).catch(function(e){msg(e.message,'err')});};
+  api('save',{sha:SHA,content:C}).then(function(j){SHA=j.sha;msg('اتحفظ ✅ هيظهر على الموقع بعد دقيقة-دقيقتين.');notifyPush()}).catch(function(e){if(e.auth)return kick();msg(mapErr(e),'err')});};
 /* بعد الحفظ: لو فيه خبر جديد اتضاف، ابعت إشعار push لكل المشتركين (بيشتغل أول ما دالة الإرسال تتنصب على Supabase) */
 function notifyPush(){try{
   if(!(C.push&&C.push.send_endpoint))return;
@@ -31,31 +47,34 @@ function notifyPush(){try{
   fetch(C.push.send_endpoint,{method:'POST',headers:{'Content-Type':'application/json','x-za-secret':C.push.send_secret||''},body:JSON.stringify({title:'ZAIN ARENA ⚽',body:latest.title,url:'https://zainarena.site/#news',tag:'za-news-'+latest.ts})}).catch(function(){});
 }catch(e){}}
 
-/* ---------- login (local gate + GitHub token) ---------- */
+/* ---------- login (password only, via admin-api) ---------- */
 function initLogin(){
-  var has=localStorage.getItem('za_hash');
-  if(has){$('login-fields').classList.remove('hide');$('login-sub').textContent='سجل دخولك عشان تعدل على الموقع';
-    if(!(localStorage.getItem('za_tok')||sessionStorage.getItem('za_tok')))$('li-tok').classList.remove('hide');}
-  else{$('setup-fields').classList.remove('hide');$('login-sub').textContent='أول مرة؟ اعمل حساب الدخول بتاعك';}
-  var tok=localStorage.getItem('za_tok')||sessionStorage.getItem('za_tok');
-  if(tok&&has){TOK=tok;start();}
+  api('status').then(function(st){
+    if(!st.setup){
+      $('setup-fields').classList.remove('hide');
+      $('login-sub').textContent='أول مرة: اعمل الباسورد بتاعك';
+    }else{
+      $('login-fields').classList.remove('hide');
+      $('login-sub').textContent='سجل دخولك عشان تعدل على الموقع';
+      var saved=sessionStorage.getItem('za_pw');
+      if(saved){PW=saved;start();}
+    }
+  }).catch(function(){$('login-sub').textContent='السيرفر مش رادد — اتأكد من النت وجرب تاني'});
 }
 $('su-go').onclick=function(){
-  var u=$('su-user').value.trim(),p=$('su-pass').value,p2=$('su-pass2').value,t=$('su-tok').value.trim();
-  if(!u||!p)return msg('اكتب اسم المستخدم والباسورد','err');
+  var p=$('su-pass').value,p2=$('su-pass2').value,boot=$('su-boot').value.trim();
+  if(p.length<6)return msg('الباسورد لازم ٦ حروف على الأقل','err');
   if(p!==p2)return msg('الباسورد مش مطابق للتأكيد','err');
-  if(!t)return msg('اكتب توكن جيت هوب','err');
-  sha256(u+':'+p).then(function(h){
-    localStorage.setItem('za_hash',h);localStorage.setItem('za_user',u);localStorage.setItem('za_tok',t);TOK=t;start();});};
+  if(!boot)return msg('اكتب كود الإعداد','err');
+  PW=p;
+  api('setup',{bootstrap:boot}).then(function(){sessionStorage.setItem('za_pw',p);start()}).catch(function(e){PW='';msg(mapErr(e),'err')});};
 $('li-go').onclick=function(){
-  var u=$('li-user').value.trim(),p=$('li-pass').value,t=$('li-tok').value.trim();
-  sha256(u+':'+p).then(function(h){
-    if(h!==localStorage.getItem('za_hash'))return msg('بيانات الدخول غلط','err');
-    if(t){localStorage.setItem('za_tok',t);}
-    TOK=localStorage.getItem('za_tok')||sessionStorage.getItem('za_tok')||'';
-    if(!TOK)return msg('اكتب توكن جيت هوب','err');
-    start();});};
-$('out').onclick=function(){sessionStorage.removeItem('za_tok');location.reload()};
+  var p=$('li-pass').value;
+  if(!p)return msg('اكتب الباسورد','err');
+  PW=p;start();};
+$('li-pass').addEventListener('keydown',function(e){if(e.key==='Enter')$('li-go').click()});
+$('out').onclick=function(){kick()};
+$('pwbtn').onclick=function(){TAB='account';document.querySelectorAll('.bottomnav [data-t]').forEach(function(x){x.classList.remove('on')});render();window.scrollTo(0,0)};
 
 /* ---------- form helpers ---------- */
 function inp(path,val,ph,ta,type){return (ta?'<textarea':'<input'+(type?' type="'+type+'"':''))+' data-p="'+path+'" placeholder="'+(ph||'')+'"'+(ta?'>'+esc(val)+'</textarea>':' value="'+esc(val==null?'':val)+'">')}
@@ -88,7 +107,7 @@ function render(){var h='';
    '<input id="btitle" placeholder="اسم العميل / عنوان البانر">'+
    '<input id="bimg" placeholder="لينك صورة البانر"><input id="bfile" type="file" accept="image/*"><small class="muted">ارفع صورة من موبايلك أو حط لينك جاهز.</small>'+
    '<input id="bvid" placeholder="لينك الفيديو (لو النوع لينك فيديو)">'+
-   '<input id="bvidfile" type="file" accept="video/mp4"><small class="muted">الفيديو المرفوع: mp4 لحد ٢٠ ميجا.</small>'+
+   '<input id="bvidfile" type="file" accept="video/mp4"><small class="muted">الفيديو المرفوع: mp4 لحد ١٢ ميجا.</small>'+
    '<input id="burl" placeholder="لينك العميل (اللي يفتح لما حد يدوس)">'+
    '<div class="dates"><label>من تاريخ<input id="bstart" type="date"></label><label>لتاريخ<input id="bend" type="date"></label></div>'+
    '<small class="muted">البانر بيظهر أول يوم البداية وبيختفي لوحده بعد يوم النهاية. سيب التواريخ فاضية لو عايزه دايم.</small>'+
@@ -104,7 +123,7 @@ function render(){var h='';
     '<div class="row"><span class="s"><button class="g mini" data-a="upb" data-i="'+i+'">↑</button> <button class="g mini" data-a="dnb" data-i="'+i+'">↓</button></span><span class="s"><button class="danger mini" data-a="delb" data-i="'+i+'">حذف البانر</button></span></div></div>';});}
 
  if(TAB==='videos'){
-  h+='<div class="card"><b>➕ إضافة فيديو</b><input id="vtitle" placeholder="عنوان الفيديو"><input id="vfile" type="file" accept="video/mp4"><button id="vadd" class="primary">رفع وإضافة</button><br><small class="muted">فيديو mp4 لحد حوالي ٢٠ ميجا.</small></div>';
+  h+='<div class="card"><b>➕ إضافة فيديو</b><input id="vtitle" placeholder="عنوان الفيديو"><input id="vfile" type="file" accept="video/mp4"><button id="vadd" class="primary">رفع وإضافة</button><br><small class="muted">فيديو mp4 لحد حوالي ١٢ ميجا.</small></div>';
   C.videos.forEach(function(v,i){h+='<div class="card"><div class="row"><video class="thumb" src="'+esc(v.src)+'" muted></video>'+inp('videos.'+i+'.title',v.title,'العنوان')+'<span class="s"><label><input type="checkbox" data-c="videos.'+i+'.visible"'+(v.visible!==false?' checked':'')+'> ظاهر</label><button class="g mini" data-a="upv" data-i="'+i+'">↑</button> <button class="g mini" data-a="dnv" data-i="'+i+'">↓</button> <button class="danger mini" data-a="delv" data-i="'+i+'">حذف</button></span></div></div>'});}
 
  if(TAB==='plans'){C.plans.forEach(function(p,i){h+='<div class="card"><div class="row">'+inp('plans.'+i+'.name',p.name,'الاسم')+inp('plans.'+i+'.price',p.price,'السعر')+inp('plans.'+i+'.unit',p.unit,'الوحدة')+inp('plans.'+i+'.tag',p.tag,'شارة (اختياري)')+'</div>'+inp('plans.'+i+'.features',(p.features||[]).join('\n'),'المزايا (سطر لكل ميزة)',1)+inp('plans.'+i+'.cta',p.cta,'نص الزرار')+'<label><input type="checkbox" data-c="plans.'+i+'.popular"'+(p.popular?' checked':'')+'> مميزة</label> <button class="danger mini" data-a="delp" data-i="'+i+'">حذف الباقة</button></div>'});h+='<button data-a="addp" class="ghost">+ باقة</button>';}
@@ -123,6 +142,14 @@ function render(){var h='';
 
  if(TAB==='stats'){
   h+='<div class="card"><b>📊 إحصائيات البانرات</b><div id="stats-box"><p class="muted">جاري التحميل...</p></div></div>';}
+
+ if(TAB==='account'){
+  h+='<div class="card"><b>🔑 تغيير الباسورد</b>'+
+   '<input id="pw-cur" type="password" placeholder="الباسورد الحالي">'+
+   '<input id="pw-new" type="password" placeholder="الباسورد الجديد (٦ حروف على الأقل)">'+
+   '<input id="pw-new2" type="password" placeholder="تأكيد الباسورد الجديد">'+
+   '<button id="pw-go" class="primary">تغيير الباسورد</button></div>';}
+
  $('view').innerHTML=h;
  if(TAB==='stats')loadStats();
 }
@@ -146,14 +173,19 @@ function uploadAsset(file,prefix,maxMB,cb,errcb){
   var name='assets/'+prefix+'-'+Date.now()+ext,rd=new FileReader();
   msg('جاري الرفع...');
   rd.onload=function(){var s=rd.result.split(',')[1];
-    fetch(API+name,{method:'PUT',headers:hdr(),body:JSON.stringify({message:'admin: add '+prefix,content:s,branch:'main'})}).then(function(r){
-      if(!r.ok)throw new Error('فشل الرفع '+r.status);return r.json()}).then(function(){cb(name)}).catch(function(x){errcb(x.message)});};
+    api('upload',{path:name,b64:s}).then(function(){cb(name)}).catch(function(x){errcb(mapErr(x))});};
   rd.onerror=function(){errcb('مش قادر أقرأ الملف')};
   rd.readAsDataURL(file);}
 
 $('view').addEventListener('click',function(e){
- var b=e.target.closest('[data-a],#nadd,#badd,#vadd');if(!b)return;
+ var b=e.target.closest('[data-a],#nadd,#badd,#vadd,#pw-go');if(!b)return;
  var a=b.dataset.a,i=+b.dataset.i,g=b.dataset.g;
+
+ if(b.id==='pw-go'){var cur=$('pw-cur').value,n1=$('pw-new').value,n2=$('pw-new2').value;
+   if(n1.length<6)return msg('الباسورد الجديد لازم ٦ حروف على الأقل','err');
+   if(n1!==n2)return msg('الباسورد الجديد مش مطابق للتأكيد','err');
+   var old=PW;PW=cur;
+   api('changepw',{newpassword:n1}).then(function(){PW=n1;sessionStorage.setItem('za_pw',n1);msg('الباسورد اتغير ✅')}).catch(function(x){PW=old;msg(mapErr(x),'err')});return;}
 
  if(b.id==='nadd'){var t=$('ntitle').value.trim();if(!t)return msg('اكتب عنوان الخبر','err');
    var n={title:t,body:$('nbody').value.trim(),img:$('nimg').value.trim(),src:$('nsrc').value.trim(),cat:$('ncat').value,ts:new Date().toISOString()};
@@ -169,13 +201,13 @@ $('view').addEventListener('click',function(e){
    if(!bu&&kind==='image')return msg('حط لينك العميل','err');
    var nb={id:'b'+Date.now(),kind:kind,title:bt,img:$('bimg').value.trim(),vid:bv,url:bu||bv,start:$('bstart').value,end:$('bend').value,place:$('bplace').value,active:true};
    var done=function(){C.banners.push(nb);render();msg('اتضاف. دوس حفظ ونشر.')};
-   if(kind==='video_file'){uploadAsset($('bvidfile').files[0],'bannervid',20,function(name){nb.vid=name;if(!nb.url)nb.url='';done()},function(x){msg(x,'err')});return;}
+   if(kind==='video_file'){uploadAsset($('bvidfile').files[0],'bannervid',12,function(name){nb.vid=name;if(!nb.url)nb.url='';done()},function(x){msg(x,'err')});return;}
    var bf=$('bfile').files[0];
    if(bf){uploadAsset(bf,'banner',5,function(name){nb.img=name;done()},function(x){msg(x,'err')});}
    else{done()}return;}
 
  if(b.id==='vadd'){var vf=$('vfile').files[0],vt=$('vtitle').value.trim()||'فيديو جديد';if(!vf)return msg('اختار ملف فيديو','err');
-   uploadAsset(vf,'vid',25,function(name){C.videos.push({title:vt,src:name,visible:true});render();msg('اترفع. دوس حفظ ونشر عشان يظهر.')},function(x){msg(x,'err')});return;}
+   uploadAsset(vf,'vid',12,function(name){C.videos.push({title:vt,src:name,visible:true});render();msg('اترفع. دوس حفظ ونشر عشان يظهر.')},function(x){msg(x,'err')});return;}
 
  if(a==='upn')swap(C.news,i,i-1);else if(a==='dnn')swap(C.news,i,i+1);
  else if(a==='deln'){if(confirm('حذف الخبر؟'))C.news.splice(i,1)}
@@ -192,7 +224,7 @@ $('view').addEventListener('click',function(e){
  else return;
  render();});
 
-function delFile(p){fetch(API+p+'?ref=main',{headers:hdr()}).then(function(r){return r.json()}).then(function(j){return fetch(API+p,{method:'DELETE',headers:hdr(),body:JSON.stringify({message:'admin: delete file',sha:j.sha,branch:'main'})})}).then(function(r){msg(r.ok?'اتمسح الملف':'مقدرتش أمسح الملف',r.ok?'ok':'err')}).catch(function(){})}
+function delFile(p){api('delete',{path:p}).then(function(){msg('اتمسح الملف')}).catch(function(){msg('مقدرتش أمسح الملف','err')})}
 
 initLogin();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
