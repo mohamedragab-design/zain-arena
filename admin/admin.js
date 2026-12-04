@@ -39,12 +39,11 @@ $('save').onclick=function(){msg('جاري الحفظ...');
   api('save',{sha:SHA,content:C}).then(function(j){SHA=j.sha;msg('اتحفظ ✅ هيظهر على الموقع بعد دقيقة-دقيقتين.');notifyPush()}).catch(function(e){if(e.auth)return kick();msg(mapErr(e),'err')});};
 /* بعد الحفظ: لو فيه خبر جديد اتضاف، ابعت إشعار push لكل المشتركين (بيشتغل أول ما دالة الإرسال تتنصب على Supabase) */
 function notifyPush(){try{
-  if(!(C.push&&C.push.send_endpoint))return;
   if(!C.news.length)return;
   var latest=C.news[0];if(!latest.ts)return;
   if(localStorage.getItem('za_last_push')===latest.ts)return;
   localStorage.setItem('za_last_push',latest.ts);
-  fetch(C.push.send_endpoint,{method:'POST',headers:{'Content-Type':'application/json','x-za-secret':C.push.send_secret||''},body:JSON.stringify({title:'ZAIN ARENA ⚽',body:latest.title,url:'https://zainarena.site/#news',tag:'za-news-'+latest.ts})}).catch(function(){});
+  api('broadcast',{title:'ZAIN ARENA ⚽',body:latest.title,url:'https://zainarena.site/#news',tag:'za-news-'+latest.ts}).catch(function(){});
 }catch(e){}}
 
 /* ---------- login (password only, via admin-api) ---------- */
