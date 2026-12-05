@@ -1,36 +1,8 @@
 {
- "fetched_at": "2026-12-05T20:56:38.584222Z",
+ "fetched_at": "2026-12-05T21:41:00.219627Z",
  "today": {
   "date": "2026-12-05",
   "live": [
-   {
-    "league": "كأس الكونفدرالية الأفريقية",
-    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
-    "home": "Al Ahli Tripoli",
-    "home_logo": "https://media.api-sports.io/football/teams/12424.png",
-    "away": "FAR Rabat",
-    "away_logo": "https://media.api-sports.io/football/teams/969.png",
-    "time": "٩:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧٨'",
-    "hs": 2,
-    "as": 0
-   },
-   {
-    "league": "دوري أبطال أفريقيا",
-    "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
-    "home": "Maghreb Fès",
-    "home_logo": "https://media.api-sports.io/football/teams/3453.png",
-    "away": "Al Hilal Omdurman",
-    "away_logo": "https://media.api-sports.io/football/teams/5237.png",
-    "time": "٩:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٠'",
-    "hs": 2,
-    "as": 2
-   },
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -41,7 +13,7 @@
     "time": "٩:٤٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "HT",
+    "minute": "٨٨'",
     "hs": 0,
     "as": 1
    },
@@ -55,7 +27,7 @@
     "time": "٩:٤٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "HT",
+    "minute": "٨٨'",
     "hs": 0,
     "as": 1
    },
@@ -69,7 +41,7 @@
     "time": "٩:٤٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "HT",
+    "minute": "٨٦'",
     "hs": 1,
     "as": 1
    },
@@ -83,7 +55,7 @@
     "time": "٩:٤٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "HT",
+    "minute": "٨٨'",
     "hs": 0,
     "as": 0
    },
@@ -97,9 +69,9 @@
     "time": "٩:٤٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "HT",
+    "minute": "٨٩'",
     "hs": 0,
-    "as": 0
+    "as": 2
    },
    {
     "league": "الدوري الإسباني",
@@ -111,8 +83,8 @@
     "time": "١٠:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤١'",
-    "hs": 0,
+    "minute": "٦٣'",
+    "hs": 2,
     "as": 0
    },
    {
@@ -125,9 +97,9 @@
     "time": "١٠:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٥'",
+    "minute": "٧٢'",
     "hs": 0,
-    "as": 0
+    "as": 1
    }
   ],
   "upcoming": [],
@@ -523,6 +495,34 @@
     "minute": null,
     "hs": 0,
     "as": 0
+   },
+   {
+    "league": "كأس الكونفدرالية الأفريقية",
+    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
+    "home": "Al Ahli Tripoli",
+    "home_logo": "https://media.api-sports.io/football/teams/12424.png",
+    "away": "FAR Rabat",
+    "away_logo": "https://media.api-sports.io/football/teams/969.png",
+    "time": "٩:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 0
+   },
+   {
+    "league": "دوري أبطال أفريقيا",
+    "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
+    "home": "Maghreb Fès",
+    "home_logo": "https://media.api-sports.io/football/teams/3453.png",
+    "away": "Al Hilal Omdurman",
+    "away_logo": "https://media.api-sports.io/football/teams/5237.png",
+    "time": "٩:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 2
    }
   ]
  },
