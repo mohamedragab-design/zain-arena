@@ -1,9 +1,8 @@
 {
- "fetched_at": "2026-12-05T10:37:26.271996Z",
+ "fetched_at": "2026-12-05T11:35:05.383861Z",
  "today": {
   "date": "2026-12-05",
-  "live": [],
-  "upcoming": [
+  "live": [
    {
     "league": "الدوري التركي",
     "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
@@ -12,12 +11,14 @@
     "away": "Gaziantep FK",
     "away_logo": "https://media.api-sports.io/football/teams/3573.png",
     "time": "١٢:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
     "hs": 0,
     "as": 0
-   },
+   }
+  ],
+  "upcoming": [
    {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
