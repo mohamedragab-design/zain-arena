@@ -1,23 +1,8 @@
 {
- "fetched_at": "2026-12-05T22:27:25.227957Z",
+ "fetched_at": "2026-12-05T23:11:27.399336Z",
  "today": {
   "date": "2026-12-05",
-  "live": [
-   {
-    "league": "الدوري الإسباني",
-    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
-    "home": "Barcelona",
-    "home_logo": "https://media.api-sports.io/football/teams/529.png",
-    "away": "Celta Vigo",
-    "away_logo": "https://media.api-sports.io/football/teams/538.png",
-    "time": "١٠:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "LIVE",
-    "hs": 4,
-    "as": 1
-   }
-  ],
+  "live": [],
   "upcoming": [],
   "finished": [
    {
@@ -509,6 +494,20 @@
     "minute": null,
     "hs": 0,
     "as": 2
+   },
+   {
+    "league": "الدوري الإسباني",
+    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
+    "home": "Barcelona",
+    "home_logo": "https://media.api-sports.io/football/teams/529.png",
+    "away": "Celta Vigo",
+    "away_logo": "https://media.api-sports.io/football/teams/538.png",
+    "time": "١٠:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 4,
+    "as": 1
    },
    {
     "league": "الدوري الإنجليزي الممتاز",
