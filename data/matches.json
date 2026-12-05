@@ -1,36 +1,8 @@
 {
- "fetched_at": "2026-12-05T18:10:07.281138Z",
+ "fetched_at": "2026-12-05T19:00:37.654018Z",
  "today": {
   "date": "2026-12-05",
   "live": [
-   {
-    "league": "الدوري الفرنسي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/61.png",
-    "home": "Lille",
-    "home_logo": "https://media.api-sports.io/football/teams/79.png",
-    "away": "Auxerre",
-    "away_logo": "https://media.api-sports.io/football/teams/108.png",
-    "time": "٦:١٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٣'",
-    "hs": 1,
-    "as": 1
-   },
-   {
-    "league": "الدوري الإنجليزي الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
-    "home": "Manchester United",
-    "home_logo": "https://media.api-sports.io/football/teams/33.png",
-    "away": "Coventry",
-    "away_logo": "https://media.api-sports.io/football/teams/1346.png",
-    "time": "٦:٣٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٦٣'",
-    "hs": 3,
-    "as": 1
-   },
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -41,9 +13,9 @@
     "time": "٧:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "HT",
+    "minute": "٨٤'",
     "hs": 4,
-    "as": 1
+    "as": 2
    },
    {
     "league": "الدوري الألماني",
@@ -55,7 +27,7 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٠'",
+    "minute": "٥٤'",
     "hs": 1,
     "as": 1
    },
@@ -69,8 +41,8 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٠'",
-    "hs": 0,
+    "minute": "LIVE",
+    "hs": 2,
     "as": 0
    },
    {
@@ -83,7 +55,7 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٠'",
+    "minute": "LIVE",
     "hs": 0,
     "as": 0
    }
@@ -524,6 +496,34 @@
     "minute": null,
     "hs": 1,
     "as": 0
+   },
+   {
+    "league": "الدوري الفرنسي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/61.png",
+    "home": "Lille",
+    "home_logo": "https://media.api-sports.io/football/teams/79.png",
+    "away": "Auxerre",
+    "away_logo": "https://media.api-sports.io/football/teams/108.png",
+    "time": "٦:١٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 1
+   },
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
+    "home": "Manchester United",
+    "home_logo": "https://media.api-sports.io/football/teams/33.png",
+    "away": "Coventry",
+    "away_logo": "https://media.api-sports.io/football/teams/1346.png",
+    "time": "٦:٣٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 3,
+    "as": 1
    }
   ]
  },
