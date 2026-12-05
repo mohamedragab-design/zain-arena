@@ -1,78 +1,8 @@
 {
- "fetched_at": "2026-12-05T14:40:10.128799Z",
+ "fetched_at": "2026-12-05T15:25:59.890227Z",
  "today": {
   "date": "2026-12-05",
   "live": [
-   {
-    "league": "الدوري الإسباني",
-    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
-    "home": "Racing Santander",
-    "home_logo": "https://media.api-sports.io/football/teams/4665.png",
-    "away": "Deportivo La Coruna",
-    "away_logo": "https://media.api-sports.io/football/teams/544.png",
-    "time": "٣:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧٢'",
-    "hs": 1,
-    "as": 2
-   },
-   {
-    "league": "الدوري التركي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
-    "home": "Amed",
-    "home_logo": "https://media.api-sports.io/football/teams/3579.png",
-    "away": "Alanyaspor",
-    "away_logo": "https://media.api-sports.io/football/teams/996.png",
-    "time": "٣:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧٢'",
-    "hs": 0,
-    "as": 1
-   },
-   {
-    "league": "كأس الكونفدرالية الأفريقية",
-    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
-    "home": "Singida Black Stars",
-    "home_logo": "https://media.api-sports.io/football/teams/24353.png",
-    "away": "شباب بلوزداد",
-    "away_logo": "https://media.api-sports.io/football/teams/904.png",
-    "time": "٣:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٦٨'",
-    "hs": 2,
-    "as": 0
-   },
-   {
-    "league": "كأس الكونفدرالية الأفريقية",
-    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
-    "home": "Red Arrows",
-    "home_logo": "https://media.api-sports.io/football/teams/5213.png",
-    "away": "Maniema Union",
-    "away_logo": "https://media.api-sports.io/football/teams/8064.png",
-    "time": "٣:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٦٧'",
-    "hs": 1,
-    "as": 0
-   },
-   {
-    "league": "دوري أبطال أفريقيا",
-    "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
-    "home": "Orlando Pirates",
-    "home_logo": "https://media.api-sports.io/football/teams/2700.png",
-    "away": "Renaissance Berkane",
-    "away_logo": "https://media.api-sports.io/football/teams/962.png",
-    "time": "٣:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٦٩'",
-    "hs": 0,
-    "as": 0
-   },
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -83,12 +13,10 @@
     "time": "٤:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٦'",
-    "hs": 0,
+    "minute": "٥٣'",
+    "hs": 1,
     "as": 0
-   }
-  ],
-  "upcoming": [
+   },
    {
     "league": "الدوري الألماني",
     "lg_logo": "https://media.api-sports.io/football/leagues/78.png",
@@ -97,11 +25,11 @@
     "away": "FSV Mainz 05",
     "away_logo": "https://media.api-sports.io/football/teams/164.png",
     "time": "٤:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
+    "hs": 1,
+    "as": 1
    },
    {
     "league": "الدوري الألماني",
@@ -111,11 +39,11 @@
     "away": "Borussia Mönchengladbach",
     "away_logo": "https://media.api-sports.io/football/teams/163.png",
     "time": "٤:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
     "hs": 0,
-    "as": 0
+    "as": 1
    },
    {
     "league": "الدوري الألماني",
@@ -125,11 +53,11 @@
     "away": "1899 Hoffenheim",
     "away_logo": "https://media.api-sports.io/football/teams/167.png",
     "time": "٤:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٤'",
+    "hs": 1,
+    "as": 1
    },
    {
     "league": "الدوري الألماني",
@@ -139,9 +67,9 @@
     "away": "1. FC Köln",
     "away_logo": "https://media.api-sports.io/football/teams/192.png",
     "time": "٤:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
     "hs": 0,
     "as": 0
    },
@@ -153,11 +81,11 @@
     "away": "Hamburger SV",
     "away_logo": "https://media.api-sports.io/football/teams/175.png",
     "time": "٤:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
+    "hs": 1,
+    "as": 1
    },
    {
     "league": "دوري روشن السعودي",
@@ -167,11 +95,11 @@
     "away": "Al-Hazm",
     "away_logo": "https://media.api-sports.io/football/teams/2945.png",
     "time": "٤:٤٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٣'",
     "hs": 0,
-    "as": 0
+    "as": 3
    },
    {
     "league": "الدوري الإنجليزي الممتاز",
@@ -181,11 +109,11 @@
     "away": "Crystal Palace",
     "away_logo": "https://media.api-sports.io/football/teams/52.png",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
-    "as": 0
+    "as": 1
    },
    {
     "league": "الدوري الإنجليزي الممتاز",
@@ -195,9 +123,9 @@
     "away": "Hull City",
     "away_logo": "https://media.api-sports.io/football/teams/64.png",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
     "as": 0
    },
@@ -209,26 +137,14 @@
     "away": "Ipswich",
     "away_logo": "https://media.api-sports.io/football/teams/57.png",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
+    "hs": 1,
     "as": 0
-   },
-   {
-    "league": "الدوري الإنجليزي الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
-    "home": "Manchester United",
-    "home_logo": "https://media.api-sports.io/football/teams/33.png",
-    "away": "Coventry",
-    "away_logo": "https://media.api-sports.io/football/teams/1346.png",
-    "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
-   },
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الإسباني",
     "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
@@ -523,6 +439,76 @@
     "status_label": "انتهت",
     "minute": null,
     "hs": 3,
+    "as": 0
+   },
+   {
+    "league": "الدوري الإسباني",
+    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
+    "home": "Racing Santander",
+    "home_logo": "https://media.api-sports.io/football/teams/4665.png",
+    "away": "Deportivo La Coruna",
+    "away_logo": "https://media.api-sports.io/football/teams/544.png",
+    "time": "٣:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 2
+   },
+   {
+    "league": "الدوري التركي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
+    "home": "Amed",
+    "home_logo": "https://media.api-sports.io/football/teams/3579.png",
+    "away": "Alanyaspor",
+    "away_logo": "https://media.api-sports.io/football/teams/996.png",
+    "time": "٣:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 1
+   },
+   {
+    "league": "كأس الكونفدرالية الأفريقية",
+    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
+    "home": "Singida Black Stars",
+    "home_logo": "https://media.api-sports.io/football/teams/24353.png",
+    "away": "شباب بلوزداد",
+    "away_logo": "https://media.api-sports.io/football/teams/904.png",
+    "time": "٣:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 4,
+    "as": 0
+   },
+   {
+    "league": "كأس الكونفدرالية الأفريقية",
+    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
+    "home": "Red Arrows",
+    "home_logo": "https://media.api-sports.io/football/teams/5213.png",
+    "away": "Maniema Union",
+    "away_logo": "https://media.api-sports.io/football/teams/8064.png",
+    "time": "٣:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 0
+   },
+   {
+    "league": "دوري أبطال أفريقيا",
+    "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
+    "home": "Orlando Pirates",
+    "home_logo": "https://media.api-sports.io/football/teams/2700.png",
+    "away": "Renaissance Berkane",
+    "away_logo": "https://media.api-sports.io/football/teams/962.png",
+    "time": "٣:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
     "as": 0
    }
   ]
