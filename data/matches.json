@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T20:01:48.504577Z",
+ "fetched_at": "2026-12-05T20:56:38.584222Z",
  "today": {
   "date": "2026-12-05",
   "live": [
@@ -13,8 +13,8 @@
     "time": "٩:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٤'",
-    "hs": 1,
+    "minute": "٧٨'",
+    "hs": 2,
     "as": 0
    },
    {
@@ -27,12 +27,10 @@
     "time": "٩:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٥'",
+    "minute": "٨٠'",
     "hs": 2,
-    "as": 1
-   }
-  ],
-  "upcoming": [
+    "as": 2
+   },
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -41,11 +39,11 @@
     "away": "Lecce",
     "away_logo": "https://media.api-sports.io/football/teams/867.png",
     "time": "٩:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
     "hs": 0,
-    "as": 0
+    "as": 1
    },
    {
     "league": "الدوري الفرنسي",
@@ -55,11 +53,11 @@
     "away": "Le Havre",
     "away_logo": "https://media.api-sports.io/football/teams/111.png",
     "time": "٩:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
     "hs": 0,
-    "as": 0
+    "as": 1
    },
    {
     "league": "الدوري الفرنسي",
@@ -69,11 +67,11 @@
     "away": "Angers",
     "away_logo": "https://media.api-sports.io/football/teams/77.png",
     "time": "٩:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
+    "hs": 1,
+    "as": 1
    },
    {
     "league": "الدوري الفرنسي",
@@ -83,9 +81,9 @@
     "away": "Le Mans",
     "away_logo": "https://media.api-sports.io/football/teams/1298.png",
     "time": "٩:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
     "hs": 0,
     "as": 0
    },
@@ -97,9 +95,9 @@
     "away": "Lorient",
     "away_logo": "https://media.api-sports.io/football/teams/97.png",
     "time": "٩:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
     "hs": 0,
     "as": 0
    },
@@ -111,9 +109,9 @@
     "away": "Celta Vigo",
     "away_logo": "https://media.api-sports.io/football/teams/538.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤١'",
     "hs": 0,
     "as": 0
    },
@@ -125,13 +123,14 @@
     "away": "Manchester City",
     "away_logo": "https://media.api-sports.io/football/teams/50.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
     "hs": 0,
     "as": 0
    }
   ],
+  "upcoming": [],
   "finished": [
    {
     "league": "الدوري التركي",
