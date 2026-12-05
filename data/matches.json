@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T12:37:13.586442Z",
+ "fetched_at": "2026-12-05T13:50:37.272350Z",
  "today": {
   "date": "2026-12-05",
   "live": [
@@ -13,12 +13,10 @@
     "time": "٢:١٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٥'",
-    "hs": 0,
+    "minute": "٧٢'",
+    "hs": 2,
     "as": 1
-   }
-  ],
-  "upcoming": [
+   },
    {
     "league": "الدوري الإنجليزي الممتاز",
     "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
@@ -27,10 +25,10 @@
     "away": "Liverpool",
     "away_logo": "https://media.api-sports.io/football/teams/40.png",
     "time": "٢:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٥٤'",
+    "hs": 1,
     "as": 0
    },
    {
@@ -41,11 +39,11 @@
     "away": "Deportivo La Coruna",
     "away_logo": "https://media.api-sports.io/football/teams/544.png",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
+    "hs": 1,
+    "as": 1
    },
    {
     "league": "الدوري التركي",
@@ -55,11 +53,11 @@
     "away": "Alanyaspor",
     "away_logo": "https://media.api-sports.io/football/teams/996.png",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
     "hs": 0,
-    "as": 0
+    "as": 1
    },
    {
     "league": "كأس الكونفدرالية الأفريقية",
@@ -69,10 +67,10 @@
     "away": "شباب بلوزداد",
     "away_logo": "https://media.api-sports.io/football/teams/904.png",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
+    "hs": 2,
     "as": 0
    },
    {
@@ -83,9 +81,9 @@
     "away": "Maniema Union",
     "away_logo": "https://media.api-sports.io/football/teams/8064.png",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٤'",
     "hs": 0,
     "as": 0
    },
@@ -97,12 +95,14 @@
     "away": "Renaissance Berkane",
     "away_logo": "https://media.api-sports.io/football/teams/962.png",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٤'",
     "hs": 0,
     "as": 0
-   },
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
