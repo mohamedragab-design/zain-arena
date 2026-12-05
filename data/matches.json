@@ -1,24 +1,8 @@
 {
- "fetched_at": "2026-12-05T11:35:05.383861Z",
+ "fetched_at": "2026-12-05T12:37:13.586442Z",
  "today": {
   "date": "2026-12-05",
   "live": [
-   {
-    "league": "الدوري التركي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
-    "home": "Konyaspor",
-    "home_logo": "https://media.api-sports.io/football/teams/607.png",
-    "away": "Gaziantep FK",
-    "away_logo": "https://media.api-sports.io/football/teams/3573.png",
-    "time": "١٢:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "HT",
-    "hs": 0,
-    "as": 0
-   }
-  ],
-  "upcoming": [
    {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
@@ -27,12 +11,14 @@
     "away": "الفتح",
     "away_logo": "https://media.api-sports.io/football/teams/2931.png",
     "time": "٢:١٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
-    "as": 0
-   },
+    "as": 1
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الإنجليزي الممتاز",
     "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
@@ -524,7 +510,22 @@
     "as": 0
    }
   ],
-  "finished": []
+  "finished": [
+   {
+    "league": "الدوري التركي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
+    "home": "Konyaspor",
+    "home_logo": "https://media.api-sports.io/football/teams/607.png",
+    "away": "Gaziantep FK",
+    "away_logo": "https://media.api-sports.io/football/teams/3573.png",
+    "time": "١٢:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 0
+   }
+  ]
  },
  "tomorrow": {
   "date": "2026-12-06",
