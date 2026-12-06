@@ -1,64 +1,8 @@
 {
- "fetched_at": "2026-12-06T14:39:23.601987Z",
+ "fetched_at": "2026-12-06T15:27:22.855506Z",
  "today": {
   "date": "2026-12-06",
   "live": [
-   {
-    "league": "الدوري الإسباني",
-    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
-    "home": "Osasuna",
-    "home_logo": "https://media.api-sports.io/football/teams/727.png",
-    "away": "Elche",
-    "away_logo": "https://media.api-sports.io/football/teams/797.png",
-    "time": "٣:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧٢'",
-    "hs": 2,
-    "as": 0
-   },
-   {
-    "league": "الدوري التركي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
-    "home": "Beşiktaş",
-    "home_logo": "https://media.api-sports.io/football/teams/549.png",
-    "away": "Samsunspor",
-    "away_logo": "https://media.api-sports.io/football/teams/3603.png",
-    "time": "٣:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧١'",
-    "hs": 2,
-    "as": 1
-   },
-   {
-    "league": "الدوري التركي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
-    "home": "Gençlerbirliği S.K.",
-    "home_logo": "https://media.api-sports.io/football/teams/997.png",
-    "away": "Eyüpspor",
-    "away_logo": "https://media.api-sports.io/football/teams/3588.png",
-    "time": "٣:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧٤'",
-    "hs": 0,
-    "as": 0
-   },
-   {
-    "league": "كأس الكونفدرالية الأفريقية",
-    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
-    "home": "Black Bulls Maputo",
-    "home_logo": "https://media.api-sports.io/football/teams/19859.png",
-    "away": "USM Alger",
-    "away_logo": "https://media.api-sports.io/football/teams/910.png",
-    "time": "٣:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧٠'",
-    "hs": 2,
-    "as": 3
-   },
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -69,8 +13,8 @@
     "time": "٤:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٩'",
-    "hs": 0,
+    "minute": "٥٧'",
+    "hs": 2,
     "as": 2
    },
    {
@@ -83,9 +27,9 @@
     "time": "٤:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٠'",
+    "minute": "٥٥'",
     "hs": 0,
-    "as": 1
+    "as": 2
    },
    {
     "league": "الدوري الإنجليزي الممتاز",
@@ -97,7 +41,7 @@
     "time": "٤:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٩'",
+    "minute": "٥٦'",
     "hs": 1,
     "as": 1
    },
@@ -111,12 +55,10 @@
     "time": "٤:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٠'",
+    "minute": "٥٠'",
     "hs": 0,
-    "as": 0
-   }
-  ],
-  "upcoming": [
+    "as": 1
+   },
    {
     "league": "الدوري الألماني",
     "lg_logo": "https://media.api-sports.io/football/leagues/78.png",
@@ -125,12 +67,14 @@
     "away": "Borussia Dortmund",
     "away_logo": "https://media.api-sports.io/football/teams/165.png",
     "time": "٤:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
     "hs": 0,
-    "as": 0
-   },
+    "as": 2
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الإسباني",
     "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
@@ -384,6 +328,62 @@
     "minute": null,
     "hs": 2,
     "as": 2
+   },
+   {
+    "league": "الدوري الإسباني",
+    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
+    "home": "Osasuna",
+    "home_logo": "https://media.api-sports.io/football/teams/727.png",
+    "away": "Elche",
+    "away_logo": "https://media.api-sports.io/football/teams/797.png",
+    "time": "٣:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 0
+   },
+   {
+    "league": "الدوري التركي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
+    "home": "Beşiktaş",
+    "home_logo": "https://media.api-sports.io/football/teams/549.png",
+    "away": "Samsunspor",
+    "away_logo": "https://media.api-sports.io/football/teams/3603.png",
+    "time": "٣:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 6,
+    "as": 2
+   },
+   {
+    "league": "الدوري التركي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
+    "home": "Gençlerbirliği S.K.",
+    "home_logo": "https://media.api-sports.io/football/teams/997.png",
+    "away": "Eyüpspor",
+    "away_logo": "https://media.api-sports.io/football/teams/3588.png",
+    "time": "٣:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 0
+   },
+   {
+    "league": "كأس الكونفدرالية الأفريقية",
+    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
+    "home": "Black Bulls Maputo",
+    "home_logo": "https://media.api-sports.io/football/teams/19859.png",
+    "away": "USM Alger",
+    "away_logo": "https://media.api-sports.io/football/teams/910.png",
+    "time": "٣:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 3
    }
   ]
  },
