@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T20:00:23.708807Z",
+ "fetched_at": "2026-12-06T20:56:51.370164Z",
  "today": {
   "date": "2026-12-06",
   "live": [
@@ -13,12 +13,10 @@
     "time": "٩:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٥'",
+    "minute": "٨٦'",
     "hs": 0,
     "as": 2
-   }
-  ],
-  "upcoming": [
+   },
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -27,9 +25,9 @@
     "away": "Parma",
     "away_logo": "https://media.api-sports.io/football/teams/523.png",
     "time": "٩:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
     "hs": 0,
     "as": 0
    },
@@ -41,9 +39,9 @@
     "away": "Nice",
     "away_logo": "https://media.api-sports.io/football/teams/84.png",
     "time": "٩:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
     "hs": 0,
     "as": 0
    },
@@ -55,13 +53,14 @@
     "away": "Real Betis",
     "away_logo": "https://media.api-sports.io/football/teams/543.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٣'",
+    "hs": 2,
+    "as": 1
    }
   ],
+  "upcoming": [],
   "finished": [
    {
     "league": "الدوري التركي",

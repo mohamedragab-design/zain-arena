@@ -1,16 +1,16 @@
 {
- "fetched_at": "2026-12-06T20:00:23.708807Z",
+ "fetched_at": "2026-12-06T20:56:51.370164Z",
  "news": [
   {
    "title": "Rennes يحسم المواجهة أمام Stade Brestois 29 بنتيجة 4-3 في الدوري الفرنسي",
    "snippet": "انتهت مواجهة Rennes أمام Stade Brestois 29 بنتيجة 4-3 على استاد Roazhon Park ضمن منافسات الدوري الفرنسي.",
-   "time_ago": "منذ 57 دقيقة",
+   "time_ago": "منذ ساعة",
    "image": "https://media.api-sports.io/football/teams/94.png"
   },
   {
    "title": "SV Elversberg يحسم المواجهة أمام VfB Stuttgart بنتيجة 5-2 في الدوري الألماني",
    "snippet": "انتهت مواجهة SV Elversberg أمام VfB Stuttgart بنتيجة 5-2 على استاد Ursapharm-Arena an der Kaiserlinde ضمن منافسات الدوري الألماني.",
-   "time_ago": "منذ 57 دقيقة",
+   "time_ago": "منذ ساعة",
    "image": "https://media.api-sports.io/football/teams/1660.png"
   },
   {
@@ -40,7 +40,7 @@
   {
    "title": "تغطية مباشرة: Erzurumspor FK (0) ضد Kocaelispor (0) في الدوري التركي",
    "snippet": "متابعة حية لمواجهة Erzurumspor FK وKocaelispor ضمن منافسات الدوري التركي على استاد Kazım Karabekir Stadyumu عند الدقيقة 14.",
-   "time_ago": "منذ 9 ساعات",
+   "time_ago": "منذ 10 ساعات",
    "image": "https://media.api-sports.io/football/teams/1009.png"
   },
   {
