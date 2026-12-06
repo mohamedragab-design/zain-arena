@@ -1,36 +1,8 @@
 {
- "fetched_at": "2026-12-06T16:17:54.310035Z",
+ "fetched_at": "2026-12-06T17:15:20.014146Z",
  "today": {
   "date": "2026-12-06",
   "live": [
-   {
-    "league": "الدوري الألماني",
-    "lg_logo": "https://media.api-sports.io/football/leagues/78.png",
-    "home": "FC Schalke 04",
-    "home_logo": "https://media.api-sports.io/football/teams/174.png",
-    "away": "Borussia Dortmund",
-    "away_logo": "https://media.api-sports.io/football/teams/165.png",
-    "time": "٤:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٦'",
-    "hs": 0,
-    "as": 1
-   },
-   {
-    "league": "الدوري الإسباني",
-    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
-    "home": "Athletic Club",
-    "home_logo": "https://media.api-sports.io/football/teams/531.png",
-    "away": "Real Madrid",
-    "away_logo": "https://media.api-sports.io/football/teams/541.png",
-    "time": "٥:١٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "HT",
-    "hs": 0,
-    "as": 0
-   },
    {
     "league": "الدوري التركي",
     "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
@@ -41,8 +13,8 @@
     "time": "٦:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٥'",
-    "hs": 1,
+    "minute": "٥٧'",
+    "hs": 2,
     "as": 0
    },
    {
@@ -55,7 +27,7 @@
     "time": "٦:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٥'",
+    "minute": "٥٣'",
     "hs": 0,
     "as": 0
    },
@@ -69,9 +41,9 @@
     "time": "٦:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٥'",
+    "minute": "٥٣'",
     "hs": 1,
-    "as": 1
+    "as": 2
    },
    {
     "league": "دوري أبطال أفريقيا",
@@ -83,7 +55,7 @@
     "time": "٦:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٥'",
+    "minute": "٥٧'",
     "hs": 0,
     "as": 0
    },
@@ -97,9 +69,9 @@
     "time": "٦:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٥'",
+    "minute": "٥٣'",
     "hs": 0,
-    "as": 0
+    "as": 1
    },
    {
     "league": "دوري أبطال أفريقيا",
@@ -111,12 +83,10 @@
     "time": "٦:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٥'",
-    "hs": 0,
+    "minute": "٥٥'",
+    "hs": 1,
     "as": 1
-   }
-  ],
-  "upcoming": [
+   },
    {
     "league": "الدوري الفرنسي",
     "lg_logo": "https://media.api-sports.io/football/leagues/61.png",
@@ -125,11 +95,11 @@
     "away": "Stade Brestois 29",
     "away_logo": "https://media.api-sports.io/football/teams/106.png",
     "time": "٦:١٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
+    "hs": 2,
+    "as": 1
    },
    {
     "league": "الدوري الألماني",
@@ -139,10 +109,10 @@
     "away": "VfB Stuttgart",
     "away_logo": "https://media.api-sports.io/football/teams/172.png",
     "time": "٦:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٤'",
+    "hs": 3,
     "as": 0
    },
    {
@@ -153,10 +123,10 @@
     "away": "Arsenal",
     "away_logo": "https://media.api-sports.io/football/teams/42.png",
     "time": "٦:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٤'",
+    "hs": 1,
     "as": 0
    },
    {
@@ -167,12 +137,14 @@
     "away": "Udinese",
     "away_logo": "https://media.api-sports.io/football/teams/494.png",
     "time": "٧:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٤'",
     "hs": 0,
     "as": 0
-   },
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الإسباني",
     "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
@@ -383,6 +355,34 @@
     "status_label": "انتهت",
     "minute": null,
     "hs": 0,
+    "as": 1
+   },
+   {
+    "league": "الدوري الألماني",
+    "lg_logo": "https://media.api-sports.io/football/leagues/78.png",
+    "home": "FC Schalke 04",
+    "home_logo": "https://media.api-sports.io/football/teams/174.png",
+    "away": "Borussia Dortmund",
+    "away_logo": "https://media.api-sports.io/football/teams/165.png",
+    "time": "٤:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 1
+   },
+   {
+    "league": "الدوري الإسباني",
+    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
+    "home": "Athletic Club",
+    "home_logo": "https://media.api-sports.io/football/teams/531.png",
+    "away": "Real Madrid",
+    "away_logo": "https://media.api-sports.io/football/teams/541.png",
+    "time": "٥:١٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
     "as": 1
    }
   ]
