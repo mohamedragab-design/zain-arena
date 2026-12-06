@@ -1,9 +1,8 @@
 {
- "fetched_at": "2026-12-06T09:51:29.508226Z",
+ "fetched_at": "2026-12-06T10:45:11.383162Z",
  "today": {
   "date": "2026-12-06",
-  "live": [],
-  "upcoming": [
+  "live": [
    {
     "league": "الدوري التركي",
     "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
@@ -12,12 +11,14 @@
     "away": "Kocaelispor",
     "away_logo": "https://media.api-sports.io/football/teams/7411.png",
     "time": "١٢:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٤'",
     "hs": 0,
     "as": 0
-   },
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
