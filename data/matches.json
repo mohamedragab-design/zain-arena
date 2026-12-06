@@ -1,23 +1,8 @@
 {
- "fetched_at": "2026-12-06T22:28:18.138000Z",
+ "fetched_at": "2026-12-06T23:15:42.776954Z",
  "today": {
   "date": "2026-12-06",
-  "live": [
-   {
-    "league": "الدوري الإسباني",
-    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
-    "home": "Atletico Madrid",
-    "home_logo": "https://media.api-sports.io/football/teams/530.png",
-    "away": "Real Betis",
-    "away_logo": "https://media.api-sports.io/football/teams/543.png",
-    "time": "١٠:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "LIVE",
-    "hs": 5,
-    "as": 5
-   }
-  ],
+  "live": [],
   "upcoming": [],
   "finished": [
    {
@@ -383,6 +368,20 @@
     "minute": null,
     "hs": 1,
     "as": 0
+   },
+   {
+    "league": "الدوري الإسباني",
+    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
+    "home": "Atletico Madrid",
+    "home_logo": "https://media.api-sports.io/football/teams/530.png",
+    "away": "Real Betis",
+    "away_logo": "https://media.api-sports.io/football/teams/543.png",
+    "time": "١٠:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 5,
+    "as": 6
    }
   ]
  },
