@@ -1,24 +1,8 @@
 {
- "fetched_at": "2026-12-06T12:34:36.440256Z",
+ "fetched_at": "2026-12-06T13:46:27.151559Z",
  "today": {
   "date": "2026-12-06",
   "live": [
-   {
-    "league": "الدوري الإيطالي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
-    "home": "Genoa",
-    "home_logo": "https://media.api-sports.io/football/teams/495.png",
-    "away": "Torino",
-    "away_logo": "https://media.api-sports.io/football/teams/503.png",
-    "time": "١:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "HT",
-    "hs": 1,
-    "as": 1
-   }
-  ],
-  "upcoming": [
    {
     "league": "الدوري الإسباني",
     "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
@@ -27,10 +11,10 @@
     "away": "Elche",
     "away_logo": "https://media.api-sports.io/football/teams/797.png",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٤'",
+    "hs": 1,
     "as": 0
    },
    {
@@ -41,10 +25,10 @@
     "away": "Samsunspor",
     "away_logo": "https://media.api-sports.io/football/teams/3603.png",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
+    "hs": 1,
     "as": 0
    },
    {
@@ -55,9 +39,9 @@
     "away": "Eyüpspor",
     "away_logo": "https://media.api-sports.io/football/teams/3588.png",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
     "hs": 0,
     "as": 0
    },
@@ -69,12 +53,14 @@
     "away": "USM Alger",
     "away_logo": "https://media.api-sports.io/football/teams/910.png",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
-   },
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
+    "hs": 2,
+    "as": 1
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -379,6 +365,20 @@
     "away": "Kocaelispor",
     "away_logo": "https://media.api-sports.io/football/teams/7411.png",
     "time": "١٢:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 2
+   },
+   {
+    "league": "الدوري الإيطالي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
+    "home": "Genoa",
+    "home_logo": "https://media.api-sports.io/football/teams/495.png",
+    "away": "Torino",
+    "away_logo": "https://media.api-sports.io/football/teams/503.png",
+    "time": "١:٣٠ م",
     "status": "finished",
     "status_label": "انتهت",
     "minute": null,
