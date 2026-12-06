@@ -1,64 +1,8 @@
 {
- "fetched_at": "2026-12-06T15:27:22.855506Z",
+ "fetched_at": "2026-12-06T16:17:54.310035Z",
  "today": {
   "date": "2026-12-06",
   "live": [
-   {
-    "league": "الدوري الإيطالي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
-    "home": "Lazio",
-    "home_logo": "https://media.api-sports.io/football/teams/487.png",
-    "away": "Atalanta",
-    "away_logo": "https://media.api-sports.io/football/teams/499.png",
-    "time": "٤:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٧'",
-    "hs": 2,
-    "as": 2
-   },
-   {
-    "league": "الدوري الفرنسي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/61.png",
-    "home": "Estac Troyes",
-    "home_logo": "https://media.api-sports.io/football/teams/110.png",
-    "away": "Lyon",
-    "away_logo": "https://media.api-sports.io/football/teams/80.png",
-    "time": "٤:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٥'",
-    "hs": 0,
-    "as": 2
-   },
-   {
-    "league": "الدوري الإنجليزي الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
-    "home": "Everton",
-    "home_logo": "https://media.api-sports.io/football/teams/45.png",
-    "away": "فولهام",
-    "away_logo": "https://media.api-sports.io/football/teams/36.png",
-    "time": "٤:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٦'",
-    "hs": 1,
-    "as": 1
-   },
-   {
-    "league": "الدوري الإنجليزي الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
-    "home": "Newcastle",
-    "home_logo": "https://media.api-sports.io/football/teams/34.png",
-    "away": "Sunderland",
-    "away_logo": "https://media.api-sports.io/football/teams/746.png",
-    "time": "٤:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٠'",
-    "hs": 0,
-    "as": 1
-   },
    {
     "league": "الدوري الألماني",
     "lg_logo": "https://media.api-sports.io/football/leagues/78.png",
@@ -69,12 +13,10 @@
     "time": "٤:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٥'",
+    "minute": "٨٦'",
     "hs": 0,
-    "as": 2
-   }
-  ],
-  "upcoming": [
+    "as": 1
+   },
    {
     "league": "الدوري الإسباني",
     "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
@@ -83,9 +25,9 @@
     "away": "Real Madrid",
     "away_logo": "https://media.api-sports.io/football/teams/541.png",
     "time": "٥:١٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
     "hs": 0,
     "as": 0
    },
@@ -97,10 +39,10 @@
     "away": "Çorum FK",
     "away_logo": "https://media.api-sports.io/football/teams/6343.png",
     "time": "٦:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
+    "hs": 1,
     "as": 0
    },
    {
@@ -111,9 +53,9 @@
     "away": "الأهلي",
     "away_logo": "https://media.api-sports.io/football/teams/1577.png",
     "time": "٦:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
     "as": 0
    },
@@ -125,11 +67,11 @@
     "away": "CS Sfaxien",
     "away_logo": "https://media.api-sports.io/football/teams/983.png",
     "time": "٦:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
+    "hs": 1,
+    "as": 1
    },
    {
     "league": "دوري أبطال أفريقيا",
@@ -139,9 +81,9 @@
     "away": "Simba",
     "away_logo": "https://media.api-sports.io/football/teams/6432.png",
     "time": "٦:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
     "as": 0
    },
@@ -153,9 +95,9 @@
     "away": "بيراميدز",
     "away_logo": "https://media.api-sports.io/football/teams/1036.png",
     "time": "٦:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
     "as": 0
    },
@@ -167,12 +109,14 @@
     "away": "Petro de Luanda",
     "away_logo": "https://media.api-sports.io/football/teams/4922.png",
     "time": "٦:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
-    "as": 0
-   },
+    "as": 1
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الفرنسي",
     "lg_logo": "https://media.api-sports.io/football/leagues/61.png",
@@ -384,6 +328,62 @@
     "minute": null,
     "hs": 2,
     "as": 3
+   },
+   {
+    "league": "الدوري الإيطالي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
+    "home": "Lazio",
+    "home_logo": "https://media.api-sports.io/football/teams/487.png",
+    "away": "Atalanta",
+    "away_logo": "https://media.api-sports.io/football/teams/499.png",
+    "time": "٤:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 2
+   },
+   {
+    "league": "الدوري الفرنسي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/61.png",
+    "home": "Estac Troyes",
+    "home_logo": "https://media.api-sports.io/football/teams/110.png",
+    "away": "Lyon",
+    "away_logo": "https://media.api-sports.io/football/teams/80.png",
+    "time": "٤:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 2
+   },
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
+    "home": "Everton",
+    "home_logo": "https://media.api-sports.io/football/teams/45.png",
+    "away": "فولهام",
+    "away_logo": "https://media.api-sports.io/football/teams/36.png",
+    "time": "٤:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 2
+   },
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
+    "home": "Newcastle",
+    "home_logo": "https://media.api-sports.io/football/teams/34.png",
+    "away": "Sunderland",
+    "away_logo": "https://media.api-sports.io/football/teams/746.png",
+    "time": "٤:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 1
    }
   ]
  },
