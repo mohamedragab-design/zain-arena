@@ -1,5 +1,10 @@
 name: assemble-apk
-on: workflow_dispatch
+on:
+  push:
+    paths:
+      - '.github/workflows/assemble-apk.yml'
+      - 'downloads/part01.b64'
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
