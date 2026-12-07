@@ -704,11 +704,11 @@ function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==und
 function mrow(m,live){
  var r=el('div','mrow');
  var lg=el('div','lg',m.league||'');r.appendChild(lg);
- if(live){var t=el('span','mlive-tag',(m.minute?m.minute+'\u2032 ':'')+'لايف');lg.appendChild(document.createTextNode(' '));lg.appendChild(t)}
+ if(live){var t=el('span','mlive-tag',(m.stale?(m.status_label||'التحديث متأخر'):((m.minute?m.minute+'\u2032 ':'')+'لايف')));lg.appendChild(document.createTextNode(' '));lg.appendChild(t)}
  var w=el('div','mteams');
  var ht=el('div','mteam home');if(m.home_logo){var i=new Image();i.src=m.home_logo;i.alt='';i.loading='lazy';ht.appendChild(i)}ht.appendChild(el('span',null,m.home));
  var res=el('div','mres');
- if(m.status==='finished'||live){res.appendChild(document.createTextNode((m.hs!=null?m.hs:0)+' - '+(m.as!=null?m.as:0)));res.appendChild(el('small',null,live?(m.minute?m.minute+'\u2032':'لايف'):(m.status_label||'انتهت')))}
+ if(m.status==='finished'||live){res.appendChild(document.createTextNode((m.hs!=null?m.hs:0)+' - '+(m.as!=null?m.as:0)));res.appendChild(el('small',null,live?(m.stale?'آخر نتيجة مؤكدة':(m.minute?m.minute+'\u2032':'لايف')):(m.status_label||'انتهت')))}
  else{res.appendChild(document.createTextNode(m.time||''));res.appendChild(el('small',null,m.status_label||''))}
  var at=el('div','mteam away');at.appendChild(el('span',null,m.away));if(m.away_logo){var i2=new Image();i2.src=m.away_logo;i2.alt='';i2.loading='lazy';at.appendChild(i2)}
  w.appendChild(ht);w.appendChild(res);w.appendChild(at);r.appendChild(w);
@@ -724,11 +724,6 @@ function renderMatches(d){
  }
  (d.today.live||[]).forEach(function(m){
   if(age>180)return;
-  var mi=parseInt(String(m.minute==null?'':m.minute).replace('+',''),10);
-  if(!isNaN(mi)&&mi>120){
-   var f={league:m.league,home:m.home,away:m.away,home_logo:m.home_logo,away_logo:m.away_logo,status:'finished',status_label:'\u0627\u0646\u062a\u0647\u062a',hs:m.hs,as:m.as};
-   liveBox.appendChild(mrow(f,false));return;
-  }
   liveBox.appendChild(mrow(m,true))
  });
  var list=document.getElementById('m-list');
