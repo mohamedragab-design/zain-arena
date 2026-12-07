@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T22:14:06.110732Z",
+ "updated_at": "2026-12-07T22:33:44.688418Z",
  "dates": {
   "2026-12-07": [
    {
@@ -97,8 +97,8 @@
    },
    {
     "league": "دوري أبطال أوروبا",
-    "home": "Viking",
-    "away": "Feyenoord",
+    "home": "فيكينج",
+    "away": "فينورد",
     "time": "٧:٤٥ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -110,8 +110,8 @@
    },
    {
     "league": "دوري أبطال أوروبا",
-    "home": "Villarreal",
-    "away": "Sabah FA",
+    "home": "فياريال",
+    "away": "صباح",
     "time": "٧:٤٥ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -124,7 +124,7 @@
    {
     "league": "الدوري المصري الممتاز",
     "home": "الاتحاد السكندري",
-    "away": "Enppi",
+    "away": "إنبي",
     "time": "٨:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -149,8 +149,8 @@
    },
    {
     "league": "دوري أبطال أوروبا",
-    "home": "AEK Athens FC",
-    "away": "Galatasaray",
+    "home": "أيك أثينا",
+    "away": "غلطة سراي",
     "time": "١٠:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -162,8 +162,8 @@
    },
    {
     "league": "دوري أبطال أوروبا",
-    "home": "AS Roma",
-    "away": "Sporting CP",
+    "home": "روما",
+    "away": "سبورتينج لشبونة",
     "time": "١٠:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -175,8 +175,8 @@
    },
    {
     "league": "دوري أبطال أوروبا",
-    "home": "Aston Villa",
-    "away": "Paris Saint Germain",
+    "home": "أستون فيلا",
+    "away": "باريس سان جيرمان",
     "time": "١٠:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -188,8 +188,8 @@
    },
    {
     "league": "دوري أبطال أوروبا",
-    "home": "Barcelona",
-    "away": "Manchester City",
+    "home": "برشلونة",
+    "away": "مانشستر سيتي",
     "time": "١٠:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -201,8 +201,8 @@
    },
    {
     "league": "دوري أبطال أوروبا",
-    "home": "Bayern München",
-    "away": "Slavia Praha",
+    "home": "بايرن ميونخ",
+    "away": "سلافيا براغ",
     "time": "١٠:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -214,8 +214,8 @@
    },
    {
     "league": "دوري أبطال أوروبا",
-    "home": "Manchester United",
-    "away": "RB Leipzig",
+    "home": "مانشستر يونايتد",
+    "away": "لايبزيج",
     "time": "١٠:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -227,8 +227,8 @@
    },
    {
     "league": "دوري أبطال أوروبا",
-    "home": "Napoli",
-    "away": "Club Brugge KV",
+    "home": "نابولي",
+    "away": "كلوب بروج",
     "time": "١٠:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
