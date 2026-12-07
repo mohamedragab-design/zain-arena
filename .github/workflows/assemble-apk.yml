@@ -1,0 +1,29 @@
+name: assemble-apk
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild APK
+        run: |
+          set -euo pipefail
+          cat downloads/part*.b64 | tr -d '[:space:]' > /tmp/a.b64
+          base64 -d /tmp/a.b64 > downloads/arena-legends.apk
+          ls -l downloads/arena-legends.apk
+          sha256sum downloads/arena-legends.apk
+          echo "ee110e0c2828f55509547a66b85c82db5e91e8770a83d40c1196a503d468b6b7  downloads/arena-legends.apk" | sha256sum -c -
+      - name: Commit APK
+        run: |
+          git config user.name "arena-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -f downloads/arena-legends.apk
+          git commit -m "Add signed arena-legends.apk"
+          git push
+      - name: Remove parts
+        run: |
+          git rm -q downloads/part*.b64
+          git commit -m "Remove APK parts"
+          git push
