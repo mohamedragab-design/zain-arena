@@ -1,9 +1,8 @@
 {
- "fetched_at": "2026-12-07T12:38:58.690024Z",
+ "fetched_at": "2026-12-07T14:02:18.599715Z",
  "today": {
   "date": "2026-12-07",
-  "live": [],
-  "upcoming": [
+  "live": [
    {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
@@ -12,12 +11,14 @@
     "away": "Al Kholood",
     "away_logo": "https://media.api-sports.io/football/teams/10509.png",
     "time": "٣:٤٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٢٠'",
     "hs": 0,
     "as": 0
-   },
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري التركي",
     "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
