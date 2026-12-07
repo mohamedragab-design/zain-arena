@@ -51,6 +51,93 @@ def plural(n, one, two, few, many):
     return '%d %s' % (n, many)
 
 
+# Arabic display names for the clubs people actually search for. Keys are the
+# backend's name_ar values; anything missing keeps the name as it came.
+TEAM_AR = {
+    'AC Milan': 'ميلان', 'Inter': 'إنتر ميلان', 'Inter Milan': 'إنتر ميلان',
+    'Juventus': 'يوفنتوس', 'Napoli': 'نابولي', 'Roma': 'روما', 'Lazio': 'لاتسيو',
+    'Fiorentina': 'فيورنتينا', 'Atalanta': 'أتالانتا', 'Bologna': 'بولونيا',
+    'Torino': 'تورينو', 'Udinese': 'أودينيزي', 'Genoa': 'جنوى', 'Como': 'كومو',
+    'Real Madrid': 'ريال مدريد', 'Barcelona': 'برشلونة', 'Atletico Madrid': 'أتلتيكو مدريد',
+    'Sevilla': 'إشبيلية', 'Real Betis': 'ريال بيتيس', 'Valencia': 'فالنسيا',
+    'Villarreal': 'فياريال', 'Athletic Club': 'أتلتيك بلباو', 'Athletic Bilbao': 'أتلتيك بلباو',
+    'Real Sociedad': 'ريال سوسيداد', 'Celta Vigo': 'سيلتا فيغو', 'Getafe': 'خيتافي',
+    'Osasuna': 'أوساسونا', 'Elche': 'إلتشي', 'Rayo Vallecano': 'رايو فايكانو',
+    'Espanyol': 'إسبانيول', 'Mallorca': 'مايوركا', 'Girona': 'جيرونا',
+    'Alaves': 'ألافيس', 'Levante': 'ليفانتي', 'Malaga': 'مالقا',
+    'Deportivo La Coruna': 'ديبورتيفو لاكورونيا', 'Racing Santander': 'راسينج سانتاندير',
+    'Manchester City': 'مانشستر سيتي', 'Manchester United': 'مانشستر يونايتد',
+    'Liverpool': 'ليفربول', 'Arsenal': 'أرسنال', 'Chelsea': 'تشيلسي',
+    'Tottenham': 'توتنهام', 'Newcastle': 'نيوكاسل', 'Aston Villa': 'أستون فيلا',
+    'Brighton': 'برايتون', 'West Ham': 'وست هام', 'Everton': 'إيفرتون',
+    'Fulham': 'فولهام', 'Crystal Palace': 'كريستال بالاس',
+    'Nottingham Forest': 'نوتنغهام فورست', 'Bournemouth': 'بورنموث',
+    'Brentford': 'برينتفورد', 'Wolves': 'وولفرهامبتون', 'Wolverhampton': 'وولفرهامبتون',
+    'Leeds': 'ليدز', 'Burnley': 'بيرنلي', 'Sunderland': 'سندرلاند',
+    'Bayern Munich': 'بايرن ميونخ', 'Borussia Dortmund': 'بوروسيا دورتموند',
+    'RB Leipzig': 'لايبزيج', 'Bayer Leverkusen': 'باير ليفركوزن',
+    'Eintracht Frankfurt': 'أينتراخت فرانكفورت', 'Stuttgart': 'شتوتغارت',
+    'Werder Bremen': 'فيردر بريمن', 'Wolfsburg': 'فولفسبورج', 'Freiburg': 'فرايبورج',
+    'Hoffenheim': 'هوفنهايم', 'Union Berlin': 'يونيون برلين', 'Mainz': 'ماينز',
+    'Augsburg': 'أوجسبورج', 'Borussia Monchengladbach': 'مونشنغلادباخ',
+    'Paris Saint Germain': 'باريس سان جيرمان', 'PSG': 'باريس سان جيرمان',
+    'Marseille': 'مارسيليا', 'Lyon': 'ليون', 'Monaco': 'موناكو', 'Lille': 'ليل',
+    'Nice': 'نيس', 'Lens': 'لانس', 'Rennes': 'رين',
+    'Benfica': 'بنفيكا', 'Porto': 'بورتو', 'Sporting CP': 'سبورتينج لشبونة',
+    'Ajax': 'أياكس', 'PSV': 'آيندهوفن', 'Feyenoord': 'فينورد',
+    'Galatasaray': 'غلطة سراي', 'Fenerbahce': 'فنربخشة', 'Besiktas': 'بشكتاش',
+    'Trabzonspor': 'طرابزون سبور', 'Olympiakos Piraeus': 'أولمبياكوس',
+    'Celtic': 'سيلتيك', 'Rangers': 'رينجرز',
+    'Al Hilal': 'الهلال', 'Al-Hilal Saudi FC': 'الهلال', 'Al Nassr': 'النصر',
+    'Al Ittihad': 'الاتحاد', 'Al Ahli': 'الأهلي', 'Al Shabab': 'الشباب',
+    'Al Taawon': 'التعاون', 'Al Ettifaq': 'الاتفاق', 'Al Fateh': 'الفتح',
+    'Al Fayha': 'الفيحاء', 'Damac': 'ضمك', 'Abha': 'أبها', 'Al Khaleej': 'الخليج',
+    'Al Riyadh': 'الرياض', 'Al Okhdood': 'الأخدود', 'Al Kholood': 'الخلود',
+    'Al Raed': 'الرائد', 'Al Wehda': 'الوحدة', 'Al Hazem': 'الحزم',
+    'Al Qadsiah': 'القادسية', 'Al Orubah': 'العروبة', 'Al Tai': 'الطائي',
+    'Pyramids': 'بيراميدز', 'Pyramids FC': 'بيراميدز', 'Zamalek': 'الزمالك',
+    'Al Ahly': 'الأهلي', 'Ismaily': 'الإسماعيلي', 'ENPPI': 'إنبي',
+    'Ceramica Cleopatra': 'سيراميكا كليوباترا', 'Al Masry': 'المصري',
+    'Future FC': 'فيوتشر', 'Modern Future': 'مودرن فيوتشر', 'Smouha': 'سموحة',
+    'El Gouna': 'الجونة', 'Pharco': 'فاركو', 'ZED': 'زد',
+    'Talaea El Gaish': 'طلائع الجيش', 'Baladeyet El Mahalla': 'بلدية المحلة',
+    'Ghazl El Mahalla': 'غزل المحلة', 'Petrojet': 'بتروجت',
+    'Al Mokawloon': 'المقاولون العرب', 'Aswan': 'أسوان',
+    'Ittihad Alexandria': 'الاتحاد السكندري', 'Al Ittihad Alexandria': 'الاتحاد السكندري',
+    'Parma': 'بارما', 'Cagliari': 'كالياري', 'Sassuolo': 'ساسولو', 'Venezia': 'فينيسيا',
+    'Lecce': 'ليتشي', 'Hellas Verona': 'فيرونا', 'Verona': 'فيرونا', 'Empoli': 'إمبولي',
+    'Pisa': 'بيزا', 'Cremonese': 'كريمونيزي', 'Monza': 'مونزا', 'Sampdoria': 'سامبدوريا',
+    'Palermo': 'باليرمو', 'Salernitana': 'ساليرنيتانا', 'Bari': 'باري', 'Spezia': 'سبيزيا',
+    'Las Palmas': 'لاس بالماس', 'Real Valladolid': 'بلد الوليد', 'Valladolid': 'بلد الوليد',
+    'Almeria': 'ألميريا', 'Cadiz': 'قادش', 'Leganes': 'ليجانيس', 'Real Oviedo': 'ريال أوفييدو',
+    'Real Zaragoza': 'ريال سرقسطة', 'Sporting Gijon': 'سبورتينج خيخون', 'Eibar': 'إيبار',
+    'Huesca': 'أويسكا', 'Mirandes': 'ميرانديس', 'Tenerife': 'تينيريفي', 'Albacete': 'ألباسيتي',
+    'Kasımpaşa': 'قاسم باشا', 'Göztepe': 'جوزتبه', 'Konyaspor': 'قونية سبور',
+    'Antalyaspor': 'أنطاليا سبور', 'Alanyaspor': 'ألانيا سبور', 'Kayserispor': 'قيصري سبور',
+    'Sivasspor': 'سيواس سبور', 'Rizespor': 'ريزا سبور', 'Samsunspor': 'سامسون سبور',
+    'PAOK': 'باوك', 'AEK Athens': 'أيك أثينا', 'Panathinaikos': 'باناثينايكوس',
+    'Club Brugge': 'كلوب بروج', 'Anderlecht': 'أندرلخت', 'AZ Alkmaar': 'أز ألكمار',
+    'Twente': 'توينتي', 'Utrecht': 'أوترخت', 'Braga': 'براغا',
+    'Vitoria Guimaraes': 'فيتوريا غيماريش', 'Strasbourg': 'ستراسبورج', 'Nantes': 'نانت',
+    'Montpellier': 'مونبلييه', 'Toulouse': 'تولوز', 'Brest': 'بريست', 'Reims': 'ريمس',
+    'Auxerre': 'أوكسير', 'Angers': 'أنجيه', 'Le Havre': 'لوهافر', 'Saint-Etienne': 'سانت إتيان',
+    'Metz': 'ميتز', 'Lorient': 'لوريان', 'Hamburger SV': 'هامبورج', 'St Pauli': 'سان باولي',
+    'Heidenheim': 'هايدنهايم', 'Bochum': 'بوخوم', 'Holstein Kiel': 'هولشتاين كيل',
+    'Ipswich': 'إبسويتش', 'Sheffield United': 'شيفيلد يونايتد', 'Norwich': 'نوريتش',
+    'Watford': 'واتفورد', 'Middlesbrough': 'ميدلسبره', 'West Brom': 'وست بروميتش',
+    'Coventry': 'كوفنتري', 'Millwall': 'ميلوول', 'Preston': 'بريستون',
+    'QPR': 'كوينز بارك رينجرز', 'Stoke': 'ستوك سيتي', 'Swansea': 'سوانزي',
+    'Cardiff': 'كارديف', 'Hull': 'هال سيتي', 'Blackburn': 'بلاكبيرن',
+    'Bristol City': 'بريستول سيتي', 'Derby': 'ديربي', 'Portsmouth': 'بورتسموث',
+    'Plymouth': 'بليموث', 'Luton': 'لوتون', 'Sheffield Wednesday': 'شيفيلد وينزداي',
+}
+
+
+def tname(n):
+    n = str(n or '')
+    return TEAM_AR.get(n, n)
+
+
 def slugify(name):
     s = str(name or '').strip()
     if not s:
@@ -148,8 +235,8 @@ def mrow(m, show_league=True):
     lg = ('<div class="lg">%s</div>' % esc(m.get('league', ''))) if show_league else ''
     hl = '<img src="%s" alt="" loading="lazy">' % esc(m['home_logo']) if m.get('home_logo') else ''
     al = '<img src="%s" alt="" loading="lazy">' % esc(m['away_logo']) if m.get('away_logo') else ''
-    ht = '<div class="mteam home">%s<span>%s</span></div>' % (hl, esc(m.get('home', '')))
-    at = '<div class="mteam away"><span>%s</span>%s</div>' % (esc(m.get('away', '')), al)
+    ht = '<div class="mteam home">%s<span>%s</span></div>' % (hl, esc(tname(m.get('home', ''))))
+    at = '<div class="mteam away"><span>%s</span>%s</div>' % (esc(tname(m.get('away', ''))), al)
     st = m.get('status')
     if st == 'finished' or (st == 'live'):
         hs = m.get('hs') if m.get('hs') is not None else 0
@@ -387,7 +474,7 @@ def main():
             if iso != cur:
                 body.append('<h2>%s</h2>' % esc(human_date(iso)))
                 cur = iso
-            body.append(mrow(m))
+            body.append(mrow(m, False))
         body.append('<p><a href="../matches/">كل مباريات اليوم</a> · <a href="../articles/">قوانين اللعبة</a></p>')
         open(path, 'w', encoding='utf-8').write(page(
             path, '%s: مباريات ونتايج | ZAIN ARENA' % name,
@@ -400,6 +487,7 @@ def main():
         if len(rows) < 3:
             continue  # not enough substance for its own page
         rows.sort(key=lambda r: r[0])
+        disp = tname(name)
         path = 'teams/%s.html' % team_slugs[name]
         lg = rows[-1][1].get('league') or ''
         played = [r for r in rows if r[1].get('status') == 'finished']
@@ -414,9 +502,9 @@ def main():
             if mine > theirs: w += 1
             elif mine < theirs: l += 1
             else: d += 1
-        body = ['<h1>مباريات %s: الجدول والنتايج</h1>' % esc(name),
+        body = ['<h1>مباريات %s: الجدول والنتايج</h1>' % esc(disp),
                 '<p>كل ماتشات %s المسجّلة على ZAIN ARENA%s، بمواعيد بتوقيت القاهرة ونتايج نهائية.</p>'
-                % (esc(name), (' في %s' % esc(lg)) if lg else ''),
+                % (esc(disp), (' في %s' % esc(lg)) if lg else ''),
                 '<a class="cta" href="%s" rel="noopener">حمّل ZAIN ARENA من جوجل بلاي</a>' % APP]
         if upcoming:
             body.append('<h2>الماتشات الجاية</h2>')
@@ -428,14 +516,14 @@ def main():
                 body.append('<p>%s: %s</p>' % (esc(human_date(iso)), mrow(m)))
         if w + d + l:
             body.append('<div class="box"><p>حصيلة %s في الماتشات المسجّلة: %d فوز، %d تعادل، %d خسارة، سجّل %d هدف واستقبل %d.</p></div>'
-                        % (esc(name), w, d, l, gf, ga))
+                        % (esc(disp), w, d, l, gf, ga))
         if lg and lg in lg_slugs:
             body.append('<p>شوف كمان <a href="../leagues/%s.html">مباريات %s</a> و<a href="../matches/">مباريات اليوم</a>.</p>'
                         % (lg_slugs[lg], esc(lg)))
         open(path, 'w', encoding='utf-8').write(page(
-            path, '%s: مباريات اليوم والنتايج | ZAIN ARENA' % name,
-            'جدول مباريات %s القادمة ونتايجها الأخيرة بمواعيد بتوقيت القاهرة. من ZAIN ARENA.' % name,
-            ''.join(body), [('matches/', 'مباريات اليوم'), ('teams/', name)]))
+            path, '%s: مباريات اليوم والنتايج | ZAIN ARENA' % disp,
+            'جدول مباريات %s القادمة ونتايجها الأخيرة بمواعيد بتوقيت القاهرة. من ZAIN ARENA.' % disp,
+            ''.join(body), [('matches/', 'مباريات اليوم'), ('teams/', disp)]))
         written += 1
         new_urls.append((path, rows[-1][0], '0.5'))
 
