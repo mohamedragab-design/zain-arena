@@ -62,6 +62,13 @@ if '<!--MLIST-->' in idx:
     idx=bake(idx,'MLIVE',live_html)
     idx=bake(idx,'MLIST',mlist)
     idx=bake(idx,'NLIST',ncards)
+    # add the new SEO hub links to the header nav once (idempotent)
+    nav_old = '<a href="articles/" style="color:var(--lime);font-weight:800">\u26bd \u0627\u0644\u0645\u0642\u0627\u0644\u0627\u062a</a>'
+    nav_new = ('<a href="matches/" style="color:var(--lime);font-weight:800">\u0645\u0628\u0627\u0631\u064a\u0627\u062a \u0627\u0644\u064a\u0648\u0645</a>'
+               '<a href="news/" style="color:var(--lime);font-weight:800">\U0001f4f0 \u0627\u0644\u0623\u062e\u0628\u0627\u0631</a>' + nav_old)
+    if nav_old in idx and 'href="matches/"' not in idx:
+        idx = idx.replace(nav_old, nav_new, 1)
+        print('header nav: added matches/news links')
     open('index.html','w').write(idx)
     print('baked static html into index.html')
 else:
