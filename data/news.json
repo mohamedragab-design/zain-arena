@@ -1,65 +1,65 @@
 {
- "fetched_at": "2026-12-07T03:44:09.033822Z",
+ "fetched_at": "2026-12-07T04:54:51.684135Z",
  "news": [
+  {
+   "title": "مواجهة مرتقبة اليوم: Kasımpaşa يلتقي Göztepe في الدوري التركي",
+   "snippet": "تتجه الأنظار اليوم إلى استاد Recep Tayyip Erdoğan Stadı لمتابعة لقاء Kasımpaşa ضد Göztepe ضمن منافسات الدوري التركي الساعة 17:00 بتوقيت غرينتش.",
+   "time_ago": "منذ ساعة",
+   "image": "https://media.api-sports.io/football/teams/1004.png"
+  },
+  {
+   "title": "مواجهة مرتقبة اليوم: Fiorentina يلتقي Cagliari في الدوري الإيطالي",
+   "snippet": "تتجه الأنظار اليوم إلى استاد Stadio Artemio Franchi لمتابعة لقاء Fiorentina ضد Cagliari ضمن منافسات الدوري الإيطالي الساعة 19:45 بتوقيت غرينتش.",
+   "time_ago": "منذ ساعة",
+   "image": "https://media.api-sports.io/football/teams/502.png"
+  },
+  {
+   "title": "مواجهة مرتقبة اليوم: Venezia يلتقي Sassuolo في الدوري الإيطالي",
+   "snippet": "تتجه الأنظار اليوم إلى استاد Stadio Pier Luigi Penzo لمتابعة لقاء Venezia ضد Sassuolo ضمن منافسات الدوري الإيطالي الساعة 17:30 بتوقيت غرينتش.",
+   "time_ago": "منذ ساعة",
+   "image": "https://media.api-sports.io/football/teams/517.png"
+  },
+  {
+   "title": "مواجهة مرتقبة اليوم: Sevilla يلتقي Malaga في الدوري الإسباني",
+   "snippet": "تتجه الأنظار اليوم إلى استاد Estadio Ramón Sánchez-Pizjuán لمتابعة لقاء Sevilla ضد Malaga ضمن منافسات الدوري الإسباني الساعة 20:00 بتوقيت غرينتش.",
+   "time_ago": "منذ ساعة",
+   "image": "https://media.api-sports.io/football/teams/536.png"
+  },
+  {
+   "title": "مواجهة مرتقبة اليوم: Abha يلتقي الخلود في دوري روشن السعودي",
+   "snippet": "تتجه الأنظار اليوم إلى استاد Prince Sultan bin Abdulaziz Sports City Stadium لمتابعة لقاء Abha ضد الخلود ضمن منافسات دوري روشن السعودي الساعة 13:40 بتوقيت غرينتش.",
+   "time_ago": "منذ ساعة",
+   "image": "https://media.api-sports.io/football/teams/2951.png"
+  },
   {
    "title": "Rennes يحسم المواجهة أمام Stade Brestois 29 بنتيجة 4-3 في الدوري الفرنسي",
    "snippet": "انتهت مواجهة Rennes أمام Stade Brestois 29 بنتيجة 4-3 على استاد Roazhon Park ضمن منافسات الدوري الفرنسي.",
-   "time_ago": "منذ 8 ساعات",
+   "time_ago": "منذ 9 ساعات",
    "image": "https://media.api-sports.io/football/teams/94.png"
   },
   {
    "title": "SV Elversberg يحسم المواجهة أمام VfB Stuttgart بنتيجة 5-2 في الدوري الألماني",
    "snippet": "انتهت مواجهة SV Elversberg أمام VfB Stuttgart بنتيجة 5-2 على استاد Ursapharm-Arena an der Kaiserlinde ضمن منافسات الدوري الألماني.",
-   "time_ago": "منذ 8 ساعات",
+   "time_ago": "منذ 9 ساعات",
    "image": "https://media.api-sports.io/football/teams/1660.png"
   },
   {
    "title": "تغطية مباشرة: Gençlerbirliği S.K. (0) ضد Eyüpspor (0) في الدوري التركي",
    "snippet": "متابعة حية لمواجهة Gençlerbirliği S.K. وEyüpspor ضمن منافسات الدوري التركي على استاد Eryaman Stadyumu عند الدقيقة 89.",
-   "time_ago": "منذ 12 ساعة",
+   "time_ago": "منذ 13 ساعة",
    "image": "https://media.api-sports.io/football/teams/997.png"
   },
   {
    "title": "تغطية مباشرة: Black Bulls Maputo (2) ضد USM Alger (3) في كأس الكونفدرالية الأفريقية",
    "snippet": "متابعة حية لمواجهة Black Bulls Maputo وUSM Alger ضمن منافسات كأس الكونفدرالية الأفريقية على استاد World عند الدقيقة 85.",
-   "time_ago": "منذ 12 ساعة",
+   "time_ago": "منذ 13 ساعة",
    "image": "https://media.api-sports.io/football/teams/19859.png"
   },
   {
    "title": "تغطية مباشرة: Estac Troyes (0) ضد Lyon (1) في الدوري الفرنسي",
    "snippet": "متابعة حية لمواجهة Estac Troyes وLyon ضمن منافسات الدوري الفرنسي على استاد Stade de l'Aube عند الدقيقة 45.",
-   "time_ago": "منذ 12 ساعة",
+   "time_ago": "منذ 13 ساعة",
    "image": "https://media.api-sports.io/football/teams/110.png"
-  },
-  {
-   "title": "Beşiktaş يحسم المواجهة أمام Samsunspor بنتيجة 6-2 في الدوري التركي",
-   "snippet": "انتهت مواجهة Beşiktaş أمام Samsunspor بنتيجة 6-2 على استاد Tüpraş Stadium ضمن منافسات الدوري التركي.",
-   "time_ago": "منذ 12 ساعة",
-   "image": "https://media.api-sports.io/football/teams/549.png"
-  },
-  {
-   "title": "تغطية مباشرة: Erzurumspor FK (0) ضد Kocaelispor (0) في الدوري التركي",
-   "snippet": "متابعة حية لمواجهة Erzurumspor FK وKocaelispor ضمن منافسات الدوري التركي على استاد Kazım Karabekir Stadyumu عند الدقيقة 14.",
-   "time_ago": "منذ 16 ساعة",
-   "image": "https://media.api-sports.io/football/teams/1009.png"
-  },
-  {
-   "title": "تغطية مباشرة: FC Schalke 04 (0) ضد Borussia Dortmund (0) في الدوري الألماني",
-   "snippet": "متابعة حية لمواجهة FC Schalke 04 وBorussia Dortmund ضمن منافسات الدوري الألماني على استاد VELTINS-Arena عند الدقيقة 15.",
-   "time_ago": "منذ يوم",
-   "image": "https://media.api-sports.io/football/teams/174.png"
-  },
-  {
-   "title": "مواجهة مرتقبة اليوم: AC Milan يلتقي Parma في الدوري الإيطالي",
-   "snippet": "تتجه الأنظار اليوم إلى استاد San Siro/Giuseppe Meazza لمتابعة لقاء AC Milan ضد Parma ضمن منافسات الدوري الإيطالي الساعة 19:45 بتوقيت غرينتش.",
-   "time_ago": "منذ يوم",
-   "image": "https://media.api-sports.io/football/teams/489.png"
-  },
-  {
-   "title": "Juventus يحسم المواجهة أمام Udinese بنتيجة 4-0 في الدوري الإيطالي",
-   "snippet": "انتهت مواجهة Juventus أمام Udinese بنتيجة 4-0 على استاد Allianz Stadium ضمن منافسات الدوري الإيطالي.",
-   "time_ago": "منذ يوم",
-   "image": "https://media.api-sports.io/football/teams/496.png"
   }
  ]
 }
