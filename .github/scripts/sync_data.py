@@ -1,4 +1,4 @@
-import json,urllib.request,datetime,os,time
+import json,urllib.request,datetime,os,time,re
 H='https://2.31.182.159/api/v1'
 TZ='Africa/Cairo'
 os.environ['TZ']=TZ
@@ -8,8 +8,73 @@ def get(u):
     return json.load(urllib.request.urlopen(r,timeout=30))
 today=datetime.date.today().isoformat()
 tom=(datetime.date.today()+datetime.timedelta(days=1)).isoformat()
-TEAMS_AR={'Abha':'أبها','Al Diriyah':'الدرعية','Al Shabab':'الشباب','Al Taawon':'التعاون','Al-Hilal Saudi FC':'الهلال','Fulham':'فولهام','Tottenham':'توتنهام'}
+TEAMS_AR={
+    'AC Milan': 'ميلان', 'Inter': 'إنتر ميلان', 'Inter Milan': 'إنتر ميلان', 'Juventus': 'يوفنتوس',
+    'Napoli': 'نابولي', 'Roma': 'روما', 'Lazio': 'لاتسيو', 'Fiorentina': 'فيورنتينا',
+    'Atalanta': 'أتالانتا', 'Bologna': 'بولونيا', 'Torino': 'تورينو', 'Udinese': 'أودينيزي',
+    'Genoa': 'جنوى', 'Como': 'كومو', 'Real Madrid': 'ريال مدريد', 'Barcelona': 'برشلونة',
+    'Atletico Madrid': 'أتلتيكو مدريد', 'Sevilla': 'إشبيلية', 'Real Betis': 'ريال بيتيس', 'Valencia': 'فالنسيا',
+    'Villarreal': 'فياريال', 'Athletic Club': 'أتلتيك بلباو', 'Athletic Bilbao': 'أتلتيك بلباو', 'Real Sociedad': 'ريال سوسيداد',
+    'Celta Vigo': 'سيلتا فيغو', 'Getafe': 'خيتافي', 'Osasuna': 'أوساسونا', 'Elche': 'إلتشي',
+    'Rayo Vallecano': 'رايو فايكانو', 'Espanyol': 'إسبانيول', 'Mallorca': 'مايوركا', 'Girona': 'جيرونا',
+    'Alaves': 'ألافيس', 'Levante': 'ليفانتي', 'Malaga': 'مالقة', 'Deportivo La Coruna': 'ديبورتيفو لاكورونيا',
+    'Racing Santander': 'راسينج سانتاندير', 'Manchester City': 'مانشستر سيتي', 'Manchester United': 'مانشستر يونايتد', 'Liverpool': 'ليفربول',
+    'Arsenal': 'أرسنال', 'Chelsea': 'تشيلسي', 'Tottenham': 'توتنهام', 'Newcastle': 'نيوكاسل',
+    'Aston Villa': 'أستون فيلا', 'Brighton': 'برايتون', 'West Ham': 'وست هام', 'Everton': 'إيفرتون',
+    'Fulham': 'فولهام', 'Crystal Palace': 'كريستال بالاس', 'Nottingham Forest': 'نوتنغهام فورست', 'Bournemouth': 'بورنموث',
+    'Brentford': 'برينتفورد', 'Wolves': 'وولفرهامبتون', 'Wolverhampton': 'وولفرهامبتون', 'Leeds': 'ليدز',
+    'Burnley': 'بيرنلي', 'Sunderland': 'سندرلاند', 'Bayern Munich': 'بايرن ميونخ', 'Borussia Dortmund': 'بوروسيا دورتموند',
+    'RB Leipzig': 'لايبزيج', 'Bayer Leverkusen': 'باير ليفركوزن', 'Eintracht Frankfurt': 'أينتراخت فرانكفورت', 'Stuttgart': 'شتوتغارت',
+    'Werder Bremen': 'فيردر بريمن', 'Wolfsburg': 'فولفسبورج', 'Freiburg': 'فرايبورج', 'Hoffenheim': 'هوفنهايم',
+    'Union Berlin': 'يونيون برلين', 'Mainz': 'ماينز', 'Augsburg': 'أوجسبورج', 'Borussia Monchengladbach': 'مونشنغلادباخ',
+    'Paris Saint Germain': 'باريس سان جيرمان', 'PSG': 'باريس سان جيرمان', 'Marseille': 'مارسيليا', 'Lyon': 'ليون',
+    'Monaco': 'موناكو', 'Lille': 'ليل', 'Nice': 'نيس', 'Lens': 'لانس',
+    'Rennes': 'رين', 'Benfica': 'بنفيكا', 'Porto': 'بورتو', 'Sporting CP': 'سبورتينج لشبونة',
+    'Ajax': 'أياكس', 'PSV': 'آيندهوفن', 'Feyenoord': 'فينورد', 'Galatasaray': 'غلطة سراي',
+    'Fenerbahce': 'فنربخشة', 'Besiktas': 'بشكتاش', 'Trabzonspor': 'طرابزون سبور', 'Olympiakos Piraeus': 'أولمبياكوس',
+    'Celtic': 'سيلتيك', 'Rangers': 'رينجرز', 'Al Hilal': 'الهلال', 'Al-Hilal Saudi FC': 'الهلال',
+    'Al Nassr': 'النصر', 'Al Ittihad': 'الاتحاد', 'Al Ahli': 'الأهلي', 'Al Shabab': 'الشباب',
+    'Al Taawon': 'التعاون', 'Al Ettifaq': 'الاتفاق', 'Al Fateh': 'الفتح', 'Al Fayha': 'الفيحاء',
+    'Damac': 'ضمك', 'Abha': 'أبها', 'Al Khaleej': 'الخليج', 'Al Riyadh': 'الرياض',
+    'Al Okhdood': 'الأخدود', 'Al Kholood': 'الخلود', 'Al Raed': 'الرائد', 'Al Wehda': 'الوحدة',
+    'Al Hazem': 'الحزم', 'Al Qadsiah': 'القادسية', 'Al Orubah': 'العروبة', 'Al Tai': 'الطائي',
+    'Pyramids': 'بيراميدز', 'Pyramids FC': 'بيراميدز', 'Zamalek': 'الزمالك', 'Al Ahly': 'الأهلي',
+    'Ismaily': 'الإسماعيلي', 'ENPPI': 'إنبي', 'Ceramica Cleopatra': 'سيراميكا كليوباترا', 'Al Masry': 'المصري',
+    'Future FC': 'فيوتشر', 'Modern Future': 'مودرن فيوتشر', 'Smouha': 'سموحة', 'El Gouna': 'الجونة',
+    'Pharco': 'فاركو', 'ZED': 'زد', 'Talaea El Gaish': 'طلائع الجيش', 'Baladeyet El Mahalla': 'بلدية المحلة',
+    'Ghazl El Mahalla': 'غزل المحلة', 'Petrojet': 'بتروجت', 'Al Mokawloon': 'المقاولون العرب', 'Aswan': 'أسوان',
+    'Ittihad Alexandria': 'الاتحاد السكندري', 'Al Ittihad Alexandria': 'الاتحاد السكندري', 'Parma': 'بارما', 'Cagliari': 'كالياري',
+    'Sassuolo': 'ساسولو', 'Venezia': 'فينيسيا', 'Lecce': 'ليتشي', 'Hellas Verona': 'فيرونا',
+    'Verona': 'فيرونا', 'Empoli': 'إمبولي', 'Pisa': 'بيزا', 'Cremonese': 'كريمونيزي',
+    'Monza': 'مونزا', 'Sampdoria': 'سامبدوريا', 'Palermo': 'باليرمو', 'Salernitana': 'ساليرنيتانا',
+    'Bari': 'باري', 'Spezia': 'سبيزيا', 'Las Palmas': 'لاس بالماس', 'Real Valladolid': 'بلد الوليد',
+    'Valladolid': 'بلد الوليد', 'Almeria': 'ألميريا', 'Cadiz': 'قادش', 'Leganes': 'ليجانيس',
+    'Real Oviedo': 'ريال أوفييدو', 'Real Zaragoza': 'ريال سرقسطة', 'Sporting Gijon': 'سبورتينج خيخون', 'Eibar': 'إيبار',
+    'Huesca': 'أويسكا', 'Mirandes': 'ميرانديس', 'Tenerife': 'تينيريفي', 'Albacete': 'ألباسيتي',
+    'Kasımpaşa': 'قاسم باشا', 'Göztepe': 'جوزتبه', 'Konyaspor': 'قونية سبور', 'Antalyaspor': 'أنطاليا سبور',
+    'Alanyaspor': 'ألانيا سبور', 'Kayserispor': 'قيصري سبور', 'Sivasspor': 'سيواس سبور', 'Rizespor': 'ريزا سبور',
+    'Samsunspor': 'سامسون سبور', 'PAOK': 'باوك', 'AEK Athens': 'أيك أثينا', 'Panathinaikos': 'باناثينايكوس',
+    'Club Brugge': 'كلوب بروج', 'Anderlecht': 'أندرلخت', 'AZ Alkmaar': 'أز ألكمار', 'Twente': 'توينتي',
+    'Utrecht': 'أوترخت', 'Braga': 'براغا', 'Vitoria Guimaraes': 'فيتوريا غيماريش', 'Strasbourg': 'ستراسبورج',
+    'Nantes': 'نانت', 'Montpellier': 'مونبلييه', 'Toulouse': 'تولوز', 'Brest': 'بريست',
+    'Reims': 'ريمس', 'Auxerre': 'أوكسير', 'Angers': 'أنجيه', 'Le Havre': 'لوهافر',
+    'Saint-Etienne': 'سانت إتيان', 'Metz': 'ميتز', 'Lorient': 'لوريان', 'Hamburger SV': 'هامبورج',
+    'St Pauli': 'سان باولي', 'Heidenheim': 'هايدنهايم', 'Bochum': 'بوخوم', 'Holstein Kiel': 'هولشتاين كيل',
+    'Ipswich': 'إبسويتش', 'Sheffield United': 'شيفيلد يونايتد', 'Norwich': 'نوريتش', 'Watford': 'واتفورد',
+    'Middlesbrough': 'ميدلسبره', 'West Brom': 'وست بروميتش', 'Coventry': 'كوفنتري', 'Millwall': 'ميلوول',
+    'Preston': 'بريستون', 'QPR': 'كوينز بارك رينجرز', 'Stoke': 'ستوك سيتي', 'Swansea': 'سوانزي',
+    'Cardiff': 'كارديف', 'Hull': 'هال سيتي', 'Blackburn': 'بلاكبيرن', 'Bristol City': 'بريستول سيتي',
+    'Derby': 'ديربي', 'Portsmouth': 'بورتسموث', 'Plymouth': 'بليموث', 'Luton': 'لوتون',
+    'Sheffield Wednesday': 'شيفيلد وينزداي', 'Viking': 'فيكينج', 'Sabah FA': 'صباح', 'AEK Athens FC': 'أيك أثينا',
+    'Enppi': 'إنبي', 'Stade Brestois 29': 'بريستوا', 'SV Elversberg': 'إلفرسبيرج', 'VfB Stuttgart': 'شتوتغارت',
+    'Gençlerbirliği S.K.': 'جنتشلربيرليجي', 'Eyüpspor': 'أيوب سبور', 'Club Brugge KV': 'كلوب بروج', 'Slavia Praha': 'سلافيا براغ',
+    'AS Roma': 'روما', 'Bayern München': 'بايرن ميونخ', 'Stade Rennais': 'رين',
+}
 def tar(n): return TEAMS_AR.get(n,n)
+_KEYS=sorted(TEAMS_AR, key=len, reverse=True)
+_PAT=re.compile(r'(?<![A-Za-z])(' + '|'.join(re.escape(k) for k in _KEYS) + r')(?![A-Za-z])')
+def loc(s):
+    return _PAT.sub(lambda m: TEAMS_AR[m.group(1)], s or '')
 def _mins(v):
     try:
         return int(str(v).strip().replace('+',''))
@@ -39,7 +104,7 @@ now=datetime.datetime.utcnow().isoformat()+'Z'
 out={'fetched_at':now,'today':day(today),'tomorrow':day(tom)}
 json.dump(out,open('data/matches.json','w'),ensure_ascii=False,indent=1)
 h=get(f'{H}/client/home?sport=football')['data']
-news=[{'title':n['title'],'snippet':(n.get('content') or '')[:220],'time_ago':n.get('time_ago'),
+news=[{'title':loc(n['title']),'snippet':loc(n.get('content') or '')[:220],'time_ago':n.get('time_ago'),
        'image':n.get('cover_url') or n.get('media_url')} for n in h['latest_news'][:12]]
 json.dump({'fetched_at':now,'news':news},open('data/news.json','w'),ensure_ascii=False,indent=1)
 print('synced', now)
@@ -89,3 +154,4 @@ if '<!--MLIST-->' in idx:
     print('baked static html into index.html')
 else:
     print('bake markers missing in index.html, skipped')
+
