@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T20:11:28.335288Z",
+ "updated_at": "2026-12-07T21:09:31.234167Z",
  "dates": {
   "2026-12-07": [
    {
@@ -9,9 +9,9 @@
     "time": "٩:٤٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١١'",
-    "hs": 0,
-    "as": 0,
+    "minute": "٥١'",
+    "hs": 2,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/502.png",
     "away_logo": "https://media.api-sports.io/football/teams/490.png"
    },
@@ -20,11 +20,11 @@
     "home": "Sevilla",
     "away": "Malaga",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
+    "hs": 2,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/536.png",
     "away_logo": "https://media.api-sports.io/football/teams/535.png"
    },

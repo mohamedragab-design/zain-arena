@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T20:11:26.791489Z",
+ "fetched_at": "2026-12-07T21:09:28.602037Z",
  "today": {
   "date": "2026-12-07",
   "live": [
@@ -13,12 +13,10 @@
     "time": "٩:٤٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١١'",
-    "hs": 0,
-    "as": 0
-   }
-  ],
-  "upcoming": [
+    "minute": "٥١'",
+    "hs": 2,
+    "as": 1
+   },
    {
     "league": "الدوري الإسباني",
     "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
@@ -27,13 +25,14 @@
     "away": "Malaga",
     "away_logo": "https://media.api-sports.io/football/teams/535.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
+    "hs": 2,
+    "as": 1
    }
   ],
+  "upcoming": [],
   "finished": [
    {
     "league": "دوري روشن السعودي",
