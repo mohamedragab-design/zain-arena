@@ -16,12 +16,15 @@ jobs:
         run: python3 .github/scripts/build_pages.py
       - name: Build league standings pages
         run: python3 .github/scripts/build_standings.py
+      - name: Build match report pages
+        run: python3 .github/scripts/build_reports.py
       - name: Commit updated data and pages
         run: |
           git config user.name "zainarena-sync"
           git config user.email "sync@zainarena.site"
           git add data/matches.json data/news.json data/history.json index.html sitemap.xml matches leagues teams
           if [ -d standings ]; then git add standings; fi
+          if [ -d reports ]; then git add reports; fi
           if [ -f data/standings_cache.json ]; then git add data/standings_cache.json; fi
           git diff --cached --quiet || git commit -m "Sync data and rebuild SEO pages"
           git push
