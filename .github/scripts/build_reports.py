@@ -183,7 +183,7 @@ def main():
                         '<p>انتهت مباراة %s و%s يوم %s في %s بنتيجة %d-%d، يعني %s.</p>'
                         % (esc(nm(home)), esc(nm(away)), esc(human_date(iso)), esc(lg_name), hs, as_, esc(verdict)),
                         '<div class="score"><div class="side">%s<span>%s</span></div>'
-                        '<div class="num">%d - %d</div><div class="side"><span>%s</span>%s</div></div>'
+                        '<div class="num" dir="ltr">%d - %d</div><div class="side"><span>%s</span>%s</div></div>'
                         % (('<img src="%s" alt="" loading="lazy">' % esc(m['home_logo'])) if m.get('home_logo') else '',
                            esc(nm(home)), hs, as_, esc(nm(away)),
                            ('<img src="%s" alt="" loading="lazy">' % esc(m['away_logo'])) if m.get('away_logo') else ''),
