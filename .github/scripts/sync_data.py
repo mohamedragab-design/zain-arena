@@ -69,6 +69,13 @@ TEAMS_AR={
     'Enppi': 'إنبي', 'Stade Brestois 29': 'بريستوا', 'SV Elversberg': 'إلفرسبيرج', 'VfB Stuttgart': 'شتوتغارت',
     'Gençlerbirliği S.K.': 'جنتشلربيرليجي', 'Eyüpspor': 'أيوب سبور', 'Club Brugge KV': 'كلوب بروج', 'Slavia Praha': 'سلافيا براغ',
     'AS Roma': 'روما', 'Bayern München': 'بايرن ميونخ', 'Stade Rennais': 'رين',
+    'Black Bulls Maputo': 'بلاك بولز مابوتو', 'USM Alger': 'اتحاد الجزائر', 'Estac Troyes': 'إستاك تروا',
+    'Eryaman Stadyumu': 'ملعب إريامان', 'Estadio Ramón Sánchez-Pizjuán': 'ملعب رامون سانشيز بيزخوان',
+    'Estadio Ramón Sánchez-Pizjuán, Sevilla': 'ملعب رامون سانشيز بيزخوان بإشبيلية',
+    'Roazhon Park': 'ملعب روازون بارك', "Stade de l'Aube": 'ملعب ستاد دي لوب',
+    'Stadio Artemio Franchi': 'ملعب أرتيميو فرانكي', 'Stadio Pier Luigi Penzo': 'ملعب بيير لويجي بينزو',
+    'Ursapharm-Arena an der Kaiserslautern': 'ملعب أورسافارم أرينا',
+    'Prince Sultan bin Abdulaziz Sports City Stadium': 'مدينة الأمير سلطان بن عبدالعزيز الرياضية',
 }
 def tar(n): return TEAMS_AR.get(n,n)
 _KEYS=sorted(TEAMS_AR, key=len, reverse=True)
@@ -80,17 +87,16 @@ def _mins(v):
         return int(str(v).strip().replace('+',''))
     except Exception:
         return None
-STALE_MIN=120
-STALE_HOURS=4
+STALE_MIN=120      # a live match cannot be past 120' and still be live
+STALE_HOURS=4      # or still be 'live' more than 4h after kickoff
 def _kickoff(dt,t):
     try:
         return datetime.datetime.strptime(dt+' '+str(t).strip(),'%Y-%m-%d %I:%M %p')
     except Exception:
         return None
 def mark_stale(ms,dt):
-    """A live match the feed stopped updating is NOT finished.
-    Freeze the minute counter and say the result is not confirmed yet;
-    finished comes only from the provider's finished list."""
+    # A live match the provider stopped updating is NOT finished.
+    # Freeze the minute counter and label the result unconfirmed; 'انتهت' comes only from the provider's finished list.
     now=datetime.datetime.now()
     for m in ms:
         mi=_mins(m.get('minute'))
@@ -99,12 +105,10 @@ def mark_stale(ms,dt):
         if (mi is not None and mi>STALE_MIN) or late:
             m['stale']=True
             m['minute']=None
-            m['status_label']='\u0627\u0644\u062a\u062d\u062f\u064a\u062b \u0645\u062a\u0623\u062e\u0631'
+            m['status_label']='\u0627\u0644\u062a\u062d\u062f\u064a\u062b \u0645\u062a\u0623\u062e\u0631'   # التحديث متأخر
         else:
             m['stale']=False
     return ms
-
-
 def day(dt):
     d=get(f'{H}/client/matches?date={dt}&tz={TZ}')['data']
     keep=lambda ms:[{'league':m['league']['name_ar'],'lg_logo':m['league']['logo_url'],
@@ -115,6 +119,7 @@ def day(dt):
     live=keep(d.get('live_matches') or d.get('live') or [])
     up=keep(d.get('upcoming_matches') or d.get('scheduled') or [])
     fin=keep(d.get('finished_matches') or d.get('finished') or [])
+    # never decide 'finished' from elapsed time: the provider's finished list is the only source of truth
     return {'date':dt,'live':mark_stale(live,dt),'upcoming':up,'finished':fin}
 now=datetime.datetime.utcnow().isoformat()+'Z'
 out={'fetched_at':now,'today':day(today),'tomorrow':day(tom)}
@@ -132,8 +137,8 @@ def esc(s):
 def mrow(m,live):
     lg='<div class="lg">'+esc(m['league'])
     if live:
-        _tag=(m['status_label'] if m.get('stale') else ((str(m['minute'])+'\u2032 ') if m['minute'] else '')+'\u0644\u0627\u064a\u0641')
-        lg+=' <span class="mlive-tag">'+_tag+'</span>'
+        _t=(m.get('status_label') or '\u0627\u0644\u062a\u062d\u062f\u064a\u062b \u0645\u062a\u0623\u062e\u0631') if m.get('stale') else (((str(m['minute'])+'\u2032 ') if m['minute'] else '')+'لايف')
+        lg+=' <span class="mlive-tag">'+_t+'</span>'
     lg+='</div>'
     ht='<div class="mteam home">'+('<img src="%s" alt="" loading="lazy">'%esc(m['home_logo']) if m.get('home_logo') else '')+'<span>'+esc(m['home'])+'</span></div>'
     at='<div class="mteam away"><span>'+esc(m['away'])+'</span>'+('<img src="%s" alt="" loading="lazy">'%esc(m['away_logo']) if m.get('away_logo') else '')+'</div>'
@@ -141,11 +146,9 @@ def mrow(m,live):
         hs=m['hs'] if m['hs'] is not None else 0
         as_=m['as'] if m['as'] is not None else 0
         if live and m.get('stale'):
-            small='\u0622\u062e\u0631 \u0646\u062a\u064a\u062c\u0629 \u0645\u0624\u0643\u062f\u0629'
-        elif live:
-            small=(str(m['minute'])+'\u2032') if m['minute'] else '\u0644\u0627\u064a\u0641'
+            small='\u0622\u062e\u0631 \u0646\u062a\u064a\u062c\u0629 \u0645\u0624\u0643\u062f\u0629'   # آخر نتيجة مؤكدة
         else:
-            small=(m['status_label'] or '\u0627\u0646\u062a\u0647\u062a')
+            small=(str(m['minute'])+'\u2032') if live and m['minute'] else ('لايف' if live else (m['status_label'] or 'انتهت'))
         res='<div class="mres">%s - %s<small>%s</small></div>'%(hs,as_,esc(small))
     else:
         res='<div class="mres">%s<small>%s</small></div>'%(esc(m['time']),esc(m['status_label']))
