@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T16:37:54.556374Z",
+ "updated_at": "2026-12-07T17:40:37.022902Z",
  "dates": {
   "2026-12-07": [
    {
@@ -7,9 +7,9 @@
     "home": "Kasımpaşa",
     "away": "Göztepe",
     "time": "٧:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣١'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/1004.png",
