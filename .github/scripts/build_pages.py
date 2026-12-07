@@ -15,11 +15,12 @@ pages:
 Nothing here invents data: every line comes from the app backend.
 Run from the repository root. Safe to re-run: output is deterministic.
 """
-import json, os, re, sys, html, datetime, hashlib, unicodedata
+import json, os, re, sys, html, datetime, hashlib, unicodedata, time
 
 BASE = 'https://zainarena.site'
 TZ = 'Africa/Cairo'
 os.environ['TZ'] = TZ
+time.tzset()
 WINDOW_DAYS = 30
 
 AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
