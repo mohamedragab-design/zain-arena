@@ -1,33 +1,7 @@
 {
- "updated_at": "2026-12-07T21:09:31.234167Z",
+ "updated_at": "2026-12-07T22:11:44.351764Z",
  "dates": {
   "2026-12-07": [
-   {
-    "league": "الدوري الإيطالي",
-    "home": "Fiorentina",
-    "away": "Cagliari",
-    "time": "٩:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥١'",
-    "hs": 2,
-    "as": 1,
-    "home_logo": "https://media.api-sports.io/football/teams/502.png",
-    "away_logo": "https://media.api-sports.io/football/teams/490.png"
-   },
-   {
-    "league": "الدوري الإسباني",
-    "home": "Sevilla",
-    "away": "Malaga",
-    "time": "١٠:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "HT",
-    "hs": 2,
-    "as": 1,
-    "home_logo": "https://media.api-sports.io/football/teams/536.png",
-    "away_logo": "https://media.api-sports.io/football/teams/535.png"
-   },
    {
     "league": "دوري روشن السعودي",
     "home": "أبها",
@@ -66,6 +40,32 @@
     "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/517.png",
     "away_logo": "https://media.api-sports.io/football/teams/488.png"
+   },
+   {
+    "league": "الدوري الإيطالي",
+    "home": "Fiorentina",
+    "away": "Cagliari",
+    "time": "٩:٤٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 3,
+    "as": 1,
+    "home_logo": "https://media.api-sports.io/football/teams/502.png",
+    "away_logo": "https://media.api-sports.io/football/teams/490.png"
+   },
+   {
+    "league": "الدوري الإسباني",
+    "home": "Sevilla",
+    "away": "Malaga",
+    "time": "١٠:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 6,
+    "as": 1,
+    "home_logo": "https://media.api-sports.io/football/teams/536.png",
+    "away_logo": "https://media.api-sports.io/football/teams/535.png"
    }
   ],
   "2026-12-08": [
