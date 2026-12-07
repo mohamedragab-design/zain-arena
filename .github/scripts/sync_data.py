@@ -1,7 +1,8 @@
-import json,urllib.request,datetime,os
+import json,urllib.request,datetime,os,time
 H='https://2.31.182.159/api/v1'
 TZ='Africa/Cairo'
 os.environ['TZ']=TZ
+time.tzset()
 def get(u):
     r=urllib.request.Request(u,headers={'User-Agent':'zainarena-site-sync'})
     return json.load(urllib.request.urlopen(r,timeout=30))
