@@ -40,6 +40,17 @@ def esc(s):
     return html.escape(str('' if s is None else s), quote=True)
 
 
+def plural(n, one, two, few, many):
+    """Arabic counted noun: 1 / 2 / 3-10 / 11+."""
+    if n == 1:
+        return one
+    if n == 2:
+        return two
+    if 3 <= n <= 10:
+        return '%d %s' % (n, few)
+    return '%d %s' % (n, many)
+
+
 def slugify(name):
     s = str(name or '').strip()
     if not s:
@@ -133,8 +144,8 @@ def page(slug_path, title, desc, body, crumbs, jsonld_extra=None, canonical=None
        esc(title.split(' | ')[0]), esc(desc), ldhtml, CSS, crumb_html, body, APP)
 
 
-def mrow(m):
-    lg = '<div class="lg">%s</div>' % esc(m.get('league', ''))
+def mrow(m, show_league=True):
+    lg = ('<div class="lg">%s</div>' % esc(m.get('league', ''))) if show_league else ''
     hl = '<img src="%s" alt="" loading="lazy">' % esc(m['home_logo']) if m.get('home_logo') else ''
     al = '<img src="%s" alt="" loading="lazy">' % esc(m['away_logo']) if m.get('away_logo') else ''
     ht = '<div class="mteam home">%s<span>%s</span></div>' % (hl, esc(m.get('home', '')))
@@ -271,11 +282,13 @@ def main():
             continue
         groups = group_by_league(ms)
         body = ["<h1>مباريات %s</h1>" % esc(human_date(iso))]
-        body.append("<p>%d مباراة في %d بطولة، المواعيد بتوقيت القاهرة.</p>" % (len(ms), len(groups)))
+        body.append("<p>%s في %s، المواعيد بتوقيت القاهرة.</p>" % (
+            plural(len(ms), 'مباراة واحدة', 'مباراتين', 'مباريات', 'مباراة'),
+            plural(len(groups), 'بطولة واحدة', 'بطولتين', 'بطولات', 'بطولة')))
         body.append('<a class="cta" href="%s" rel="noopener">حمّل ZAIN ARENA من جوجل بلاي</a>' % APP)
         for lg_name, lms in groups.items():
             body.append('<h2>%s</h2>' % esc(lg_name))
-            body.extend(mrow(m) for m in lms)
+            body.extend(mrow(m, False) for m in lms)
         # day navigation
         idx = all_dates.index(iso)
         nav = ['<div class="days">']
@@ -293,25 +306,36 @@ def main():
         open(path, 'w', encoding='utf-8').write(page(
             path, 'مباريات %s والنتايج | ZAIN ARENA' % human_date(iso),
             'جدول مباريات %s في كل البطولات ونتايجها، بمواعيد بتوقيت القاهرة. من ZAIN ARENA.' % human_date(iso),
-            ''.join(body), [('matches/', 'مباريات اليوم')]))
+            ''.join(body), [('matches/', 'مباريات اليوم')],
+            canonical=(BASE + '/matches/') if iso == today else None))
         written += 1
-        new_urls.append((path, iso, '0.8'))
+        if iso != today:  # today's page is the hub itself, no duplicate in the sitemap
+            new_urls.append((path, iso, '0.8'))
 
     # ---------- today hub ----------
     tms = dates.get(today) or []
     if tms:
         groups = group_by_league(tms)
         body = ['<h1>مباريات اليوم %s</h1>' % esc(human_date(today)),
-                '<p>%d مباراة اليوم في %d بطولة. الجدول بيتحدّث تلقائيًا، والنتايج بتظهر أول ما تبدأ المباريات.</p>' % (len(tms), len(groups)),
+                '<p>%s اليوم في %s. الجدول بيتحدّث تلقائيًا، والنتايج بتظهر أول ما تبدأ المباريات.</p>' % (
+                    plural(len(tms), 'مباراة واحدة', 'مباراتين', 'مباريات', 'مباراة'),
+                    plural(len(groups), 'بطولة واحدة', 'بطولتين', 'بطولات', 'بطولة')),
                 '<a class="cta" href="%s" rel="noopener">حمّل ZAIN ARENA من جوجل بلاي</a>' % APP]
         for lg_name, lms in groups.items():
             body.append('<h2>%s</h2>' % esc(lg_name))
-            body.extend(mrow(m) for m in lms)
-        body.append('<h2>مباريات الأيام الجاية</h2><ul class="rel">')
-        for iso in all_dates[-4:]:
-            if iso != today:
+            body.extend(mrow(m, False) for m in lms)
+        upcoming_days = [d for d in all_dates if d > today][:4]
+        past_days = [d for d in all_dates if d < today][-4:]
+        if upcoming_days:
+            body.append('<h2>مباريات الأيام الجاية</h2><ul class="rel">')
+            for iso in upcoming_days:
                 body.append('<li><a href="%s.html">مباريات %s</a></li>' % (iso, esc(human_date(iso))))
-        body.append('</ul>')
+            body.append('</ul>')
+        if past_days:
+            body.append('<h2>نتايج أيام فاتت</h2><ul class="rel">')
+            for iso in reversed(past_days):
+                body.append('<li><a href="%s.html">مباريات ونتايج %s</a></li>' % (iso, esc(human_date(iso))))
+            body.append('</ul>')
         body.append('<p>محتاج تعرف قانون؟ اقرأ <a href="../articles/">مقالات قوانين كرة القدم</a>، '
                     'وتابع <a href="../topics/">صفحات المواضيع</a> زي نتايج المباريات والبث المباشر.</p>')
         open('matches/index.html', 'w', encoding='utf-8').write(page(
