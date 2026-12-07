@@ -2,6 +2,10 @@ name: Sync matches and news
 on:
   schedule:
     - cron: '*/15 * * * *'
+  push:
+    paths:
+      - '.github/scripts/sync_data.py'
+      - '.github/workflows/sync-data.yml'
   workflow_dispatch:
 permissions:
   contents: write
