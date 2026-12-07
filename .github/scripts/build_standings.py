@@ -156,7 +156,7 @@ def table_html(rows, highlight=None):
         cell = ('<a href="../%s">%s</a>' % (esc(link), esc(nm))) if link else esc(nm)
         cls = ' class="me"' if highlight and r['rank'] == highlight else ''
         body.append('<tr%s><td>%d</td><td class="tm">%s</td><td>%d</td><td>%d</td><td>%d</td>'
-                    '<td>%d</td><td>%d</td><td>%d</td><td>%+d</td><td class="pt">%d</td></tr>'
+                    '<td>%d</td><td>%d</td><td>%d</td><td dir="ltr">%+d</td><td class="pt">%d</td></tr>'
                     % (cls, r['rank'], cell, r['played'], r['won'], r['drawn'], r['lost'],
                        r['gf'], r['ga'], r['gd'], r['pts']))
     body.append('</tbody></table>')
