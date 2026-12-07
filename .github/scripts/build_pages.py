@@ -138,6 +138,42 @@ def tname(n):
     n = str(n or '')
     return TEAM_AR.get(n, n)
 
+STALE_MIN = 120     # a live match cannot be past 120' and still be live
+STALE_HOURS = 4     # nor still 'live' more than 4h after kickoff
+
+
+def _mins(v):
+    try:
+        return int(str(v).strip().replace('+', ''))
+    except Exception:
+        return None
+
+
+def _kickoff(dt, t):
+    try:
+        return datetime.datetime.strptime('%s %s' % (dt, str(t).strip()), '%Y-%m-%d %I:%M %p')
+    except Exception:
+        return None
+
+
+def mark_stale(rows, dt):
+    # A live match the backend stopped updating is NOT finished.
+    # Freeze the minute counter and label the result unconfirmed; 'انتهت' comes only from the backend's finished list.
+    now = datetime.datetime.now()
+    for m in rows:
+        if m.get('status') != 'live':
+            continue
+        mi = _mins(m.get('minute'))
+        ko = _kickoff(dt, m.get('time'))
+        late = (ko is not None and (now - ko) > datetime.timedelta(hours=STALE_HOURS))
+        if (mi is not None and mi > STALE_MIN) or late:
+            m['stale'] = True
+            m['minute'] = None
+            m['status_label'] = '\u0627\u0644\u062a\u062d\u062f\u064a\u062b \u0645\u062a\u0623\u062e\u0631'
+        else:
+            m['stale'] = False
+    return rows
+
 
 def slugify(name):
     s = str(name or '').strip()
@@ -242,7 +278,10 @@ def mrow(m, show_league=True):
     if st == 'finished' or (st == 'live'):
         hs = m.get('hs') if m.get('hs') is not None else 0
         as_ = m.get('as') if m.get('as') is not None else 0
-        small = ('%s\u2032' % m['minute']) if (st == 'live' and m.get('minute')) else ('لايف' if st == 'live' else 'انتهت')
+        if st == 'live' and m.get('stale'):
+            small = '\u0622\u062e\u0631 \u0646\u062a\u064a\u062c\u0629 \u0645\u0624\u0643\u062f\u0629'
+        else:
+            small = ('%s\u2032' % m['minute']) if (st == 'live' and m.get('minute')) else ('لايف' if st == 'live' else 'انتهت')
         res = '<div class="mres">%s - %s<small>%s</small></div>' % (hs, as_, esc(small))
     else:
         res = '<div class="mres">%s<small>%s</small></div>' % (esc(m.get('time', '')), esc(m.get('status_label', '')))
@@ -284,7 +323,7 @@ def fetch_day(dt):
             'minute': m.get('live_minute'), 'hs': m.get('home_score'), 'as': m.get('away_score'),
             'home_logo': m['home_team'].get('logo_url'), 'away_logo': m['away_team'].get('logo_url'),
         })
-    return out
+    return mark_stale(out, dt)
 
 
 def load_history():
