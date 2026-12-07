@@ -1,23 +1,8 @@
 {
- "fetched_at": "2026-12-07T15:16:50.956833Z",
+ "fetched_at": "2026-12-07T16:32:21.090904Z",
  "today": {
   "date": "2026-12-07",
-  "live": [
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "أبها",
-    "home_logo": "https://media.api-sports.io/football/teams/2951.png",
-    "away": "Al Kholood",
-    "away_logo": "https://media.api-sports.io/football/teams/10509.png",
-    "time": "٣:٤٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧٨'",
-    "hs": 1,
-    "as": 0
-   }
-  ],
+  "live": [],
   "upcoming": [
    {
     "league": "الدوري التركي",
@@ -76,7 +61,22 @@
     "as": 0
    }
   ],
-  "finished": []
+  "finished": [
+   {
+    "league": "دوري روشن السعودي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
+    "home": "أبها",
+    "home_logo": "https://media.api-sports.io/football/teams/2951.png",
+    "away": "Al Kholood",
+    "away_logo": "https://media.api-sports.io/football/teams/10509.png",
+    "time": "٣:٤٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 1
+   }
+  ]
  },
  "tomorrow": {
   "date": "2026-12-08",
