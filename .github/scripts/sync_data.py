@@ -76,6 +76,17 @@ TEAMS_AR={
     'Stadio Artemio Franchi': 'ملعب أرتيميو فرانكي', 'Stadio Pier Luigi Penzo': 'ملعب بيير لويجي بينزو',
     'Ursapharm-Arena an der Kaiserslautern': 'ملعب أورسافارم أرينا',
     'Prince Sultan bin Abdulaziz Sports City Stadium': 'مدينة الأمير سلطان بن عبدالعزيز الرياضية',
+    # stadiums/venues that show up inside Arabic headlines (localised like club names)
+    'Old Trafford': 'أولد ترافورد', 'Allianz Arena': 'أليانز أرينا', 'Allwyn Arena': 'ألوين أرينا',
+    'Spotify Camp Nou': 'كامب نو', 'Stadio Olimpico': 'الملعب الأولمبي', 'Villa Park': 'فيلا بارك',
+    'Estadio de la Cerámica': 'ملعب لا سيراميكا', 'SR-Bank Arena': 'ملعب إس آر بنك',
+    'Alexandria Stadium': 'استاد الإسكندرية', 'San Siro': 'سان سيرو', 'Giuseppe Meazza': 'جوزيبي مياتزا',
+    'Santiago Bernabéu': 'سانتياجو برنابيو', 'Cívitas Metropolitano': 'متروبوليتانو',
+    'Emirates Stadium': 'ملعب الإمارات', 'Etihad Stadium': 'ملعب الاتحاد', 'Anfield': 'أنفيلد',
+    'Stamford Bridge': 'ستامفورد بريدج', 'Tottenham Hotspur Stadium': 'ملعب توتنهام',
+    'Signal Iduna Park': 'سيجنال إيدونا بارك', 'Allianz Stadium': 'أليانز ستاديوم',
+    'Parc des Princes': 'حديقة الأمراء', 'Stade de France': 'ملعب فرنسا',
+    'Cairo International Stadium': 'استاد القاهرة الدولي', 'Borg El Arab Stadium': 'استاد برج العرب',
 }
 def tar(n): return TEAMS_AR.get(n,n)
 _KEYS=sorted(TEAMS_AR, key=len, reverse=True)
