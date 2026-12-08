@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T03:53:34.557615Z",
+ "updated_at": "2026-12-08T04:57:09.947409Z",
  "dates": {
   "2026-12-07": [
    {
@@ -3255,6 +3255,190 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/55.png",
     "away_logo": "https://media.api-sports.io/football/teams/45.png"
+   }
+  ],
+  "2026-12-09": [
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "بتروجيت",
+    "away": "بيراميدز",
+    "time": "٥:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1041.png",
+    "away_logo": "https://media.api-sports.io/football/teams/1036.png"
+   },
+   {
+    "league": "كأس القارات للأندية",
+    "home": "Palmeiras",
+    "away": "Toluca",
+    "time": "٧:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/121.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2281.png"
+   },
+   {
+    "league": "دوري أبطال أوروبا",
+    "home": "ريال بيتيس",
+    "away": "كومو",
+    "time": "٧:٤٥ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/543.png",
+    "away_logo": "https://media.api-sports.io/football/teams/895.png"
+   },
+   {
+    "league": "دوري أبطال أوروبا",
+    "home": "Slovan Bratislava",
+    "away": "Shakhtar Donetsk",
+    "time": "٧:٤٥ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/656.png",
+    "away_logo": "https://media.api-sports.io/football/teams/550.png"
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "مودرن سبورت",
+    "away": "أولمبيك القناة",
+    "time": "٨:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/16431.png",
+    "away_logo": "https://media.api-sports.io/football/teams/13822.png"
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "الزمالك",
+    "away": "AL Masry",
+    "time": "٨:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1040.png",
+    "away_logo": "https://media.api-sports.io/football/teams/1031.png"
+   },
+   {
+    "league": "الدوري الإسباني",
+    "home": "رايو فايكانو",
+    "away": "أتلتيك بلباو",
+    "time": "٩:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/728.png",
+    "away_logo": "https://media.api-sports.io/football/teams/531.png"
+   },
+   {
+    "league": "دوري أبطال أوروبا",
+    "home": "أرسنال",
+    "away": "ريال مدريد",
+    "time": "١٠:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/42.png",
+    "away_logo": "https://media.api-sports.io/football/teams/541.png"
+   },
+   {
+    "league": "دوري أبطال أوروبا",
+    "home": "بوروسيا دورتموند",
+    "away": "إنتر ميلان",
+    "time": "١٠:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/165.png",
+    "away_logo": "https://media.api-sports.io/football/teams/505.png"
+   },
+   {
+    "league": "دوري أبطال أوروبا",
+    "home": "Lask Linz",
+    "away": "Fenerbahçe",
+    "time": "١٠:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1026.png",
+    "away_logo": "https://media.api-sports.io/football/teams/611.png"
+   },
+   {
+    "league": "دوري أبطال أوروبا",
+    "home": "لانس",
+    "away": "Bodo/Glimt",
+    "time": "١٠:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/116.png",
+    "away_logo": "https://media.api-sports.io/football/teams/327.png"
+   },
+   {
+    "league": "دوري أبطال أوروبا",
+    "home": "ليفربول",
+    "away": "FC Porto",
+    "time": "١٠:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/40.png",
+    "away_logo": "https://media.api-sports.io/football/teams/212.png"
+   },
+   {
+    "league": "دوري أبطال أوروبا",
+    "home": "PSV Eindhoven",
+    "away": "أتلتيكو مدريد",
+    "time": "١٠:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/197.png",
+    "away_logo": "https://media.api-sports.io/football/teams/530.png"
+   },
+   {
+    "league": "دوري أبطال أوروبا",
+    "home": "شتوتغارت",
+    "away": "ليل",
+    "time": "١٠:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/172.png",
+    "away_logo": "https://media.api-sports.io/football/teams/79.png"
    }
   ]
  }
