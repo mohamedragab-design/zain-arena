@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T20:43:57.305773Z",
+ "updated_at": "2026-12-08T21:37:21.959027Z",
  "dates": {
   "2026-12-07": [
    {
@@ -76,9 +76,9 @@
     "time": "١٠:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٩'",
-    "hs": 1,
-    "as": 0,
+    "minute": "٦٨'",
+    "hs": 2,
+    "as": 2,
     "home_logo": "https://media.api-sports.io/football/teams/575.png",
     "away_logo": "https://media.api-sports.io/football/teams/645.png"
    },
@@ -89,7 +89,7 @@
     "time": "١٠:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٩'",
+    "minute": "٧٠'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/497.png",
@@ -102,8 +102,8 @@
     "time": "١٠:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٠'",
-    "hs": 0,
+    "minute": "٧٤'",
+    "hs": 1,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/66.png",
     "away_logo": "https://media.api-sports.io/football/teams/85.png"
@@ -115,8 +115,8 @@
     "time": "١٠:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٩'",
-    "hs": 0,
+    "minute": "٧٣'",
+    "hs": 1,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/529.png",
     "away_logo": "https://media.api-sports.io/football/teams/50.png"
@@ -128,9 +128,9 @@
     "time": "١٠:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٠'",
-    "hs": 1,
-    "as": 1,
+    "minute": "٧٢'",
+    "hs": 2,
+    "as": 4,
     "home_logo": "https://media.api-sports.io/football/teams/157.png",
     "away_logo": "https://media.api-sports.io/football/teams/560.png"
    },
@@ -141,9 +141,9 @@
     "time": "١٠:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٨'",
-    "hs": 0,
-    "as": 0,
+    "minute": "٧٢'",
+    "hs": 1,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/33.png",
     "away_logo": "https://media.api-sports.io/football/teams/173.png"
    },
@@ -154,9 +154,9 @@
     "time": "١٠:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٩'",
+    "minute": "٧٢'",
     "hs": 1,
-    "as": 0,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/492.png",
     "away_logo": "https://media.api-sports.io/football/teams/569.png"
    },
