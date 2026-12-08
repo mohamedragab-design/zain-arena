@@ -1,40 +1,8 @@
 {
- "fetched_at": "2026-12-08T19:45:49.757580Z",
+ "fetched_at": "2026-12-08T20:43:55.454553Z",
  "today": {
   "date": "2026-12-08",
   "live": [
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "الاتحاد السكندري",
-    "home_logo": "https://media.api-sports.io/football/teams/1572.png",
-    "away": "إنبي",
-    "away_logo": "https://media.api-sports.io/football/teams/1037.png",
-    "time": "٨:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٣'",
-    "hs": 1,
-    "as": 2,
-    "stale": false
-   },
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "سيراميكا كليوباترا",
-    "home_logo": "https://media.api-sports.io/football/teams/14651.png",
-    "away": "المقاولون العرب",
-    "away_logo": "https://media.api-sports.io/football/teams/1575.png",
-    "time": "٨:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧٧'",
-    "hs": 0,
-    "as": 0,
-    "stale": false
-   }
-  ],
-  "upcoming": [
    {
     "league": "دوري أبطال أوروبا",
     "lg_logo": "https://media.api-sports.io/football/leagues/2.png",
@@ -43,11 +11,12 @@
     "away": "غلطة سراي",
     "away_logo": "https://media.api-sports.io/football/teams/645.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٢٩'",
+    "hs": 1,
+    "as": 0,
+    "stale": false
    },
    {
     "league": "دوري أبطال أوروبا",
@@ -57,11 +26,12 @@
     "away": "سبورتينج لشبونة",
     "away_logo": "https://media.api-sports.io/football/teams/228.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٢٩'",
     "hs": 0,
-    "as": 0
+    "as": 0,
+    "stale": false
    },
    {
     "league": "دوري أبطال أوروبا",
@@ -71,11 +41,12 @@
     "away": "باريس سان جيرمان",
     "away_logo": "https://media.api-sports.io/football/teams/85.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
     "hs": 0,
-    "as": 0
+    "as": 0,
+    "stale": false
    },
    {
     "league": "دوري أبطال أوروبا",
@@ -85,11 +56,12 @@
     "away": "مانشستر سيتي",
     "away_logo": "https://media.api-sports.io/football/teams/50.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٢٩'",
     "hs": 0,
-    "as": 0
+    "as": 0,
+    "stale": false
    },
    {
     "league": "دوري أبطال أوروبا",
@@ -99,11 +71,12 @@
     "away": "سلافيا براغ",
     "away_logo": "https://media.api-sports.io/football/teams/560.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
+    "hs": 1,
+    "as": 1,
+    "stale": false
    },
    {
     "league": "دوري أبطال أوروبا",
@@ -113,11 +86,12 @@
     "away": "لايبزيج",
     "away_logo": "https://media.api-sports.io/football/teams/173.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٢٨'",
     "hs": 0,
-    "as": 0
+    "as": 0,
+    "stale": false
    },
    {
     "league": "دوري أبطال أوروبا",
@@ -127,13 +101,15 @@
     "away": "كلوب بروج",
     "away_logo": "https://media.api-sports.io/football/teams/569.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٢٩'",
+    "hs": 1,
+    "as": 0,
+    "stale": false
    }
   ],
+  "upcoming": [],
   "finished": [
    {
     "league": "الدوري المصري الممتاز",
@@ -190,6 +166,34 @@
     "minute": null,
     "hs": 4,
     "as": 2
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "الاتحاد السكندري",
+    "home_logo": "https://media.api-sports.io/football/teams/1572.png",
+    "away": "إنبي",
+    "away_logo": "https://media.api-sports.io/football/teams/1037.png",
+    "time": "٨:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 2
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "سيراميكا كليوباترا",
+    "home_logo": "https://media.api-sports.io/football/teams/14651.png",
+    "away": "المقاولون العرب",
+    "away_logo": "https://media.api-sports.io/football/teams/1575.png",
+    "time": "٨:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 0
    }
   ]
  },
