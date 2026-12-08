@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T21:37:21.959027Z",
+ "updated_at": "2026-12-08T22:38:31.542720Z",
  "dates": {
   "2026-12-07": [
    {
@@ -3439,6 +3439,21 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/172.png",
     "away_logo": "https://media.api-sports.io/football/teams/79.png"
+   }
+  ],
+  "2026-12-10": [
+   {
+    "league": "مباريات دولية ودية",
+    "home": "Peru",
+    "away": "Panama",
+    "time": "١:٠٠ ص",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/30.png",
+    "away_logo": "https://media.api-sports.io/football/teams/11.png"
    }
   ]
  }
