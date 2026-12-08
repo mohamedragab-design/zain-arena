@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T18:32:09.310464Z",
+ "updated_at": "2026-12-08T19:45:52.211566Z",
  "dates": {
   "2026-12-07": [
    {
@@ -70,41 +70,15 @@
   ],
   "2026-12-08": [
    {
-    "league": "دوري أبطال أوروبا",
-    "home": "فيكينج",
-    "away": "فينورد",
-    "time": "٧:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٤٥'",
-    "hs": 2,
-    "as": 1,
-    "home_logo": "https://media.api-sports.io/football/teams/759.png",
-    "away_logo": "https://media.api-sports.io/football/teams/209.png"
-   },
-   {
-    "league": "دوري أبطال أوروبا",
-    "home": "فياريال",
-    "away": "صباح",
-    "time": "٧:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٤٥'",
-    "hs": 2,
-    "as": 1,
-    "home_logo": "https://media.api-sports.io/football/teams/533.png",
-    "away_logo": "https://media.api-sports.io/football/teams/13976.png"
-   },
-   {
     "league": "الدوري المصري الممتاز",
     "home": "الاتحاد السكندري",
     "away": "إنبي",
     "time": "٨:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٩'",
+    "minute": "٨٣'",
     "hs": 1,
-    "as": 0,
+    "as": 2,
     "home_logo": "https://media.api-sports.io/football/teams/1572.png",
     "away_logo": "https://media.api-sports.io/football/teams/1037.png"
    },
@@ -115,7 +89,7 @@
     "time": "٨:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٠'",
+    "minute": "٧٧'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/14651.png",
@@ -237,6 +211,32 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/15570.png",
     "away_logo": "https://media.api-sports.io/football/teams/1574.png"
+   },
+   {
+    "league": "دوري أبطال أوروبا",
+    "home": "فيكينج",
+    "away": "فينورد",
+    "time": "٧:٤٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 3,
+    "as": 2,
+    "home_logo": "https://media.api-sports.io/football/teams/759.png",
+    "away_logo": "https://media.api-sports.io/football/teams/209.png"
+   },
+   {
+    "league": "دوري أبطال أوروبا",
+    "home": "فياريال",
+    "away": "صباح",
+    "time": "٧:٤٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 4,
+    "as": 2,
+    "home_logo": "https://media.api-sports.io/football/teams/533.png",
+    "away_logo": "https://media.api-sports.io/football/teams/13976.png"
    }
   ],
   "2026-12-06": [

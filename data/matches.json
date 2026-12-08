@@ -1,38 +1,8 @@
 {
- "fetched_at": "2026-12-08T18:32:06.965297Z",
+ "fetched_at": "2026-12-08T19:45:49.757580Z",
  "today": {
   "date": "2026-12-08",
   "live": [
-   {
-    "league": "دوري أبطال أوروبا",
-    "lg_logo": "https://media.api-sports.io/football/leagues/2.png",
-    "home": "فيكينج",
-    "home_logo": "https://media.api-sports.io/football/teams/759.png",
-    "away": "فينورد",
-    "away_logo": "https://media.api-sports.io/football/teams/209.png",
-    "time": "٧:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٤٥'",
-    "hs": 2,
-    "as": 1,
-    "stale": false
-   },
-   {
-    "league": "دوري أبطال أوروبا",
-    "lg_logo": "https://media.api-sports.io/football/leagues/2.png",
-    "home": "فياريال",
-    "home_logo": "https://media.api-sports.io/football/teams/533.png",
-    "away": "صباح",
-    "away_logo": "https://media.api-sports.io/football/teams/13976.png",
-    "time": "٧:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٤٥'",
-    "hs": 2,
-    "as": 1,
-    "stale": false
-   },
    {
     "league": "الدوري المصري الممتاز",
     "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
@@ -43,9 +13,9 @@
     "time": "٨:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٩'",
+    "minute": "٨٣'",
     "hs": 1,
-    "as": 0,
+    "as": 2,
     "stale": false
    },
    {
@@ -58,7 +28,7 @@
     "time": "٨:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٠'",
+    "minute": "٧٧'",
     "hs": 0,
     "as": 0,
     "stale": false
@@ -192,6 +162,34 @@
     "minute": null,
     "hs": 3,
     "as": 0
+   },
+   {
+    "league": "دوري أبطال أوروبا",
+    "lg_logo": "https://media.api-sports.io/football/leagues/2.png",
+    "home": "فيكينج",
+    "home_logo": "https://media.api-sports.io/football/teams/759.png",
+    "away": "فينورد",
+    "away_logo": "https://media.api-sports.io/football/teams/209.png",
+    "time": "٧:٤٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 3,
+    "as": 2
+   },
+   {
+    "league": "دوري أبطال أوروبا",
+    "lg_logo": "https://media.api-sports.io/football/leagues/2.png",
+    "home": "فياريال",
+    "home_logo": "https://media.api-sports.io/football/teams/533.png",
+    "away": "صباح",
+    "away_logo": "https://media.api-sports.io/football/teams/13976.png",
+    "time": "٧:٤٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 4,
+    "as": 2
    }
   ]
  },
