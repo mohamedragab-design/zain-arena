@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T16:43:56.730183Z",
+ "updated_at": "2026-12-08T17:39:05.823732Z",
  "dates": {
   "2026-12-07": [
    {
@@ -69,32 +69,6 @@
    }
   ],
   "2026-12-08": [
-   {
-    "league": "الدوري المصري الممتاز",
-    "home": "طلائع الجيش",
-    "away": "وادي دجلة",
-    "time": "٥:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٦٧'",
-    "hs": 1,
-    "as": 1,
-    "home_logo": "https://media.api-sports.io/football/teams/1039.png",
-    "away_logo": "https://media.api-sports.io/football/teams/1046.png"
-   },
-   {
-    "league": "الدوري المصري الممتاز",
-    "home": "البنك الأهلي",
-    "away": "الجونة",
-    "time": "٥:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٦٧'",
-    "hs": 2,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/15570.png",
-    "away_logo": "https://media.api-sports.io/football/teams/1574.png"
-   },
    {
     "league": "دوري أبطال أوروبا",
     "home": "فيكينج",
@@ -237,6 +211,32 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/492.png",
     "away_logo": "https://media.api-sports.io/football/teams/569.png"
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "طلائع الجيش",
+    "away": "وادي دجلة",
+    "time": "٥:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 1,
+    "home_logo": "https://media.api-sports.io/football/teams/1039.png",
+    "away_logo": "https://media.api-sports.io/football/teams/1046.png"
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "البنك الأهلي",
+    "away": "الجونة",
+    "time": "٥:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 3,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/15570.png",
+    "away_logo": "https://media.api-sports.io/football/teams/1574.png"
    }
   ],
   "2026-12-06": [
