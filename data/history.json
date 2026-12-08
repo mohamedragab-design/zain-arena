@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T14:27:47.984316Z",
+ "updated_at": "2026-12-08T15:33:50.615616Z",
  "dates": {
   "2026-12-07": [
    {
@@ -74,11 +74,11 @@
     "home": "طلائع الجيش",
     "away": "وادي دجلة",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
     "hs": 0,
-    "as": 0,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/1039.png",
     "away_logo": "https://media.api-sports.io/football/teams/1046.png"
    },
@@ -87,10 +87,10 @@
     "home": "البنك الأهلي",
     "away": "الجونة",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٢٩'",
+    "hs": 1,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/15570.png",
     "away_logo": "https://media.api-sports.io/football/teams/1574.png"
