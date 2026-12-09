@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T17:20:41.236844Z",
+ "fetched_at": "2026-12-09T18:37:19.991077Z",
  "today": {
   "date": "2026-12-09",
   "live": [
@@ -13,13 +13,11 @@
     "time": "٧:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٥'",
+    "minute": "٧١'",
     "hs": 1,
-    "as": 0,
+    "as": 1,
     "stale": false
-   }
-  ],
-  "upcoming": [
+   },
    {
     "league": "دوري أبطال أوروبا",
     "lg_logo": "https://media.api-sports.io/football/leagues/2.png",
@@ -28,11 +26,12 @@
     "away": "كومو",
     "away_logo": "https://media.api-sports.io/football/teams/895.png",
     "time": "٧:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
     "hs": 0,
-    "as": 0
+    "as": 0,
+    "stale": false
    },
    {
     "league": "دوري أبطال أوروبا",
@@ -42,11 +41,12 @@
     "away": "شاختار دونيتسك",
     "away_logo": "https://media.api-sports.io/football/teams/550.png",
     "time": "٧:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
     "hs": 0,
-    "as": 0
+    "as": 1,
+    "stale": false
    },
    {
     "league": "الدوري المصري الممتاز",
@@ -56,11 +56,12 @@
     "away": "أولمبيك القناة",
     "away_logo": "https://media.api-sports.io/football/teams/13822.png",
     "time": "٨:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٢٨'",
     "hs": 0,
-    "as": 0
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري المصري الممتاز",
@@ -70,12 +71,15 @@
     "away": "AL Masry",
     "away_logo": "https://media.api-sports.io/football/teams/1031.png",
     "time": "٨:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
-   },
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٢٨'",
+    "hs": 1,
+    "as": 1,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الإسباني",
     "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
