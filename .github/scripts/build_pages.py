@@ -143,8 +143,11 @@ STALE_HOURS = 4     # nor still 'live' more than 4h after kickoff
 
 
 def _mins(v):
+    # feed sends Arabic-Indic digits with a prime, e.g. "88'" in Arabic-Indic; keep the base minute only.
+    base = str(v or '').split('+')[0]
+    digits = ''.join(ch for ch in base if ch.isdigit())
     try:
-        return int(str(v).strip().replace('+', ''))
+        return int(digits) if digits else None
     except Exception:
         return None
 
