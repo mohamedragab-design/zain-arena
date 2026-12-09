@@ -207,8 +207,7 @@ ZAIN <b>ARENA</b></span>
       <div style="font-size:21px;font-weight:800;color:#fff;line-height:1.35">التطبيق الرسمي بقى على جوجل بلاي</div>
       <div style="font-size:15px;color:rgba(255,255,255,.88);margin-top:3px">حمّل زين أرينا مجانًا وخلي كل الرياضة في جيبك</div>
     </div>
-    <a href="https://play.google.com/store/apps/details?id=com.zainarena.sports" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;background:#0b0b0f;color:#fff;text-decoration:none;font-weight:800;font-size:18px;padding:16px 30px;border-radius:16px;border:1px solid rgba(255,255,255,.28);box-shadow:0 14px 30px -14px rgba(0,0,0,.9)">
-حمّل من جوجل بلاي</a>
+    <a href="https://play.google.com/store/apps/details?id=com.zainarena.sports" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:12px;background:#ffffff;color:#0b1020;text-decoration:none;font-weight:800;font-size:19px;padding:16px 34px;border-radius:16px;border:2px solid rgba(11,16,32,.12);box-shadow:0 10px 26px -10px rgba(0,0,0,.55)"><svg viewBox="0 0 24 24" width="24" height="24" fill="#0b1020" aria-hidden="true"><path d="M3.6 1.8c-.4.2-.6.7-.6 1.3v17.8c0 .6.2 1.1.6 1.3l10-10.2L3.6 1.8zm11.4 8.7 2.7-2.8-11-6.3 8.3 9.1zm0 3-8.3 9.1 11-6.3-2.7-2.8zm1.6-1.6 3.2 1.8c.8.5.8 1.7 0 2.2l-3.2 1.8-2.8-2.9 2.8-2.9z"/></svg>حمّل من جوجل بلاي</a>
   </div>
 </section>
 
@@ -256,7 +255,7 @@ ZAIN <b>ARENA</b></span>
 الرياضات</em></span>
       </h1>
       <p class="hero-sub reveal">نتائج لحظة بلحظة، أخبار وريلز، مصارعة WWE وAEW، توقعات ومسابقات بجوائز، مقارنات لاعبين بلهجتك، ومتجر رياضي — كله في مكان واحد.</p>
-      <div class="hero-cta reveal">
+      <div class="hero-cta">
         <a href="https://play.google.com/store/apps/details?id=com.zainarena.sports" class="btn btn-lime btn-lg magnetic">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M5 20h14v-2H5v2zM12 2L5.5 8.5l1.42 1.42L11 5.84V16h2V5.84l4.08 4.08L18.5 8.5 12 2z"/></svg>
           حمّل من جوجل بلاي
@@ -764,5 +763,19 @@ try{load()}catch(e){fallback('m-list','الماتشات متاحة لايف في
 setInterval(function(){try{load()}catch(e){}},300000);
 })();
 </script>
+<!-- Mobile Play CTA -->
+<div id="gplaybar" role="region" aria-label="تحميل التطبيق من جوجل بلاي">
+  <a href="https://play.google.com/store/apps/details?id=com.zainarena.sports" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="#04110a" aria-hidden="true"><path d="M3.6 1.8c-.4.2-.6.7-.6 1.3v17.8c0 .6.2 1.1.6 1.3l10-10.2L3.6 1.8zm11.4 8.7 2.7-2.8-11-6.3 8.3 9.1zm0 3-8.3 9.1 11-6.3-2.7-2.8zm1.6-1.6 3.2 1.8c.8.5.8 1.7 0 2.2l-3.2 1.8-2.8-2.9 2.8-2.9z"/></svg>
+    <span><b>حمّل ZAIN ARENA مجانًا</b><small>من جوجل بلاي · أندرويد</small></span>
+  </a>
+</div>
+<style>
+#gplaybar{position:fixed;left:0;right:0;bottom:0;z-index:9998;display:none;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#ffffff;border-top:1px solid rgba(11,16,32,.14);box-shadow:0 -8px 22px rgba(11,16,32,.16)}
+#gplaybar a{display:flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,#c6ff3d,#3dff6a);color:#04110a;text-decoration:none;border-radius:14px;padding:13px 16px;font-family:'Cairo',Tahoma,Arial,sans-serif;font-weight:800;font-size:17px;line-height:1.2}
+#gplaybar span{display:flex;flex-direction:column;text-align:right}
+#gplaybar small{font-weight:700;font-size:12px;opacity:.75}
+@media(max-width:860px){#gplaybar{display:block}body{padding-bottom:92px}}
+</style>
 </body>
 </html>
