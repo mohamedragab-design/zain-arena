@@ -704,7 +704,7 @@ function mins(m){var s=(m&&m.minute!=null)?String(m.minute):'';return s.replace(
 function mrow(m,live,stale){
  var r=el('div','mrow');
  var lg=el('div','lg',m.league||'');r.appendChild(lg);
- if(live){var t=el('span','mlive-tag',(stale?(m.status_label||'التحديث متأخر'):((m.minute?(mins(m)+'\u2032 '):'')+'لايف')));lg.appendChild(document.createTextNode(' '));lg.appendChild(t)}
+ if(live){var t=el('span','mlive-tag',(stale?'التحديث متأخر':((m.minute?(mins(m)+'\u2032 '):'')+'لايف')));lg.appendChild(document.createTextNode(' '));lg.appendChild(t)}
  var w=el('div','mteams');
  var ht=el('div','mteam home');if(m.home_logo){var i=new Image();i.src=m.home_logo;i.alt='';i.loading='lazy';ht.appendChild(i)}ht.appendChild(el('span',null,m.home));
  var res=el('div','mres');
