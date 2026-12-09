@@ -69,30 +69,39 @@ TEAMS_AR={
     'Enppi': 'إنبي', 'Stade Brestois 29': 'بريستوا', 'SV Elversberg': 'إلفرسبيرج', 'VfB Stuttgart': 'شتوتغارت',
     'Gençlerbirliği S.K.': 'جنتشلربيرليجي', 'Eyüpspor': 'أيوب سبور', 'Club Brugge KV': 'كلوب بروج', 'Slavia Praha': 'سلافيا براغ',
     'AS Roma': 'روما', 'Bayern München': 'بايرن ميونخ', 'Stade Rennais': 'رين',
+    # 9 Dec top-up: clubs/venues still showing in Latin inside Arabic headlines
+    'Bodø/Glimt': 'بودو جليمت', 'Bodo/Glimt': 'بودو جليمت', 'Fenerbahçe': 'فنربخشة',
+    'Lask Linz': 'لاسك لينتس', 'Shakhtar Donetsk': 'شاختار دونيتسك', 'Slovan Bratislava': 'سلوفان براتيسلافا',
+    'Eindhoven': '', 'MHP Arena': 'إم إتش بي', 'Philips Stadion': 'فيليبس',
+    'Raiffeisen Arena': 'رايفايزن', 'Stade Bollaert-Delelis': 'بوليرت ديليليس',
+    'Tehelne Pole Stadion': 'تيهلني بولي', 'Estadio de la Cartuja': 'لا كارتوجا',
+    'Estadio de Vallecas': 'فاييكاس', 'Reale Arena': 'ريالي', 'Mestalla': 'ميستايا',
     'Black Bulls Maputo': 'بلاك بولز مابوتو', 'USM Alger': 'اتحاد الجزائر', 'Estac Troyes': 'إستاك تروا',
-    'Eryaman Stadyumu': 'ملعب إريامان', 'Estadio Ramón Sánchez-Pizjuán': 'ملعب رامون سانشيز بيزخوان',
-    'Estadio Ramón Sánchez-Pizjuán, Sevilla': 'ملعب رامون سانشيز بيزخوان بإشبيلية',
-    'Roazhon Park': 'ملعب روازون بارك', "Stade de l'Aube": 'ملعب ستاد دي لوب',
-    'Stadio Artemio Franchi': 'ملعب أرتيميو فرانكي', 'Stadio Pier Luigi Penzo': 'ملعب بيير لويجي بينزو',
-    'Ursapharm-Arena an der Kaiserslautern': 'ملعب أورسافارم أرينا',
+    'Eryaman Stadyumu': 'إريامان', 'Estadio Ramón Sánchez-Pizjuán': 'رامون سانشيز بيزخوان',
+    'Estadio Ramón Sánchez-Pizjuán, Sevilla': 'رامون سانشيز بيزخوان بإشبيلية',
+    'Roazhon Park': 'روازون بارك', "Stade de l'Aube": 'ستاد دي لوب',
+    'Stadio Artemio Franchi': 'أرتيميو فرانكي', 'Stadio Pier Luigi Penzo': 'بيير لويجي بينزو',
+    'Ursapharm-Arena an der Kaiserslautern': 'أورسافارم أرينا',
     'Prince Sultan bin Abdulaziz Sports City Stadium': 'مدينة الأمير سلطان بن عبدالعزيز الرياضية',
     # stadiums/venues that show up inside Arabic headlines (localised like club names)
     'Old Trafford': 'أولد ترافورد', 'Allianz Arena': 'أليانز أرينا', 'Allwyn Arena': 'ألوين أرينا',
     'Spotify Camp Nou': 'كامب نو', 'Stadio Olimpico': 'الملعب الأولمبي', 'Villa Park': 'فيلا بارك',
-    'Estadio de la Cerámica': 'ملعب لا سيراميكا', 'SR-Bank Arena': 'ملعب إس آر بنك',
-    'Alexandria Stadium': 'استاد الإسكندرية', 'San Siro': 'سان سيرو', 'Giuseppe Meazza': 'جوزيبي مياتزا',
+    'Estadio de la Cerámica': 'لا سيراميكا', 'SR-Bank Arena': 'إس آر بنك',
+    'Alexandria Stadium': 'الإسكندرية', 'San Siro': 'سان سيرو', 'Giuseppe Meazza': 'جوزيبي مياتزا',
     'Santiago Bernabéu': 'سانتياجو برنابيو', 'Cívitas Metropolitano': 'متروبوليتانو',
-    'Emirates Stadium': 'ملعب الإمارات', 'Etihad Stadium': 'ملعب الاتحاد', 'Anfield': 'أنفيلد',
-    'Stamford Bridge': 'ستامفورد بريدج', 'Tottenham Hotspur Stadium': 'ملعب توتنهام',
+    'Emirates Stadium': 'الإمارات', 'Etihad Stadium': 'الاتحاد', 'Anfield': 'أنفيلد',
+    'Stamford Bridge': 'ستامفورد بريدج', 'Tottenham Hotspur Stadium': 'توتنهام',
     'Signal Iduna Park': 'سيجنال إيدونا بارك', 'Allianz Stadium': 'أليانز ستاديوم',
-    'Parc des Princes': 'حديقة الأمراء', 'Stade de France': 'ملعب فرنسا',
-    'Cairo International Stadium': 'استاد القاهرة الدولي', 'Borg El Arab Stadium': 'استاد برج العرب',
+    'Parc des Princes': 'حديقة الأمراء', 'Stade de France': 'فرنسا',
+    'Cairo International Stadium': 'القاهرة الدولي', 'Borg El Arab Stadium': 'برج العرب',
 }
 def tar(n): return TEAMS_AR.get(n,n)
 _KEYS=sorted(TEAMS_AR, key=len, reverse=True)
 _PAT=re.compile(r'(?<![A-Za-z])(' + '|'.join(re.escape(k) for k in _KEYS) + r')(?![A-Za-z])')
 def loc(s):
-    return _PAT.sub(lambda m: TEAMS_AR[m.group(1)], s or '')
+    # replace Latin club/venue names, then tidy the spacing the swap can leave behind
+    out=_PAT.sub(lambda m: TEAMS_AR[m.group(1)], s or '')
+    return re.sub(r'\s{2,}',' ',out).strip()
 def _mins(v):
     # feed sends Arabic-Indic digits with a prime, e.g. "\u0668\u0668\u2032" (88') or "\u0669\u0660+\u0663" (90+3).
     # keep the base minute only: int() understands Arabic-Indic digits once the prime/suffix is stripped.
