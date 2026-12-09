@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T08:47:47.696741Z",
+ "updated_at": "2026-12-09T09:29:34.332344Z",
  "dates": {
   "2026-12-07": [
    {
@@ -3286,8 +3286,8 @@
    },
    {
     "league": "دوري أبطال أوروبا",
-    "home": "Slovan Bratislava",
-    "away": "Shakhtar Donetsk",
+    "home": "سلوفان براتيسلافا",
+    "away": "شاختار دونيتسك",
     "time": "٧:٤٥ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -3364,8 +3364,8 @@
    },
    {
     "league": "دوري أبطال أوروبا",
-    "home": "Lask Linz",
-    "away": "Fenerbahçe",
+    "home": "لاسك لينتس",
+    "away": "فنربخشة",
     "time": "١٠:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -3378,7 +3378,7 @@
    {
     "league": "دوري أبطال أوروبا",
     "home": "لانس",
-    "away": "Bodo/Glimt",
+    "away": "بودو جليمت",
     "time": "١٠:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",

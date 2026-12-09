@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T08:47:45.753149Z",
+ "fetched_at": "2026-12-09T09:29:32.499256Z",
  "today": {
   "date": "2026-12-09",
   "live": [],
@@ -35,9 +35,9 @@
    {
     "league": "دوري أبطال أوروبا",
     "lg_logo": "https://media.api-sports.io/football/leagues/2.png",
-    "home": "Slovan Bratislava",
+    "home": "سلوفان براتيسلافا",
     "home_logo": "https://media.api-sports.io/football/teams/656.png",
-    "away": "Shakhtar Donetsk",
+    "away": "شاختار دونيتسك",
     "away_logo": "https://media.api-sports.io/football/teams/550.png",
     "time": "٧:٤٥ م",
     "status": "scheduled",
@@ -119,9 +119,9 @@
    {
     "league": "دوري أبطال أوروبا",
     "lg_logo": "https://media.api-sports.io/football/leagues/2.png",
-    "home": "Lask Linz",
+    "home": "لاسك لينتس",
     "home_logo": "https://media.api-sports.io/football/teams/1026.png",
-    "away": "Fenerbahçe",
+    "away": "فنربخشة",
     "away_logo": "https://media.api-sports.io/football/teams/611.png",
     "time": "١٠:٠٠ م",
     "status": "scheduled",
@@ -135,7 +135,7 @@
     "lg_logo": "https://media.api-sports.io/football/leagues/2.png",
     "home": "لانس",
     "home_logo": "https://media.api-sports.io/football/teams/116.png",
-    "away": "Bodo/Glimt",
+    "away": "بودو جليمت",
     "away_logo": "https://media.api-sports.io/football/teams/327.png",
     "time": "١٠:٠٠ م",
     "status": "scheduled",
