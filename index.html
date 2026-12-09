@@ -700,14 +700,15 @@ ZAIN <b>ARENA</b></span>
 (function(){
 var PLAY='https://play.google.com/store/apps/details?id=com.zainarena.sports';
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
-function mrow(m,live){
+function mins(m){var s=(m&&m.minute!=null)?String(m.minute):'';return s.replace(/[\s'\u2019\u2032\u02b9]+$/,'')}
+function mrow(m,live,stale){
  var r=el('div','mrow');
  var lg=el('div','lg',m.league||'');r.appendChild(lg);
- if(live){var t=el('span','mlive-tag',(m.stale?(m.status_label||'التحديث متأخر'):((m.minute?m.minute+'\u2032 ':'')+'لايف')));lg.appendChild(document.createTextNode(' '));lg.appendChild(t)}
+ if(live){var t=el('span','mlive-tag',(stale?(m.status_label||'التحديث متأخر'):((m.minute?(mins(m)+'\u2032 '):'')+'لايف')));lg.appendChild(document.createTextNode(' '));lg.appendChild(t)}
  var w=el('div','mteams');
  var ht=el('div','mteam home');if(m.home_logo){var i=new Image();i.src=m.home_logo;i.alt='';i.loading='lazy';ht.appendChild(i)}ht.appendChild(el('span',null,m.home));
  var res=el('div','mres');
- if(m.status==='finished'||live){res.appendChild(document.createTextNode((m.hs!=null?m.hs:0)+' - '+(m.as!=null?m.as:0)));res.appendChild(el('small',null,live?(m.stale?'آخر نتيجة مؤكدة':(m.minute?m.minute+'\u2032':'لايف')):(m.status_label||'انتهت')))}
+ if(m.status==='finished'||live){res.appendChild(document.createTextNode((m.hs!=null?m.hs:0)+' - '+(m.as!=null?m.as:0)));res.appendChild(el('small',null,live?(stale?'آخر نتيجة مؤكدة':(m.minute?mins(m)+'\u2032':'لايف')):(m.status_label||'انتهت')))}
  else{res.appendChild(document.createTextNode(m.time||''));res.appendChild(el('small',null,m.status_label||''))}
  var at=el('div','mteam away');at.appendChild(el('span',null,m.away));if(m.away_logo){var i2=new Image();i2.src=m.away_logo;i2.alt='';i2.loading='lazy';at.appendChild(i2)}
  w.appendChild(ht);w.appendChild(res);w.appendChild(at);r.appendChild(w);
@@ -723,14 +724,14 @@ function renderMatches(d){
  }
  (d.today.live||[]).forEach(function(m){
   if(age>180)return;
-  liveBox.appendChild(mrow(m,true))
+  liveBox.appendChild(mrow(m,true,age>20))
  });
  var list=document.getElementById('m-list');
  function show(day){
   list.innerHTML='';
   var rows=(d[day].upcoming||[]).concat(d[day].finished||[]);
   if(!rows.length&&!(d[day].live||[]).length){list.appendChild(el('p','mload','مفيش ماتشات في اليوم ده.'));return}
-  (d[day].live||[]).concat(rows).forEach(function(m){list.appendChild(mrow(m,false))})}
+  (d[day].live||[]).concat(rows).forEach(function(m){list.appendChild(mrow(m,false,age>20))})}
  var bt=document.getElementById('mt-t'),bm=document.getElementById('mt-m');
  bt.onclick=function(){bt.className='mon';bm.className='';show('today')};
  bm.onclick=function(){bm.className='mon';bt.className='';show('tomorrow')};
