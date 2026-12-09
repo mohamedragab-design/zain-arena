@@ -1,9 +1,8 @@
 {
- "fetched_at": "2026-12-09T22:05:13.337426Z",
+ "fetched_at": "2026-12-09T23:17:46.786804Z",
  "today": {
   "date": "2026-12-10",
-  "live": [],
-  "upcoming": [
+  "live": [
    {
     "league": "مباريات دولية ودية",
     "lg_logo": "https://media.api-sports.io/football/leagues/10.png",
@@ -12,12 +11,15 @@
     "away": "Panama",
     "away_logo": "https://media.api-sports.io/football/teams/11.png",
     "time": "١:٠٠ ص",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١١'",
     "hs": 0,
-    "as": 0
-   },
+    "as": 0,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
