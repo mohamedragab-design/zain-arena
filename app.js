@@ -2,10 +2,19 @@
 (function(){
   "use strict";
 
-  // Preloader
-  window.addEventListener('load', function(){
-    setTimeout(function(){ document.getElementById('preloader').classList.add('done'); }, 1400);
-  });
+  // Preloader: play the bar animation, then clear it. Never wait for window.load —
+  // team logos come from a third-party CDN and one slow image used to keep the splash
+  // covering the whole site (20s+ on a 3G connection).
+  function hidePreloader(){
+    var p = document.getElementById('preloader');
+    if (p && p.className.indexOf('done') === -1) { p.className += ' done'; }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function(){ setTimeout(hidePreloader, 1700); });
+  } else {
+    setTimeout(hidePreloader, 1700);
+  }
+  setTimeout(hidePreloader, 2400);   // hard cap, even if the DOM is late
 
   // Lenis smooth scroll
   var lenis = null;
