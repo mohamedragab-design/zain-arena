@@ -1,53 +1,8 @@
 {
- "fetched_at": "2026-12-09T18:37:19.991077Z",
+ "fetched_at": "2026-12-09T19:51:11.197548Z",
  "today": {
   "date": "2026-12-09",
   "live": [
-   {
-    "league": "كأس القارات للأندية",
-    "lg_logo": "https://media.api-sports.io/football/leagues/1168.png",
-    "home": "Palmeiras",
-    "home_logo": "https://media.api-sports.io/football/teams/121.png",
-    "away": "Toluca",
-    "away_logo": "https://media.api-sports.io/football/teams/2281.png",
-    "time": "٧:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧١'",
-    "hs": 1,
-    "as": 1,
-    "stale": false
-   },
-   {
-    "league": "دوري أبطال أوروبا",
-    "lg_logo": "https://media.api-sports.io/football/leagues/2.png",
-    "home": "ريال بيتيس",
-    "home_logo": "https://media.api-sports.io/football/teams/543.png",
-    "away": "كومو",
-    "away_logo": "https://media.api-sports.io/football/teams/895.png",
-    "time": "٧:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٤٥'",
-    "hs": 0,
-    "as": 0,
-    "stale": false
-   },
-   {
-    "league": "دوري أبطال أوروبا",
-    "lg_logo": "https://media.api-sports.io/football/leagues/2.png",
-    "home": "سلوفان براتيسلافا",
-    "home_logo": "https://media.api-sports.io/football/teams/656.png",
-    "away": "شاختار دونيتسك",
-    "away_logo": "https://media.api-sports.io/football/teams/550.png",
-    "time": "٧:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٤٥'",
-    "hs": 0,
-    "as": 1,
-    "stale": false
-   },
    {
     "league": "الدوري المصري الممتاز",
     "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
@@ -58,7 +13,7 @@
     "time": "٨:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٨'",
+    "minute": "٨١'",
     "hs": 0,
     "as": 0,
     "stale": false
@@ -73,13 +28,11 @@
     "time": "٨:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٨'",
+    "minute": "٨٣'",
     "hs": 1,
     "as": 1,
     "stale": false
-   }
-  ],
-  "upcoming": [
+   },
    {
     "league": "الدوري الإسباني",
     "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
@@ -88,12 +41,15 @@
     "away": "أتلتيك بلباو",
     "away_logo": "https://media.api-sports.io/football/teams/531.png",
     "time": "٩:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
     "hs": 0,
-    "as": 0
-   },
+    "as": 2,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "دوري أبطال أوروبا",
     "lg_logo": "https://media.api-sports.io/football/leagues/2.png",
@@ -193,7 +149,50 @@
     "as": 0
    }
   ],
-  "finished": []
+  "finished": [
+   {
+    "league": "كأس القارات للأندية",
+    "lg_logo": "https://media.api-sports.io/football/leagues/1168.png",
+    "home": "Palmeiras",
+    "home_logo": "https://media.api-sports.io/football/teams/121.png",
+    "away": "Toluca",
+    "away_logo": "https://media.api-sports.io/football/teams/2281.png",
+    "time": "٧:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 1
+   },
+   {
+    "league": "دوري أبطال أوروبا",
+    "lg_logo": "https://media.api-sports.io/football/leagues/2.png",
+    "home": "ريال بيتيس",
+    "home_logo": "https://media.api-sports.io/football/teams/543.png",
+    "away": "كومو",
+    "away_logo": "https://media.api-sports.io/football/teams/895.png",
+    "time": "٧:٤٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 0
+   },
+   {
+    "league": "دوري أبطال أوروبا",
+    "lg_logo": "https://media.api-sports.io/football/leagues/2.png",
+    "home": "سلوفان براتيسلافا",
+    "home_logo": "https://media.api-sports.io/football/teams/656.png",
+    "away": "شاختار دونيتسك",
+    "away_logo": "https://media.api-sports.io/football/teams/550.png",
+    "time": "٧:٤٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 3
+   }
+  ]
  },
  "tomorrow": {
   "date": "2026-12-10",
