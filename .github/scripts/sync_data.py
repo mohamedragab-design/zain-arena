@@ -94,8 +94,12 @@ _PAT=re.compile(r'(?<![A-Za-z])(' + '|'.join(re.escape(k) for k in _KEYS) + r')(
 def loc(s):
     return _PAT.sub(lambda m: TEAMS_AR[m.group(1)], s or '')
 def _mins(v):
+    # feed sends Arabic-Indic digits with a prime, e.g. "\u0668\u0668\u2032" (88') or "\u0669\u0660+\u0663" (90+3).
+    # keep the base minute only: int() understands Arabic-Indic digits once the prime/suffix is stripped.
+    base=str(v or '').split('+')[0]
+    digits=''.join(ch for ch in base if ch.isdigit())
     try:
-        return int(str(v).strip().replace('+',''))
+        return int(digits) if digits else None
     except Exception:
         return None
 STALE_MIN=120      # a live match cannot be past 120' and still be live
