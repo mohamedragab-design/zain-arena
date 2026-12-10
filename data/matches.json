@@ -1,40 +1,8 @@
 {
- "fetched_at": "2026-12-10T19:55:51.538984Z",
+ "fetched_at": "2026-12-10T20:59:08.325982Z",
  "today": {
   "date": "2026-12-10",
   "live": [
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "أبو قير للأسمدة",
-    "home_logo": "https://media.api-sports.io/football/teams/15731.png",
-    "away": "سموحة",
-    "away_logo": "https://media.api-sports.io/football/teams/1044.png",
-    "time": "٨:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧٦'",
-    "hs": 1,
-    "as": 0,
-    "stale": false
-   },
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "غزل المحلة",
-    "home_logo": "https://media.api-sports.io/football/teams/13819.png",
-    "away": "الأهلي",
-    "away_logo": "https://media.api-sports.io/football/teams/1577.png",
-    "time": "٨:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧٧'",
-    "hs": 1,
-    "as": 2,
-    "stale": false
-   }
-  ],
-  "upcoming": [
    {
     "league": "الدوري الأوروبي",
     "lg_logo": "https://media.api-sports.io/football/leagues/3.png",
@@ -43,11 +11,12 @@
     "away": "سندرلاند",
     "away_logo": "https://media.api-sports.io/football/teams/746.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٣'",
+    "hs": 3,
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري الأوروبي",
@@ -57,11 +26,12 @@
     "away": "بشكتاش",
     "away_logo": "https://media.api-sports.io/football/teams/549.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
+    "hs": 1,
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري الأوروبي",
@@ -71,11 +41,12 @@
     "away": "أوفي كريت",
     "away_logo": "https://media.api-sports.io/football/teams/1124.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٤'",
+    "hs": 3,
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري الأوروبي",
@@ -85,11 +56,12 @@
     "away": "بلزن",
     "away_logo": "https://media.api-sports.io/football/teams/567.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
+    "hs": 2,
+    "as": 1,
+    "stale": false
    },
    {
     "league": "الدوري الأوروبي",
@@ -99,11 +71,12 @@
     "away": "فرينتسفاروش",
     "away_logo": "https://media.api-sports.io/football/teams/651.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
+    "hs": 1,
+    "as": 1,
+    "stale": false
    },
    {
     "league": "الدوري الأوروبي",
@@ -113,11 +86,12 @@
     "away": "ليلستروم",
     "away_logo": "https://media.api-sports.io/football/teams/321.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٤'",
+    "hs": 1,
+    "as": 1,
+    "stale": false
    },
    {
     "league": "الدوري الأوروبي",
@@ -127,11 +101,12 @@
     "away": "يونيون سان جيلواز",
     "away_logo": "https://media.api-sports.io/football/teams/1393.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٤'",
+    "hs": 1,
+    "as": 1,
+    "stale": false
    },
    {
     "league": "الدوري الأوروبي",
@@ -141,11 +116,12 @@
     "away": "تورينسي",
     "away_logo": "https://media.api-sports.io/football/teams/4799.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٤'",
     "hs": 0,
-    "as": 0
+    "as": 1,
+    "stale": false
    },
    {
     "league": "الدوري الأوروبي",
@@ -155,13 +131,15 @@
     "away": "سبارتا براغ",
     "away_logo": "https://media.api-sports.io/football/teams/628.png",
     "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٤'",
+    "hs": 1,
+    "as": 0,
+    "stale": false
    }
   ],
+  "upcoming": [],
   "finished": [
    {
     "league": "مباريات دولية ودية",
@@ -358,6 +336,34 @@
     "minute": null,
     "hs": 2,
     "as": 1
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "أبو قير للأسمدة",
+    "home_logo": "https://media.api-sports.io/football/teams/15731.png",
+    "away": "سموحة",
+    "away_logo": "https://media.api-sports.io/football/teams/1044.png",
+    "time": "٨:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 0
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "غزل المحلة",
+    "home_logo": "https://media.api-sports.io/football/teams/13819.png",
+    "away": "الأهلي",
+    "away_logo": "https://media.api-sports.io/football/teams/1577.png",
+    "time": "٨:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 2
    }
   ]
  },
