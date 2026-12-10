@@ -1,7 +1,7 @@
 name: Sync matches and news
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '*/30 * * * *'
   push:
     paths:
       - '.github/scripts/sync_data.py'
