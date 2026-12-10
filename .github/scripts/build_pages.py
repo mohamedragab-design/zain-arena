@@ -238,7 +238,7 @@ APP = 'https://play.google.com/store/apps/details?id=com.zainarena.sports'
 
 def page(slug_path, title, desc, body, crumbs, jsonld_extra=None, canonical=None):
     url = canonical or (BASE + '/' + slug_path)
-    crumb_html = ' · '.join('<a href="%s">%s</a>' % (esc(h), esc(t)) for h, t in crumbs)
+    crumb_html = ' · '.join('<a href="%s">%s</a>' % (esc(h if h.startswith('http') else BASE + '/' + h), esc(t)) for h, t in crumbs)
     ld = {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
@@ -271,12 +271,24 @@ def page(slug_path, title, desc, body, crumbs, jsonld_extra=None, canonical=None
        esc(title.split(' | ')[0]), esc(desc), ldhtml, CSS, crumb_html, body, APP)
 
 
+TEAM_LINKS = {}
+
+
+def tlink(name):
+    """Team name as a link to its own page when one exists, plain text otherwise."""
+    disp = esc(tname(name))
+    s = TEAM_LINKS.get(name)
+    if not s:
+        return disp
+    return '<a href="%s/teams/%s.html">%s</a>' % (BASE, s, disp)
+
+
 def mrow(m, show_league=True):
     lg = ('<div class="lg">%s</div>' % esc(m.get('league', ''))) if show_league else ''
     hl = '<img src="%s" alt="" loading="lazy">' % esc(m['home_logo']) if m.get('home_logo') else ''
     al = '<img src="%s" alt="" loading="lazy">' % esc(m['away_logo']) if m.get('away_logo') else ''
-    ht = '<div class="mteam home">%s<span>%s</span></div>' % (hl, esc(tname(m.get('home', ''))))
-    at = '<div class="mteam away"><span>%s</span>%s</div>' % (esc(tname(m.get('away', ''))), al)
+    ht = '<div class="mteam home">%s<span>%s</span></div>' % (hl, tlink(m.get('home', '')))
+    at = '<div class="mteam away"><span>%s</span>%s</div>' % (tlink(m.get('away', '')), al)
     st = m.get('status')
     if st == 'finished' or (st == 'live'):
         hs = m.get('hs') if m.get('hs') is not None else 0
@@ -402,6 +414,30 @@ def main():
     os.makedirs('leagues', exist_ok=True)
     os.makedirs('teams', exist_ok=True)
     all_dates = sorted(dates)
+
+    # ---- slug pre-pass: team links must resolve before any page renders ----
+    global TEAM_LINKS
+    _leagues, _teams = {}, {}
+    for iso in all_dates:
+        for m in dates[iso]:
+            lg = m.get('league') or ''
+            if lg:
+                _leagues.setdefault(lg, []).append((iso, m))
+            for side in ('home', 'away'):
+                nm = m.get(side) or ''
+                if nm:
+                    _teams.setdefault(nm, []).append((iso, m, side))
+    _team_slugs = {}
+    for name in _teams:
+        base_s = slugify(name)
+        s2 = base_s
+        n2 = 2
+        while s2 in _team_slugs.values():
+            s2 = '%s-%d' % (base_s, n2)
+            n2 += 1
+        _team_slugs[name] = s2
+    TEAM_LINKS = {n: _team_slugs[n] for n, rows in _teams.items() if len(rows) >= 3}
+
     new_urls = []          # (path, lastmod, priority)
     written = 0
 
@@ -569,6 +605,40 @@ def main():
             ''.join(body), [('matches/', 'مباريات اليوم'), ('teams/', disp)]))
         written += 1
         new_urls.append((path, rows[-1][0], '0.5'))
+
+    # ---------- hub pages (/leagues/ and /teams/ indexes) ----------
+    lg_names = sorted(leagues, key=lambda n: (-len(leagues[n]), n))
+    body = ['<h1>كل البطولات والدوريات على زين أرينا</h1>',
+            '<p>%s في %d بطولة، كل واحدة بصفحة فيها الماتشات والنتايج ومواعيدها بتوقيت القاهرة.</p>'
+            % (plural(sum(len(v) for v in leagues.values()), 'مباراة واحدة', 'مباراتين', 'مباريات', 'مباراة'), len(leagues)),
+            '<a class="cta" href="%s" rel="noopener">حمّل ZAIN ARENA من جوجل بلاي</a>' % APP,
+            '<ul class="rel">']
+    for n in lg_names:
+        body.append('<li><a href="../leagues/%s.html">%s</a> — %d مباراة</li>' % (lg_slugs[n], esc(n), len(leagues[n])))
+    body.append('</ul>')
+    body.append('<p><a href="../matches/">مباريات اليوم</a> · <a href="../teams/">كل الفرق</a> · <a href="../articles/">قوانين اللعبة</a></p>')
+    open('leagues/index.html', 'w', encoding='utf-8').write(page(
+        'leagues/', 'كل البطولات والدوريات: مباريات ونتايج | ZAIN ARENA',
+        'قائمة كل البطولات والدوريات على ZAIN ARENA مع عدد المباريات المسجّلة في كل بطولة وروابط صفحتها.',
+        ''.join(body), [('matches/', 'مباريات اليوم'), ('leagues/', 'كل البطولات')]))
+    written += 1
+    new_urls.append(('leagues/', today, '0.7'))
+
+    tm_names = sorted([n for n in teams if len(teams[n]) >= 3], key=lambda n: tname(n))
+    body = ['<h1>كل الفرق على زين أرينا</h1>',
+            '<p>%d فريق، كل فريق بصفحة فيها ماتشاته الجاية وآخر نتايجه وحصيلته.</p>' % len(tm_names),
+            '<a class="cta" href="%s" rel="noopener">حمّل ZAIN ARENA من جوجل بلاي</a>' % APP,
+            '<ul class="rel">']
+    for n in tm_names:
+        body.append('<li><a href="../teams/%s.html">%s</a></li>' % (team_slugs[n], esc(tname(n))))
+    body.append('</ul>')
+    body.append('<p><a href="../matches/">مباريات اليوم</a> · <a href="../leagues/">كل البطولات</a></p>')
+    open('teams/index.html', 'w', encoding='utf-8').write(page(
+        'teams/', 'كل الفرق: مباريات ونتايج كل فريق | ZAIN ARENA',
+        'قائمة كل الفرق على ZAIN ARENA مع رابط صفحة كل فريق: الماتشات الجاية وآخر النتايج والحصيلة.',
+        ''.join(body), [('matches/', 'مباريات اليوم'), ('teams/', 'كل الفرق')]))
+    written += 1
+    new_urls.append(('teams/', today, '0.7'))
 
     # ---------- sitemap merge ----------
     sm_path = 'sitemap.xml'
