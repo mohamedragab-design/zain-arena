@@ -1,25 +1,8 @@
 {
- "fetched_at": "2026-12-10T15:14:29.573876Z",
+ "fetched_at": "2026-12-10T16:58:16.020014Z",
  "today": {
   "date": "2026-12-10",
   "live": [
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "الفيصلي",
-    "home_logo": "https://media.api-sports.io/football/teams/2930.png",
-    "away": "الخليج سيهات",
-    "away_logo": "https://media.api-sports.io/football/teams/2928.png",
-    "time": "٤:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "١٥'",
-    "hs": 0,
-    "as": 0,
-    "stale": false
-   }
-  ],
-  "upcoming": [
    {
     "league": "الدوري المصري الممتاز",
     "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
@@ -28,11 +11,12 @@
     "away": "بيراميدز",
     "away_logo": "https://media.api-sports.io/football/teams/1036.png",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٨٣'",
     "hs": 0,
-    "as": 0
+    "as": 2,
+    "stale": false
    },
    {
     "league": "الدوري المصري الممتاز",
@@ -42,12 +26,15 @@
     "away": "زد إف سي",
     "away_logo": "https://media.api-sports.io/football/teams/7520.png",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٨١'",
     "hs": 0,
-    "as": 0
-   },
+    "as": 2,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
@@ -357,6 +344,20 @@
     "minute": null,
     "hs": 0,
     "as": 0
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
+    "home": "الفيصلي",
+    "home_logo": "https://media.api-sports.io/football/teams/2930.png",
+    "away": "الخليج سيهات",
+    "away_logo": "https://media.api-sports.io/football/teams/2928.png",
+    "time": "٤:٤٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 3,
+    "as": 1
    }
   ]
  },

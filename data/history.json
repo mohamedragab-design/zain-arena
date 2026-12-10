@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T15:14:31.680185Z",
+ "updated_at": "2026-12-10T16:58:18.018326Z",
  "dates": {
   "2026-12-07": [
    {
@@ -3430,28 +3430,15 @@
   ],
   "2026-12-10": [
    {
-    "league": "دوري روشن السعودي",
-    "home": "الفيصلي",
-    "away": "الخليج سيهات",
-    "time": "٤:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "١٥'",
-    "hs": 0,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/2930.png",
-    "away_logo": "https://media.api-sports.io/football/teams/2928.png"
-   },
-   {
     "league": "الدوري المصري الممتاز",
     "home": "بتروجيت",
     "away": "بيراميدز",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٨٣'",
     "hs": 0,
-    "as": 0,
+    "as": 2,
     "home_logo": "https://media.api-sports.io/football/teams/1041.png",
     "away_logo": "https://media.api-sports.io/football/teams/1036.png"
    },
@@ -3460,11 +3447,11 @@
     "home": "بترول أسيوط",
     "away": "زد إف سي",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٨١'",
     "hs": 0,
-    "as": 0,
+    "as": 2,
     "home_logo": "https://media.api-sports.io/football/teams/18021.png",
     "away_logo": "https://media.api-sports.io/football/teams/7520.png"
    },
@@ -3753,6 +3740,19 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/2951.png",
     "away_logo": "https://media.api-sports.io/football/teams/10511.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الفيصلي",
+    "away": "الخليج سيهات",
+    "time": "٤:٤٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 3,
+    "as": 1,
+    "home_logo": "https://media.api-sports.io/football/teams/2930.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2928.png"
    }
   ],
   "2026-12-11": [
