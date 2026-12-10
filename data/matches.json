@@ -1,40 +1,8 @@
 {
- "fetched_at": "2026-12-10T16:58:16.020014Z",
+ "fetched_at": "2026-12-10T18:19:59.229881Z",
  "today": {
   "date": "2026-12-10",
   "live": [
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "بتروجيت",
-    "home_logo": "https://media.api-sports.io/football/teams/1041.png",
-    "away": "بيراميدز",
-    "away_logo": "https://media.api-sports.io/football/teams/1036.png",
-    "time": "٥:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٣'",
-    "hs": 0,
-    "as": 2,
-    "stale": false
-   },
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "بترول أسيوط",
-    "home_logo": "https://media.api-sports.io/football/teams/18021.png",
-    "away": "زد إف سي",
-    "away_logo": "https://media.api-sports.io/football/teams/7520.png",
-    "time": "٥:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨١'",
-    "hs": 0,
-    "as": 2,
-    "stale": false
-   }
-  ],
-  "upcoming": [
    {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
@@ -43,11 +11,12 @@
     "away": "الفيحاء",
     "away_logo": "https://media.api-sports.io/football/teams/2944.png",
     "time": "٧:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
+    "hs": 1,
+    "as": 1,
+    "stale": false
    },
    {
     "league": "الدوري الأوروبي",
@@ -57,11 +26,12 @@
     "away": "هوفنهايم",
     "away_logo": "https://media.api-sports.io/football/teams/167.png",
     "time": "٧:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
     "hs": 0,
-    "as": 0
+    "as": 2,
+    "stale": false
    },
    {
     "league": "الدوري الأوروبي",
@@ -71,11 +41,12 @@
     "away": "نيميغن",
     "away_logo": "https://media.api-sports.io/football/teams/413.png",
     "time": "٧:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
+    "hs": 1,
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري الأوروبي",
@@ -85,11 +56,12 @@
     "away": "شتورم غراتس",
     "away_logo": "https://media.api-sports.io/football/teams/637.png",
     "time": "٧:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
     "hs": 0,
-    "as": 0
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري الأوروبي",
@@ -99,11 +71,12 @@
     "away": "أولمبياكوس",
     "away_logo": "https://media.api-sports.io/football/teams/553.png",
     "time": "٧:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
+    "hs": 1,
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري الأوروبي",
@@ -113,11 +86,12 @@
     "away": "كريستال بالاس",
     "away_logo": "https://media.api-sports.io/football/teams/52.png",
     "time": "٧:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
+    "hs": 1,
+    "as": 1,
+    "stale": false
    },
    {
     "league": "الدوري الأوروبي",
@@ -127,11 +101,12 @@
     "away": "سيلتا فيغو",
     "away_logo": "https://media.api-sports.io/football/teams/538.png",
     "time": "٧:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٢٩'",
     "hs": 0,
-    "as": 0
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري الأوروبي",
@@ -141,11 +116,12 @@
     "away": "سيلتيك",
     "away_logo": "https://media.api-sports.io/football/teams/247.png",
     "time": "٧:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
+    "hs": 1,
+    "as": 1,
+    "stale": false
    },
    {
     "league": "الدوري الأوروبي",
@@ -155,11 +131,12 @@
     "away": "دينامو زغرب",
     "away_logo": "https://media.api-sports.io/football/teams/620.png",
     "time": "٧:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٢٩'",
     "hs": 0,
-    "as": 0
+    "as": 1,
+    "stale": false
    },
    {
     "league": "الدوري المصري الممتاز",
@@ -169,11 +146,12 @@
     "away": "سموحة",
     "away_logo": "https://media.api-sports.io/football/teams/1044.png",
     "time": "٨:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٠'",
     "hs": 0,
-    "as": 0
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري المصري الممتاز",
@@ -183,12 +161,15 @@
     "away": "الأهلي",
     "away_logo": "https://media.api-sports.io/football/teams/1577.png",
     "time": "٨:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
-   },
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٤'",
+    "hs": 1,
+    "as": 0,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الأوروبي",
     "lg_logo": "https://media.api-sports.io/football/leagues/3.png",
@@ -358,6 +339,34 @@
     "minute": null,
     "hs": 3,
     "as": 1
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "بتروجيت",
+    "home_logo": "https://media.api-sports.io/football/teams/1041.png",
+    "away": "بيراميدز",
+    "away_logo": "https://media.api-sports.io/football/teams/1036.png",
+    "time": "٥:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 2
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "بترول أسيوط",
+    "home_logo": "https://media.api-sports.io/football/teams/18021.png",
+    "away": "زد إف سي",
+    "away_logo": "https://media.api-sports.io/football/teams/7520.png",
+    "time": "٥:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 2
    }
   ]
  },
