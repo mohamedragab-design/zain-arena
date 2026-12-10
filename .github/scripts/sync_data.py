@@ -94,6 +94,17 @@ TEAMS_AR={
     'Signal Iduna Park': 'سيجنال إيدونا بارك', 'Allianz Stadium': 'أليانز ستاديوم',
     'Parc des Princes': 'حديقة الأمراء', 'Stade de France': 'فرنسا',
     'Cairo International Stadium': 'القاهرة الدولي', 'Borg El Arab Stadium': 'برج العرب',
+    # 10 Dec top-up: Europa/Conference + national teams still Latin in Arabic headlines
+    '1899 Hoffenheim': 'هوفنهايم', 'FC Schalke 04': 'شالكه 04', 'Viktoria Plzen': 'فيكتوريا بلزن',
+    'Plzen': 'بلزن', 'Jagiellonia': 'ياجيلونيا', 'Lech Poznan': 'لخ بوزنان', 'Celje': 'تسيليه',
+    'Sturm Graz': 'شتورم غراتس', 'Red Bull Salzburg': 'ريد بُل سالزبورغ', 'Dinamo Zagreb': 'دينامو زغرب',
+    'Sparta Praha': 'سبارتا براغ', 'Ferencvarosi TC': 'فرينتسفاروش', 'Ferencváros': 'فرينتسفاروش',
+    'Levski Sofia': 'ليفسكي صوفيا', 'Omonia Nicosia': 'أومونيا نيقوسيا', 'Ararat-Armenia': 'أرارات أرمينيا',
+    'Union St. Gilloise': 'يونيون سان جيلواز', 'Lillestrom': 'ليلستروم', 'Torreense': 'تورينسي',
+    'Frosinone': 'فروزينوني', 'NEC Nijmegen': 'نيميغن', 'NEC': 'نيميغن', 'OFI': 'أوفي كريت',
+    'Beşiktaş': 'بشكتاش', 'Amed': 'أميد', 'Çorum FK': 'جوروم', 'Al-Qadisiyah FC': 'القادسية',
+    'Al Diriyah': 'الدرعية', 'Al Khaleej Saihat': 'الخليج سيهات', 'Abu Qair Semad': 'أبو قير للأسمدة',
+    'Panama': 'بنما', 'Peru': 'بيرو',
 }
 def tar(n): return TEAMS_AR.get(n,n)
 _KEYS=sorted(TEAMS_AR, key=len, reverse=True)
