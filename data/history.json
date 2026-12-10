@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T02:33:23.936172Z",
+ "updated_at": "2026-12-10T04:23:19.869507Z",
  "dates": {
   "2026-12-07": [
    {
@@ -3753,6 +3753,112 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/30.png",
     "away_logo": "https://media.api-sports.io/football/teams/11.png"
+   }
+  ],
+  "2026-12-11": [
+   {
+    "league": "دوري روشن السعودي",
+    "home": "Al-Qadisiyah FC",
+    "away": "الفتح",
+    "time": "١:٤٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/2933.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2931.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الخلود",
+    "away": "الهلال",
+    "time": "٤:٥٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/10509.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2932.png"
+   },
+   {
+    "league": "الدوري التركي",
+    "home": "Çorum FK",
+    "away": "Amed",
+    "time": "٧:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/6343.png",
+    "away_logo": "https://media.api-sports.io/football/teams/3579.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الاتحاد السعودي",
+    "away": "الأهلي السعودي",
+    "time": "٧:٣٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/2938.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2929.png"
+   },
+   {
+    "league": "الدوري الألماني",
+    "home": "هامبورج",
+    "away": "FC Schalke 04",
+    "time": "٩:٣٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/175.png",
+    "away_logo": "https://media.api-sports.io/football/teams/174.png"
+   },
+   {
+    "league": "الدوري الإيطالي",
+    "home": "أودينيزي",
+    "away": "Frosinone",
+    "time": "٩:٤٥ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/494.png",
+    "away_logo": "https://media.api-sports.io/football/teams/512.png"
+   },
+   {
+    "league": "الدوري الفرنسي",
+    "home": "أوكسير",
+    "away": "تولوز",
+    "time": "٩:٤٥ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/108.png",
+    "away_logo": "https://media.api-sports.io/football/teams/96.png"
+   },
+   {
+    "league": "الدوري الإسباني",
+    "home": "إلتشي",
+    "away": "إشبيلية",
+    "time": "١٠:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/797.png",
+    "away_logo": "https://media.api-sports.io/football/teams/536.png"
    }
   ]
  }
