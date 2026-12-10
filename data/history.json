@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T11:38:00.567527Z",
+ "updated_at": "2026-12-10T13:19:50.469568Z",
  "dates": {
   "2026-12-07": [
    {
@@ -3434,9 +3434,9 @@
     "home": "أبها",
     "away": "الرياض",
     "time": "٢:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/2951.png",
