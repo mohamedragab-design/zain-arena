@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T00:32:18.132518Z",
+ "updated_at": "2026-12-10T02:33:23.936172Z",
  "dates": {
   "2026-12-07": [
    {
@@ -3430,19 +3430,6 @@
   ],
   "2026-12-10": [
    {
-    "league": "مباريات دولية ودية",
-    "home": "Peru",
-    "away": "Panama",
-    "time": "١:٠٠ ص",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "HT",
-    "hs": 2,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/30.png",
-    "away_logo": "https://media.api-sports.io/football/teams/11.png"
-   },
-   {
     "league": "دوري روشن السعودي",
     "home": "أبها",
     "away": "الرياض",
@@ -3753,6 +3740,19 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/571.png",
     "away_logo": "https://media.api-sports.io/football/teams/628.png"
+   },
+   {
+    "league": "مباريات دولية ودية",
+    "home": "Peru",
+    "away": "Panama",
+    "time": "١:٠٠ ص",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 4,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/30.png",
+    "away_logo": "https://media.api-sports.io/football/teams/11.png"
    }
   ]
  }
