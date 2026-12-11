@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T16:56:36.560638Z",
+ "updated_at": "2026-12-11T18:15:19.591969Z",
  "dates": {
   "2026-12-07": [
    {
@@ -3757,28 +3757,15 @@
   ],
   "2026-12-11": [
    {
-    "league": "دوري روشن السعودي",
-    "home": "الخلود",
-    "away": "الهلال",
-    "time": "٤:٥٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٩٠'",
-    "hs": 1,
-    "as": 2,
-    "home_logo": "https://media.api-sports.io/football/teams/10509.png",
-    "away_logo": "https://media.api-sports.io/football/teams/2932.png"
-   },
-   {
     "league": "الدوري التركي",
     "home": "جوروم",
     "away": "أميد",
     "time": "٧:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٥٣'",
     "hs": 0,
-    "as": 0,
+    "as": 3,
     "home_logo": "https://media.api-sports.io/football/teams/6343.png",
     "away_logo": "https://media.api-sports.io/football/teams/3579.png"
    },
@@ -3787,11 +3774,11 @@
     "home": "الاتحاد السعودي",
     "away": "الأهلي السعودي",
     "time": "٧:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
     "hs": 0,
-    "as": 0,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/2938.png",
     "away_logo": "https://media.api-sports.io/football/teams/2929.png"
    },
@@ -3859,6 +3846,19 @@
     "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/2933.png",
     "away_logo": "https://media.api-sports.io/football/teams/2931.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الخلود",
+    "away": "الهلال",
+    "time": "٤:٥٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 2,
+    "home_logo": "https://media.api-sports.io/football/teams/10509.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2932.png"
    }
   ],
   "2026-12-12": [
