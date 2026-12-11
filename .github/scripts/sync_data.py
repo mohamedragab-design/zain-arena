@@ -105,6 +105,12 @@ TEAMS_AR={
     'Beşiktaş': 'بشكتاش', 'Amed': 'أميد', 'Çorum FK': 'جوروم', 'Al-Qadisiyah FC': 'القادسية',
     'Al Diriyah': 'الدرعية', 'Al Khaleej Saihat': 'الخليج سيهات', 'Abu Qair Semad': 'أبو قير للأسمدة',
     'Panama': 'بنما', 'Peru': 'بيرو',
+    # 11 Dec top-up: stadiums + one Saudi team name still Latin inside Arabic headlines
+    'Corum City Stadium': 'جوروم', 'Stade de l\'Abbé-Deschamps': 'لابي ديشامب',
+    'Volksparkstadion': 'فولكسبارك', 'Bluenergy Stadium': 'بلو إنيرجي',
+    'Estadio Manuel Martínez Valero': 'مانويل مارتينيز فاليرو', 'Alinma Stadium': 'الإنما',
+    'Al Hazm Club Stadium': 'الحزم', 'Prince Saud bin Jalawi Stadium': 'الأمير سعود بن جلوي',
+    'Stadion Miejski': 'الملعب البلدي', 'الهلال Saudi FC': 'الهلال',
 }
 def tar(n): return TEAMS_AR.get(n,n)
 _KEYS=sorted(TEAMS_AR, key=len, reverse=True)
@@ -215,4 +221,3 @@ if '<!--MLIST-->' in idx:
     print('baked static html into index.html')
 else:
     print('bake markers missing in index.html, skipped')
-
