@@ -1,9 +1,8 @@
 {
- "fetched_at": "2026-12-11T10:07:51.522178Z",
+ "fetched_at": "2026-12-11T11:53:32.508076Z",
  "today": {
   "date": "2026-12-11",
-  "live": [],
-  "upcoming": [
+  "live": [
    {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
@@ -12,12 +11,15 @@
     "away": "الفتح",
     "away_logo": "https://media.api-sports.io/football/teams/2931.png",
     "time": "١:٤٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٥'",
     "hs": 0,
-    "as": 0
-   },
+    "as": 0,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
