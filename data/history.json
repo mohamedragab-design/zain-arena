@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T20:55:46.696759Z",
+ "updated_at": "2026-12-11T21:53:55.214012Z",
  "dates": {
   "2026-12-07": [
    {
@@ -3757,52 +3757,13 @@
   ],
   "2026-12-11": [
    {
-    "league": "الدوري الألماني",
-    "home": "هامبورج",
-    "away": "شالكه 04",
-    "time": "٩:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٥'",
-    "hs": 0,
-    "as": 3,
-    "home_logo": "https://media.api-sports.io/football/teams/175.png",
-    "away_logo": "https://media.api-sports.io/football/teams/174.png"
-   },
-   {
-    "league": "الدوري الإيطالي",
-    "home": "أودينيزي",
-    "away": "فروزينوني",
-    "time": "٩:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "HT",
-    "hs": 1,
-    "as": 2,
-    "home_logo": "https://media.api-sports.io/football/teams/494.png",
-    "away_logo": "https://media.api-sports.io/football/teams/512.png"
-   },
-   {
-    "league": "الدوري الفرنسي",
-    "home": "أوكسير",
-    "away": "تولوز",
-    "time": "٩:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "HT",
-    "hs": 0,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/108.png",
-    "away_logo": "https://media.api-sports.io/football/teams/96.png"
-   },
-   {
     "league": "الدوري الإسباني",
     "home": "إلتشي",
     "away": "إشبيلية",
     "time": "١٠:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٢'",
+    "minute": "٨٥'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/797.png",
@@ -3859,6 +3820,45 @@
     "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/2938.png",
     "away_logo": "https://media.api-sports.io/football/teams/2929.png"
+   },
+   {
+    "league": "الدوري الألماني",
+    "home": "هامبورج",
+    "away": "شالكه 04",
+    "time": "٩:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 3,
+    "home_logo": "https://media.api-sports.io/football/teams/175.png",
+    "away_logo": "https://media.api-sports.io/football/teams/174.png"
+   },
+   {
+    "league": "الدوري الإيطالي",
+    "home": "أودينيزي",
+    "away": "فروزينوني",
+    "time": "٩:٤٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 3,
+    "home_logo": "https://media.api-sports.io/football/teams/494.png",
+    "away_logo": "https://media.api-sports.io/football/teams/512.png"
+   },
+   {
+    "league": "الدوري الفرنسي",
+    "home": "أوكسير",
+    "away": "تولوز",
+    "time": "٩:٤٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 1,
+    "home_logo": "https://media.api-sports.io/football/teams/108.png",
+    "away_logo": "https://media.api-sports.io/football/teams/96.png"
    }
   ],
   "2026-12-12": [
