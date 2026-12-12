@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T17:51:47.812202Z",
+ "updated_at": "2026-12-12T18:47:49.922740Z",
  "dates": {
   "2026-12-07": [
    {
@@ -3863,41 +3863,15 @@
   ],
   "2026-12-12": [
    {
-    "league": "الدوري التركي",
-    "home": "أيوب سبور",
-    "away": "غلطة سراي",
-    "time": "٦:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٦'",
-    "hs": 0,
-    "as": 4,
-    "home_logo": "https://media.api-sports.io/football/teams/3588.png",
-    "away_logo": "https://media.api-sports.io/football/teams/645.png"
-   },
-   {
-    "league": "الدوري الفرنسي",
-    "home": "باريس سان جيرمان",
-    "away": "باريس إف سي",
-    "time": "٦:١٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٦٨'",
-    "hs": 2,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/85.png",
-    "away_logo": "https://media.api-sports.io/football/teams/114.png"
-   },
-   {
     "league": "الدوري الإيطالي",
     "home": "ليتشي",
     "away": "ساسولو",
     "time": "٧:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٤'",
+    "minute": "٨٥'",
     "hs": 0,
-    "as": 2,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/867.png",
     "away_logo": "https://media.api-sports.io/football/teams/488.png"
    },
@@ -3908,24 +3882,11 @@
     "time": "٧:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٥'",
+    "minute": "٨٧'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/121.png",
     "away_logo": "https://media.api-sports.io/football/teams/2699.png"
-   },
-   {
-    "league": "دوري روشن السعودي",
-    "home": "النصر",
-    "away": "الشباب",
-    "time": "٧:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٤'",
-    "hs": 1,
-    "as": 1,
-    "home_logo": "https://media.api-sports.io/football/teams/2939.png",
-    "away_logo": "https://media.api-sports.io/football/teams/2940.png"
    },
    {
     "league": "الدوري الألماني",
@@ -3934,9 +3895,9 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٥'",
+    "minute": "٥٥'",
     "hs": 1,
-    "as": 0,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/163.png",
     "away_logo": "https://media.api-sports.io/football/teams/169.png"
    },
@@ -3947,9 +3908,9 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٢'",
+    "minute": "٥٢'",
     "hs": 0,
-    "as": 0,
+    "as": 3,
     "home_logo": "https://media.api-sports.io/football/teams/535.png",
     "away_logo": "https://media.api-sports.io/football/teams/529.png"
    },
@@ -3960,9 +3921,9 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٤'",
-    "hs": 0,
-    "as": 0,
+    "minute": "٥٢'",
+    "hs": 1,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/50.png",
     "away_logo": "https://media.api-sports.io/football/teams/49.png"
    },
@@ -4238,6 +4199,45 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/533.png",
     "away_logo": "https://media.api-sports.io/football/teams/728.png"
+   },
+   {
+    "league": "الدوري التركي",
+    "home": "أيوب سبور",
+    "away": "غلطة سراي",
+    "time": "٦:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 4,
+    "home_logo": "https://media.api-sports.io/football/teams/3588.png",
+    "away_logo": "https://media.api-sports.io/football/teams/645.png"
+   },
+   {
+    "league": "الدوري الفرنسي",
+    "home": "باريس سان جيرمان",
+    "away": "باريس إف سي",
+    "time": "٦:١٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/85.png",
+    "away_logo": "https://media.api-sports.io/football/teams/114.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "النصر",
+    "away": "الشباب",
+    "time": "٧:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 1,
+    "home_logo": "https://media.api-sports.io/football/teams/2939.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2940.png"
    }
   ],
   "2026-12-13": [

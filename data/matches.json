@@ -1,38 +1,8 @@
 {
- "fetched_at": "2026-12-12T17:51:45.704818Z",
+ "fetched_at": "2026-12-12T18:47:47.227633Z",
  "today": {
   "date": "2026-12-12",
   "live": [
-   {
-    "league": "الدوري التركي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
-    "home": "أيوب سبور",
-    "home_logo": "https://media.api-sports.io/football/teams/3588.png",
-    "away": "غلطة سراي",
-    "away_logo": "https://media.api-sports.io/football/teams/645.png",
-    "time": "٦:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٦'",
-    "hs": 0,
-    "as": 4,
-    "stale": false
-   },
-   {
-    "league": "الدوري الفرنسي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/61.png",
-    "home": "باريس سان جيرمان",
-    "home_logo": "https://media.api-sports.io/football/teams/85.png",
-    "away": "باريس إف سي",
-    "away_logo": "https://media.api-sports.io/football/teams/114.png",
-    "time": "٦:١٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٦٨'",
-    "hs": 2,
-    "as": 0,
-    "stale": false
-   },
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -43,9 +13,9 @@
     "time": "٧:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٤'",
+    "minute": "٨٥'",
     "hs": 0,
-    "as": 2,
+    "as": 1,
     "stale": false
    },
    {
@@ -58,24 +28,9 @@
     "time": "٧:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٥'",
+    "minute": "٨٧'",
     "hs": 0,
     "as": 0,
-    "stale": false
-   },
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "النصر",
-    "home_logo": "https://media.api-sports.io/football/teams/2939.png",
-    "away": "الشباب",
-    "away_logo": "https://media.api-sports.io/football/teams/2940.png",
-    "time": "٧:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٤'",
-    "hs": 1,
-    "as": 1,
     "stale": false
    },
    {
@@ -88,9 +43,9 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٥'",
+    "minute": "٥٥'",
     "hs": 1,
-    "as": 0,
+    "as": 1,
     "stale": false
    },
    {
@@ -103,9 +58,9 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٢'",
+    "minute": "٥٢'",
     "hs": 0,
-    "as": 0,
+    "as": 3,
     "stale": false
    },
    {
@@ -118,9 +73,9 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٤'",
-    "hs": 0,
-    "as": 0,
+    "minute": "٥٢'",
+    "hs": 1,
+    "as": 1,
     "stale": false
    }
   ],
@@ -420,6 +375,48 @@
     "minute": null,
     "hs": 2,
     "as": 0
+   },
+   {
+    "league": "الدوري التركي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
+    "home": "أيوب سبور",
+    "home_logo": "https://media.api-sports.io/football/teams/3588.png",
+    "away": "غلطة سراي",
+    "away_logo": "https://media.api-sports.io/football/teams/645.png",
+    "time": "٦:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 4
+   },
+   {
+    "league": "الدوري الفرنسي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/61.png",
+    "home": "باريس سان جيرمان",
+    "home_logo": "https://media.api-sports.io/football/teams/85.png",
+    "away": "باريس إف سي",
+    "away_logo": "https://media.api-sports.io/football/teams/114.png",
+    "time": "٦:١٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 0
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
+    "home": "النصر",
+    "home_logo": "https://media.api-sports.io/football/teams/2939.png",
+    "away": "الشباب",
+    "away_logo": "https://media.api-sports.io/football/teams/2940.png",
+    "time": "٧:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 1
    }
   ]
  },
