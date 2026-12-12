@@ -1,23 +1,8 @@
 {
- "fetched_at": "2026-12-12T18:47:47.227633Z",
+ "fetched_at": "2026-12-12T20:08:52.117509Z",
  "today": {
   "date": "2026-12-12",
   "live": [
-   {
-    "league": "الدوري الإيطالي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
-    "home": "ليتشي",
-    "home_logo": "https://media.api-sports.io/football/teams/867.png",
-    "away": "ساسولو",
-    "away_logo": "https://media.api-sports.io/football/teams/488.png",
-    "time": "٧:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٥'",
-    "hs": 0,
-    "as": 1,
-    "stale": false
-   },
    {
     "league": "كأس القارات للأندية",
     "lg_logo": "https://media.api-sports.io/football/leagues/1168.png",
@@ -28,58 +13,11 @@
     "time": "٧:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٨٧'",
+    "minute": "P",
     "hs": 0,
     "as": 0,
     "stale": false
    },
-   {
-    "league": "الدوري الألماني",
-    "lg_logo": "https://media.api-sports.io/football/leagues/78.png",
-    "home": "بوروسيا مونشنغلادباخ",
-    "home_logo": "https://media.api-sports.io/football/teams/163.png",
-    "away": "أينتراخت فرانكفورت",
-    "away_logo": "https://media.api-sports.io/football/teams/169.png",
-    "time": "٧:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٥'",
-    "hs": 1,
-    "as": 1,
-    "stale": false
-   },
-   {
-    "league": "الدوري الإسباني",
-    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
-    "home": "مالقة",
-    "home_logo": "https://media.api-sports.io/football/teams/535.png",
-    "away": "برشلونة",
-    "away_logo": "https://media.api-sports.io/football/teams/529.png",
-    "time": "٧:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٢'",
-    "hs": 0,
-    "as": 3,
-    "stale": false
-   },
-   {
-    "league": "الدوري الإنجليزي الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
-    "home": "مانشستر سيتي",
-    "home_logo": "https://media.api-sports.io/football/teams/50.png",
-    "away": "تشيلسي",
-    "away_logo": "https://media.api-sports.io/football/teams/49.png",
-    "time": "٧:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٢'",
-    "hs": 1,
-    "as": 1,
-    "stale": false
-   }
-  ],
-  "upcoming": [
    {
     "league": "كأس الكونفدرالية الأفريقية",
     "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
@@ -88,12 +26,30 @@
     "away": "ريد أروز",
     "away_logo": "https://media.api-sports.io/football/teams/5213.png",
     "time": "٩:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
+    "hs": 2,
+    "as": 0,
+    "stale": false
    },
+   {
+    "league": "الدوري الفرنسي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/61.png",
+    "home": "نيس",
+    "home_logo": "https://media.api-sports.io/football/teams/84.png",
+    "away": "لانس",
+    "away_logo": "https://media.api-sports.io/football/teams/116.png",
+    "time": "٩:٤٥ م",
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١'",
+    "hs": 0,
+    "as": 0,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -143,20 +99,6 @@
     "home_logo": "https://media.api-sports.io/football/teams/111.png",
     "away": "لومان",
     "away_logo": "https://media.api-sports.io/football/teams/1298.png",
-    "time": "٩:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
-   },
-   {
-    "league": "الدوري الفرنسي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/61.png",
-    "home": "نيس",
-    "home_logo": "https://media.api-sports.io/football/teams/84.png",
-    "away": "لانس",
-    "away_logo": "https://media.api-sports.io/football/teams/116.png",
     "time": "٩:٤٥ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -405,6 +347,20 @@
     "as": 0
    },
    {
+    "league": "الدوري الإيطالي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
+    "home": "ليتشي",
+    "home_logo": "https://media.api-sports.io/football/teams/867.png",
+    "away": "ساسولو",
+    "away_logo": "https://media.api-sports.io/football/teams/488.png",
+    "time": "٧:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 1
+   },
+   {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
     "home": "النصر",
@@ -417,6 +373,48 @@
     "minute": null,
     "hs": 2,
     "as": 1
+   },
+   {
+    "league": "الدوري الألماني",
+    "lg_logo": "https://media.api-sports.io/football/leagues/78.png",
+    "home": "بوروسيا مونشنغلادباخ",
+    "home_logo": "https://media.api-sports.io/football/teams/163.png",
+    "away": "أينتراخت فرانكفورت",
+    "away_logo": "https://media.api-sports.io/football/teams/169.png",
+    "time": "٧:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 2
+   },
+   {
+    "league": "الدوري الإسباني",
+    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
+    "home": "مالقة",
+    "home_logo": "https://media.api-sports.io/football/teams/535.png",
+    "away": "برشلونة",
+    "away_logo": "https://media.api-sports.io/football/teams/529.png",
+    "time": "٧:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 6
+   },
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
+    "home": "مانشستر سيتي",
+    "home_logo": "https://media.api-sports.io/football/teams/50.png",
+    "away": "تشيلسي",
+    "away_logo": "https://media.api-sports.io/football/teams/49.png",
+    "time": "٧:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 3,
+    "as": 3
    }
   ]
  },
