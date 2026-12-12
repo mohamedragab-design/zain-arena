@@ -111,6 +111,16 @@ TEAMS_AR={
     'Estadio Manuel Martínez Valero': 'مانويل مارتينيز فاليرو', 'Alinma Stadium': 'الإنما',
     'Al Hazm Club Stadium': 'الحزم', 'Prince Saud bin Jalawi Stadium': 'الأمير سعود بن جلوي',
     'Stadion Miejski': 'الملعب البلدي', 'الهلال Saudi FC': 'الهلال',
+    # 12 Dec top-up: weekend fixtures (Bundesliga/Ligue 1/CAF) + 5 stadiums
+    '1. FC Köln': 'كولن', 'Al-Hazm': 'الحزم', 'Başakşehir': 'باشاك شهير',
+    'Borussia Mönchengladbach': 'بوروسيا مونشنغلادباخ', 'Erzurumspor FK': 'أرضروم سبور',
+    'FC Augsburg': 'أوغسبورغ', 'FSV Mainz 05': 'ماينز 05', 'Jamaica': 'جامايكا',
+    'Kocaelispor': 'كوجالي سبور', 'Le Mans': 'لومان', 'Mamelodi Sundowns': 'ماميلودي صنداونز',
+    'Palmeiras': 'بالميراس', 'Paris FC': 'باريس إف سي', 'Red Arrows': 'ريد أروز',
+    'SC Freiburg': 'فرايبورغ', 'SC Paderborn 07': 'بادربورن 07', 'USA': 'أمريكا',
+    'Unipol Domus': 'يونيبول دوموس', 'La Rosaleda': 'لا روساليدا',
+    'Estadio Ciudad de Valencia': 'مدينة فالنسيا', 'Portman Road Stadium': 'بورتمان رود',
+    'Craven Cottage': 'كرافن كوتيج',
 }
 def tar(n): return TEAMS_AR.get(n,n)
 _KEYS=sorted(TEAMS_AR, key=len, reverse=True)
