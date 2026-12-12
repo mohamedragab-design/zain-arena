@@ -271,7 +271,7 @@ def page(slug_path, title, desc, body, crumbs, jsonld_extra=None, canonical=None
 <p class='crumb'>%s</p>
 %s
 %s
-<div class='dlbar'><span>تابع النتايج لايف</span><a href='%s' rel='noopener'>حمّل التطبيق مجانًا</a></div>
+<div class='dlbar'><span>مواعيد ونتايج الماتشات</span><a href='%s' rel='noopener'>حمّل التطبيق مجانًا</a></div>
 </main></body></html>
 """ % (esc(title), esc(desc), esc(url), esc(title.split(' | ')[0]), esc(desc), esc(url), BASE,
        esc(title.split(' | ')[0]), esc(desc), ldhtml, CSS, crumb_html, NAV_HTML, body, APP)
@@ -296,16 +296,14 @@ def mrow(m, show_league=True):
     ht = '<div class="mteam home">%s<span>%s</span></div>' % (hl, tlink(m.get('home', '')))
     at = '<div class="mteam away"><span>%s</span>%s</div>' % (tlink(m.get('away', '')), al)
     st = m.get('status')
-    if st == 'finished' or (st == 'live'):
+    if st == 'finished':
         hs = m.get('hs') if m.get('hs') is not None else 0
         as_ = m.get('as') if m.get('as') is not None else 0
-        if st == 'live' and m.get('stale'):
-            small = '\u0622\u062e\u0631 \u0646\u062a\u064a\u062c\u0629 \u0645\u0624\u0643\u062f\u0629'
-        else:
-            small = ('%s\u2032' % m['minute']) if (st == 'live' and m.get('minute')) else ('لايف' if st == 'live' else 'انتهت')
-        res = '<div class="mres">%s - %s<small>%s</small></div>' % (hs, as_, esc(small))
+        res = '<div class="mres">%s - %s<small>%s</small></div>' % (hs, as_, esc('انتهت'))
     else:
-        res = '<div class="mres">%s<small>%s</small></div>' % (esc(m.get('time', '')), esc(m.get('status_label', '')))
+        # a match still being played shows only its kickoff time: no live score, no live claim
+        label = '' if st == 'live' else m.get('status_label', '')
+        res = '<div class="mres">%s<small>%s</small></div>' % (esc(m.get('time', '')), esc(label))
     return '<div class="mrow">%s<div class="mteams">%s%s%s</div></div>' % (lg, ht, res, at)
 
 
@@ -472,7 +470,7 @@ def main():
         nav.append('</div>')
         body.append(''.join(nav))
         if iso == today:
-            body.append('<p>كل ماتشات اليوم ونتايجها لحظة بلحظة على <a href="../">الصفحة الرئيسية</a>، وتلاقي '
+            body.append('<p>كل ماتشات اليوم ومواعيدها على <a href="../">الصفحة الرئيسية</a>، والنتايج بتظهر بعد نهاية كل ماتش. وتلاقي '
                         'شروحات <a href="../articles/">قوانين اللعبة</a> كمان.</p>')
         path = 'matches/%s.html' % iso
         open(path, 'w', encoding='utf-8').write(page(
@@ -489,30 +487,35 @@ def main():
     if tms:
         groups = group_by_league(tms)
         body = ['<h1>مباريات اليوم %s</h1>' % esc(human_date(today)),
-                '<p>%s اليوم في %s. الجدول بيتحدّث تلقائيًا، والنتايج بتظهر أول ما تبدأ المباريات.</p>' % (
+                '<p>%s اليوم في %s. المواعيد بتوقيت القاهرة، والنتايج بتظهر بعد نهاية كل ماتش.</p>' % (
                     plural(len(tms), 'مباراة واحدة', 'مباراتين', 'مباريات', 'مباراة'),
                     plural(len(groups), 'بطولة واحدة', 'بطولتين', 'بطولات', 'بطولة')),
                 '<a class="cta" href="%s" rel="noopener">حمّل ZAIN ARENA من جوجل بلاي</a>' % APP]
         for lg_name, lms in groups.items():
             body.append('<h2>%s</h2>' % esc(lg_name))
             body.extend(mrow(m, False) for m in lms)
-        upcoming_days = [d for d in all_dates if d > today][:4]
+        tm = (datetime.date.fromisoformat(today) + datetime.timedelta(days=1)).isoformat()
+        tms2 = dates.get(tm) or []
+        if tms2:
+            g2 = group_by_league(tms2)
+            body.append('<h2>مباريات بكرة %s</h2>' % esc(human_date(tm)))
+            body.append('<p>%s بكرة في %s، المواعيد بتوقيت القاهرة.</p>' % (
+                plural(len(tms2), 'مباراة واحدة', 'مباراتين', 'مباريات', 'مباراة'),
+                plural(len(g2), 'بطولة واحدة', 'بطولتين', 'بطولات', 'بطولة')))
+            for lg_name, lms in g2.items():
+                body.append('<h3>%s</h3>' % esc(lg_name))
+                body.extend(mrow(m, False) for m in lms)
         past_days = [d for d in all_dates if d < today][-4:]
-        if upcoming_days:
-            body.append('<h2>مباريات الأيام الجاية</h2><ul class="rel">')
-            for iso in upcoming_days:
-                body.append('<li><a href="%s.html">مباريات %s</a></li>' % (iso, esc(human_date(iso))))
-            body.append('</ul>')
         if past_days:
             body.append('<h2>نتايج أيام فاتت</h2><ul class="rel">')
             for iso in reversed(past_days):
                 body.append('<li><a href="%s.html">مباريات ونتايج %s</a></li>' % (iso, esc(human_date(iso))))
             body.append('</ul>')
         body.append('<p>محتاج تعرف قانون؟ اقرأ <a href="../articles/">مقالات قوانين كرة القدم</a>، '
-                    'وتابع <a href="../topics/">صفحات المواضيع</a> زي نتايج المباريات والبث المباشر.</p>')
+                    'وتابع <a href="../topics/">صفحات المواضيع</a> زي نتايج المباريات ومواعيدها.</p>')
         open('matches/index.html', 'w', encoding='utf-8').write(page(
-            'matches/', 'مباريات اليوم %s ومواعيدها | ZAIN ARENA' % short_date(today),
-            'كل مباريات اليوم %s في البطولات العربية والأوروبية بمواعيد بتوقيت القاهرة، ونتايج المباريات اللايف. من ZAIN ARENA.' % short_date(today),
+            'matches/', 'مباريات اليوم وبكرة %s: المواعيد والنتايج | ZAIN ARENA' % short_date(today),
+            'مواعيد مباريات اليوم وبكرة %s في البطولات العربية والأوروبية بتوقيت القاهرة، ونتايج الماتشات بعد نهايتها. من ZAIN ARENA.' % short_date(today),
             ''.join(body), [('matches/', 'مباريات اليوم')]))
         written += 1
         new_urls.append(('matches/', today, '0.9'))

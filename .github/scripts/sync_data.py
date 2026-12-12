@@ -176,26 +176,20 @@ import re
 def esc(s):
     return (str(s or '')).replace('&','&amp;').replace('<','&lt;').replace('>','&gt;').replace('"','&quot;')
 def mrow(m,live):
-    lg='<div class="lg">'+esc(m['league'])
-    if live:
-        _t=(m.get('status_label') or '\u0627\u0644\u062a\u062d\u062f\u064a\u062b \u0645\u062a\u0623\u062e\u0631') if m.get('stale') else (((str(m['minute'])+'\u2032 ') if m['minute'] else '')+'لايف')
-        lg+=' <span class="mlive-tag">'+_t+'</span>'
-    lg+='</div>'
+    lg='<div class="lg">'+esc(m['league'])+'</div>'
     ht='<div class="mteam home">'+('<img src="%s" alt="" loading="lazy">'%esc(m['home_logo']) if m.get('home_logo') else '')+'<span>'+esc(m['home'])+'</span></div>'
     at='<div class="mteam away"><span>'+esc(m['away'])+'</span>'+('<img src="%s" alt="" loading="lazy">'%esc(m['away_logo']) if m.get('away_logo') else '')+'</div>'
-    if m['status']=='finished' or live:
+    if m['status']=='finished':
         hs=m['hs'] if m['hs'] is not None else 0
         as_=m['as'] if m['as'] is not None else 0
-        if live and m.get('stale'):
-            small='\u0622\u062e\u0631 \u0646\u062a\u064a\u062c\u0629 \u0645\u0624\u0643\u062f\u0629'   # آخر نتيجة مؤكدة
-        else:
-            small=(str(m['minute'])+'\u2032') if live and m['minute'] else ('لايف' if live else (m['status_label'] or 'انتهت'))
-        res='<div class="mres">%s - %s<small>%s</small></div>'%(hs,as_,esc(small))
+        res='<div class="mres">%s - %s<small>%s</small></div>'%(hs,as_,esc('انتهت'))
     else:
-        res='<div class="mres">%s<small>%s</small></div>'%(esc(m['time']),esc(m['status_label']))
+        # a match still being played shows only its kickoff time: no live score, no live claim
+        label='' if m['status']=='live' else m.get('status_label','')
+        res='<div class="mres">%s<small>%s</small></div>'%(esc(m['time']),esc(label))
     return '<div class="mrow">'+lg+'<div class="mteams">'+ht+res+at+'</div></div>'
-live_html=''.join(mrow(m,True) for m in out['today']['live'])
-today_rows=out['today']['live']+out['today']['upcoming']+out['today']['finished']
+live_html=''
+today_rows=out['today']['upcoming']+out['today']['finished']
 mlist=''.join(mrow(m,False) for m in today_rows) or '<p class="mload">مفيش ماتشات في اليوم ده.</p>'
 ncards=''
 for n in news[:9]:
