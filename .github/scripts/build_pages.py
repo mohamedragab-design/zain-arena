@@ -238,7 +238,7 @@ APP = 'https://play.google.com/store/apps/details?id=com.zainarena.sports'
 
 NAV_HTML = ("<p class='snav'><a href='%s/'>الرئيسية</a> · <a href='%s/matches/'>مباريات اليوم</a> · "
             "<a href='%s/teams/'>الفرق</a> · <a href='%s/leagues/'>البطولات</a> · "
-            "<a href='%s/articles/'>قوانين اللعبة</a></p>") % ((BASE,) * 5)
+            "<a href='%s/articles/'>قوانين اللعبة</a> · <a href='%s/download/'>تحميل التطبيق</a></p>") % ((BASE,) * 6)
 
 
 def page(slug_path, title, desc, body, crumbs, jsonld_extra=None, canonical=None):
@@ -271,10 +271,10 @@ def page(slug_path, title, desc, body, crumbs, jsonld_extra=None, canonical=None
 <p class='crumb'>%s</p>
 %s
 %s
-<div class='dlbar'><span>مواعيد ونتايج الماتشات</span><a href='%s' rel='noopener'>حمّل التطبيق مجانًا</a></div>
+<div class='dlbar'><span>مواعيد ونتايج الماتشات</span><a href='%s/download/'>حمّل التطبيق مجانًا</a></div>
 </main></body></html>
 """ % (esc(title), esc(desc), esc(url), esc(title.split(' | ')[0]), esc(desc), esc(url), BASE,
-       esc(title.split(' | ')[0]), esc(desc), ldhtml, CSS, crumb_html, NAV_HTML, body, APP)
+       esc(title.split(' | ')[0]), esc(desc), ldhtml, CSS, crumb_html, NAV_HTML, body, BASE)
 
 
 TEAM_LINKS = {}
