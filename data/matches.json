@@ -1,55 +1,8 @@
 {
- "fetched_at": "2026-12-12T14:14:28.482450Z",
+ "fetched_at": "2026-12-12T15:30:08.837534Z",
  "today": {
   "date": "2026-12-12",
   "live": [
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "نيوم",
-    "home_logo": "https://media.api-sports.io/football/teams/10513.png",
-    "away": "التعاون",
-    "away_logo": "https://media.api-sports.io/football/teams/2936.png",
-    "time": "٢:٤٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٦٣'",
-    "hs": 0,
-    "as": 0,
-    "stale": false
-   },
-   {
-    "league": "الدوري الإسباني",
-    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
-    "home": "ليفانتي",
-    "home_logo": "https://media.api-sports.io/football/teams/539.png",
-    "away": "ألافيس",
-    "away_logo": "https://media.api-sports.io/football/teams/542.png",
-    "time": "٣:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "HT",
-    "hs": 2,
-    "as": 0,
-    "stale": false
-   },
-   {
-    "league": "الدوري التركي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
-    "home": "ألانيا سبور",
-    "home_logo": "https://media.api-sports.io/football/teams/996.png",
-    "away": "سامسون سبور",
-    "away_logo": "https://media.api-sports.io/football/teams/3603.png",
-    "time": "٣:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "HT",
-    "hs": 0,
-    "as": 2,
-    "stale": false
-   }
-  ],
-  "upcoming": [
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -58,11 +11,12 @@
     "away": "فينيسيا",
     "away_logo": "https://media.api-sports.io/football/teams/517.png",
     "time": "٤:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٧٤'",
     "hs": 0,
-    "as": 0
+    "as": 0,
+    "stale": false
    },
    {
     "league": "دوري روشن السعودي",
@@ -72,11 +26,12 @@
     "away": "الحزم",
     "away_logo": "https://media.api-sports.io/football/teams/2945.png",
     "time": "٤:٢٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
     "hs": 0,
-    "as": 0
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري الألماني",
@@ -86,11 +41,12 @@
     "away": "أوغسبورغ",
     "away_logo": "https://media.api-sports.io/football/teams/170.png",
     "time": "٤:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
+    "hs": 4,
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري الألماني",
@@ -100,11 +56,12 @@
     "away": "يونيون برلين",
     "away_logo": "https://media.api-sports.io/football/teams/182.png",
     "time": "٤:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
+    "hs": 1,
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري الألماني",
@@ -114,11 +71,12 @@
     "away": "لايبزيج",
     "away_logo": "https://media.api-sports.io/football/teams/173.png",
     "time": "٤:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
+    "hs": 3,
+    "as": 1,
+    "stale": false
    },
    {
     "league": "الدوري الألماني",
@@ -128,11 +86,12 @@
     "away": "إلفرسبيرج",
     "away_logo": "https://media.api-sports.io/football/teams/1660.png",
     "time": "٤:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
     "hs": 0,
-    "as": 0
+    "as": 2,
+    "stale": false
    },
    {
     "league": "الدوري الإنجليزي الممتاز",
@@ -142,11 +101,12 @@
     "away": "برينتفورد",
     "away_logo": "https://media.api-sports.io/football/teams/55.png",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٢٩'",
     "hs": 0,
-    "as": 0
+    "as": 2,
+    "stale": false
    },
    {
     "league": "الدوري الإنجليزي الممتاز",
@@ -156,11 +116,12 @@
     "away": "نيوكاسل",
     "away_logo": "https://media.api-sports.io/football/teams/34.png",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
     "hs": 0,
-    "as": 0
+    "as": 3,
+    "stale": false
    },
    {
     "league": "الدوري الإنجليزي الممتاز",
@@ -170,11 +131,12 @@
     "away": "ليدز",
     "away_logo": "https://media.api-sports.io/football/teams/63.png",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
     "hs": 0,
-    "as": 0
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري الإسباني",
@@ -184,12 +146,15 @@
     "away": "رايو فايكانو",
     "away_logo": "https://media.api-sports.io/football/teams/728.png",
     "time": "٥:١٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
-    "as": 0
-   },
+    "as": 0,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري التركي",
     "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
@@ -415,6 +380,48 @@
     "minute": null,
     "hs": 0,
     "as": 1
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
+    "home": "نيوم",
+    "home_logo": "https://media.api-sports.io/football/teams/10513.png",
+    "away": "التعاون",
+    "away_logo": "https://media.api-sports.io/football/teams/2936.png",
+    "time": "٢:٤٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 0
+   },
+   {
+    "league": "الدوري الإسباني",
+    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
+    "home": "ليفانتي",
+    "home_logo": "https://media.api-sports.io/football/teams/539.png",
+    "away": "ألافيس",
+    "away_logo": "https://media.api-sports.io/football/teams/542.png",
+    "time": "٣:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 3,
+    "as": 3
+   },
+   {
+    "league": "الدوري التركي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
+    "home": "ألانيا سبور",
+    "home_logo": "https://media.api-sports.io/football/teams/996.png",
+    "away": "سامسون سبور",
+    "away_logo": "https://media.api-sports.io/football/teams/3603.png",
+    "time": "٣:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 2
    }
   ]
  },
