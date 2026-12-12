@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T11:30:20.524502Z",
+ "updated_at": "2026-12-12T12:48:19.749281Z",
  "dates": {
   "2026-12-07": [
    {
@@ -3863,26 +3863,13 @@
   ],
   "2026-12-12": [
    {
-    "league": "الدوري التركي",
-    "home": "أرضروم سبور",
-    "away": "قاسم باشا",
-    "time": "١٢:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "HT",
-    "hs": 0,
-    "as": 1,
-    "home_logo": "https://media.api-sports.io/football/teams/1009.png",
-    "away_logo": "https://media.api-sports.io/football/teams/1004.png"
-   },
-   {
     "league": "دوري روشن السعودي",
     "home": "نيوم",
     "away": "التعاون",
     "time": "٢:٤٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٥'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/10513.png",
@@ -4238,6 +4225,19 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/543.png",
     "away_logo": "https://media.api-sports.io/football/teams/4665.png"
+   },
+   {
+    "league": "الدوري التركي",
+    "home": "أرضروم سبور",
+    "away": "قاسم باشا",
+    "time": "١٢:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 1,
+    "home_logo": "https://media.api-sports.io/football/teams/1009.png",
+    "away_logo": "https://media.api-sports.io/football/teams/1004.png"
    }
   ],
   "2026-12-13": [
