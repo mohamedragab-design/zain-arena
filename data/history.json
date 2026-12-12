@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T08:58:01.026499Z",
+ "updated_at": "2026-12-12T09:26:57.132972Z",
  "dates": {
   "2026-12-07": [
    {
@@ -3864,7 +3864,7 @@
   "2026-12-12": [
    {
     "league": "الدوري التركي",
-    "home": "Erzurumspor FK",
+    "home": "أرضروم سبور",
     "away": "قاسم باشا",
     "time": "١٢:٣٠ م",
     "status": "scheduled",
@@ -3930,7 +3930,7 @@
    {
     "league": "دوري روشن السعودي",
     "home": "الاتفاق",
-    "away": "Al-Hazm",
+    "away": "الحزم",
     "time": "٤:٢٥ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -3943,7 +3943,7 @@
    {
     "league": "الدوري الألماني",
     "home": "بوروسيا دورتموند",
-    "away": "FC Augsburg",
+    "away": "أوغسبورغ",
     "time": "٤:٣٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -3968,7 +3968,7 @@
    },
    {
     "league": "الدوري الألماني",
-    "home": "1. FC Köln",
+    "home": "كولن",
     "away": "لايبزيج",
     "time": "٤:٣٠ م",
     "status": "scheduled",
@@ -3981,7 +3981,7 @@
    },
    {
     "league": "الدوري الألماني",
-    "home": "SC Paderborn 07",
+    "home": "بادربورن 07",
     "away": "إلفرسبيرج",
     "time": "٤:٣٠ م",
     "status": "scheduled",
@@ -4060,7 +4060,7 @@
    {
     "league": "الدوري الفرنسي",
     "home": "باريس سان جيرمان",
-    "away": "Paris FC",
+    "away": "باريس إف سي",
     "time": "٦:١٥ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -4085,8 +4085,8 @@
    },
    {
     "league": "كأس القارات للأندية",
-    "home": "Palmeiras",
-    "away": "Mamelodi Sundowns",
+    "home": "بالميراس",
+    "away": "ماميلودي صنداونز",
     "time": "٧:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -4111,7 +4111,7 @@
    },
    {
     "league": "الدوري الألماني",
-    "home": "Borussia Mönchengladbach",
+    "home": "بوروسيا مونشنغلادباخ",
     "away": "أينتراخت فرانكفورت",
     "time": "٧:٣٠ م",
     "status": "scheduled",
@@ -4151,7 +4151,7 @@
    {
     "league": "كأس الكونفدرالية الأفريقية",
     "home": "شباب بلوزداد",
-    "away": "Red Arrows",
+    "away": "ريد أروز",
     "time": "٩:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -4203,7 +4203,7 @@
    {
     "league": "الدوري الفرنسي",
     "home": "لوهافر",
-    "away": "Le Mans",
+    "away": "لومان",
     "time": "٩:٤٥ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -4243,7 +4243,7 @@
   "2026-12-13": [
    {
     "league": "الدوري التركي",
-    "home": "Kocaelispor",
+    "home": "كوجالي سبور",
     "away": "جنتشلربيرليجي",
     "time": "١٢:٣٠ م",
     "status": "scheduled",
@@ -4296,7 +4296,7 @@
    {
     "league": "الدوري التركي",
     "home": "ريزا سبور",
-    "away": "Başakşehir",
+    "away": "باشاك شهير",
     "time": "٣:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -4373,8 +4373,8 @@
    },
    {
     "league": "الدوري الألماني",
-    "home": "FSV Mainz 05",
-    "away": "SC Freiburg",
+    "home": "ماينز 05",
+    "away": "فرايبورغ",
     "time": "٤:٣٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -4542,8 +4542,8 @@
    },
    {
     "league": "مباريات دولية ودية",
-    "home": "USA",
-    "away": "Jamaica",
+    "home": "أمريكا",
+    "away": "جامايكا",
     "time": "١٠:٣٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
