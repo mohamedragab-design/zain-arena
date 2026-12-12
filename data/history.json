@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T10:09:27.429286Z",
+ "updated_at": "2026-12-12T11:30:20.524502Z",
  "dates": {
   "2026-12-07": [
    {
@@ -3867,11 +3867,11 @@
     "home": "أرضروم سبور",
     "away": "قاسم باشا",
     "time": "١٢:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
     "hs": 0,
-    "as": 0,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/1009.png",
     "away_logo": "https://media.api-sports.io/football/teams/1004.png"
    },

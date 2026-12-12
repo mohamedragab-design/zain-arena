@@ -1,9 +1,8 @@
 {
- "fetched_at": "2026-12-12T10:09:24.456986Z",
+ "fetched_at": "2026-12-12T11:30:18.699294Z",
  "today": {
   "date": "2026-12-12",
-  "live": [],
-  "upcoming": [
+  "live": [
    {
     "league": "الدوري التركي",
     "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
@@ -12,12 +11,15 @@
     "away": "قاسم باشا",
     "away_logo": "https://media.api-sports.io/football/teams/1004.png",
     "time": "١٢:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
     "hs": 0,
-    "as": 0
-   },
+    "as": 1,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
