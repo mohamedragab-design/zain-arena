@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T12:48:19.749281Z",
+ "updated_at": "2026-12-12T14:14:31.435741Z",
  "dates": {
   "2026-12-07": [
    {
@@ -3869,7 +3869,7 @@
     "time": "٢:٤٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٥'",
+    "minute": "٦٣'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/10513.png",
@@ -3880,10 +3880,10 @@
     "home": "ليفانتي",
     "away": "ألافيس",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
+    "hs": 2,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/539.png",
     "away_logo": "https://media.api-sports.io/football/teams/542.png"
@@ -3893,11 +3893,11 @@
     "home": "ألانيا سبور",
     "away": "سامسون سبور",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
     "hs": 0,
-    "as": 0,
+    "as": 2,
     "home_logo": "https://media.api-sports.io/football/teams/996.png",
     "away_logo": "https://media.api-sports.io/football/teams/3603.png"
    },
