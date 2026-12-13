@@ -1,23 +1,8 @@
 {
- "fetched_at": "2026-12-13T11:57:25.384767Z",
+ "fetched_at": "2026-12-13T12:57:28.542690Z",
  "today": {
   "date": "2026-12-13",
   "live": [
-   {
-    "league": "الدوري التركي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
-    "home": "كوجالي سبور",
-    "home_logo": "https://media.api-sports.io/football/teams/7411.png",
-    "away": "جنتشلربيرليجي",
-    "away_logo": "https://media.api-sports.io/football/teams/997.png",
-    "time": "١٢:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٣'",
-    "hs": 2,
-    "as": 1,
-    "stale": false
-   },
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -28,9 +13,9 @@
     "time": "١:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٣'",
+    "minute": "٥٠'",
     "hs": 1,
-    "as": 0,
+    "as": 1,
     "stale": false
    }
   ],
@@ -344,7 +329,22 @@
     "as": 0
    }
   ],
-  "finished": []
+  "finished": [
+   {
+    "league": "الدوري التركي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
+    "home": "كوجالي سبور",
+    "home_logo": "https://media.api-sports.io/football/teams/7411.png",
+    "away": "جنتشلربيرليجي",
+    "away_logo": "https://media.api-sports.io/football/teams/997.png",
+    "time": "١٢:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 1
+   }
+  ]
  },
  "tomorrow": {
   "date": "2026-12-14",
