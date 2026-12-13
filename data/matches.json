@@ -1,23 +1,8 @@
 {
- "fetched_at": "2026-12-13T16:51:51.440514Z",
+ "fetched_at": "2026-12-13T17:52:44.112009Z",
  "today": {
   "date": "2026-12-13",
   "live": [
-   {
-    "league": "الدوري الإسباني",
-    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
-    "home": "ديبورتيفو لاكورونيا",
-    "home_logo": "https://media.api-sports.io/football/teams/544.png",
-    "away": "أتلتيك بلباو",
-    "away_logo": "https://media.api-sports.io/football/teams/531.png",
-    "time": "٥:١٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٦٩'",
-    "hs": 1,
-    "as": 0,
-    "stale": false
-   },
    {
     "league": "الدوري التركي",
     "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
@@ -28,8 +13,8 @@
     "time": "٦:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٣'",
-    "hs": 0,
+    "minute": "٨٢'",
+    "hs": 3,
     "as": 1,
     "stale": false
    },
@@ -43,9 +28,9 @@
     "time": "٦:١٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٠'",
-    "hs": 1,
-    "as": 1,
+    "minute": "٦٩'",
+    "hs": 2,
+    "as": 2,
     "stale": false
    },
    {
@@ -58,9 +43,9 @@
     "time": "٦:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٥'",
-    "hs": 0,
-    "as": 0,
+    "minute": "٥٦'",
+    "hs": 1,
+    "as": 1,
     "stale": false
    },
    {
@@ -73,13 +58,11 @@
     "time": "٦:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٥'",
+    "minute": "٥٣'",
     "hs": 0,
-    "as": 1,
+    "as": 3,
     "stale": false
-   }
-  ],
-  "upcoming": [
+   },
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -88,11 +71,12 @@
     "away": "فيورنتينا",
     "away_logo": "https://media.api-sports.io/football/teams/502.png",
     "time": "٧:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
+    "hs": 1,
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري الإسباني",
@@ -102,12 +86,15 @@
     "away": "خيتافي",
     "away_logo": "https://media.api-sports.io/football/teams/546.png",
     "time": "٧:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١١'",
     "hs": 0,
-    "as": 0
-   },
+    "as": 0,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الألماني",
     "lg_logo": "https://media.api-sports.io/football/leagues/78.png",
@@ -347,6 +334,20 @@
     "minute": null,
     "hs": 1,
     "as": 4
+   },
+   {
+    "league": "الدوري الإسباني",
+    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
+    "home": "ديبورتيفو لاكورونيا",
+    "home_logo": "https://media.api-sports.io/football/teams/544.png",
+    "away": "أتلتيك بلباو",
+    "away_logo": "https://media.api-sports.io/football/teams/531.png",
+    "time": "٥:١٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 1
    }
   ]
  },
