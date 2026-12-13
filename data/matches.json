@@ -1,38 +1,8 @@
 {
- "fetched_at": "2026-12-13T18:50:34.409442Z",
+ "fetched_at": "2026-12-13T20:08:30.839554Z",
  "today": {
   "date": "2026-12-13",
   "live": [
-   {
-    "league": "الدوري الإيطالي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
-    "home": "بارما",
-    "home_logo": "https://media.api-sports.io/football/teams/523.png",
-    "away": "فيورنتينا",
-    "away_logo": "https://media.api-sports.io/football/teams/502.png",
-    "time": "٧:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٩'",
-    "hs": 1,
-    "as": 0,
-    "stale": false
-   },
-   {
-    "league": "الدوري الإسباني",
-    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
-    "home": "ريال سوسيداد",
-    "home_logo": "https://media.api-sports.io/football/teams/548.png",
-    "away": "خيتافي",
-    "away_logo": "https://media.api-sports.io/football/teams/546.png",
-    "time": "٧:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥١'",
-    "hs": 1,
-    "as": 0,
-    "stale": false
-   },
    {
     "league": "الدوري الألماني",
     "lg_logo": "https://media.api-sports.io/football/leagues/78.png",
@@ -43,13 +13,11 @@
     "time": "٨:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٤'",
+    "minute": "٥٤'",
     "hs": 0,
-    "as": 0,
+    "as": 2,
     "stale": false
-   }
-  ],
-  "upcoming": [
+   },
    {
     "league": "الدوري الإنجليزي الممتاز",
     "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
@@ -58,12 +26,15 @@
     "away": "مانشستر يونايتد",
     "away_logo": "https://media.api-sports.io/football/teams/33.png",
     "time": "٩:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
-   },
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
+    "hs": 1,
+    "as": 0,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -345,6 +316,34 @@
     "minute": null,
     "hs": 0,
     "as": 6
+   },
+   {
+    "league": "الدوري الإيطالي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
+    "home": "بارما",
+    "home_logo": "https://media.api-sports.io/football/teams/523.png",
+    "away": "فيورنتينا",
+    "away_logo": "https://media.api-sports.io/football/teams/502.png",
+    "time": "٧:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 0
+   },
+   {
+    "league": "الدوري الإسباني",
+    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
+    "home": "ريال سوسيداد",
+    "home_logo": "https://media.api-sports.io/football/teams/548.png",
+    "away": "خيتافي",
+    "away_logo": "https://media.api-sports.io/football/teams/546.png",
+    "time": "٧:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 0
    }
   ]
  },
