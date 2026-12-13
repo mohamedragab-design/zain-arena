@@ -121,6 +121,11 @@ TEAMS_AR={
     'Unipol Domus': 'يونيبول دوموس', 'La Rosaleda': 'لا روساليدا',
     'Estadio Ciudad de Valencia': 'مدينة فالنسيا', 'Portman Road Stadium': 'بورتمان رود',
     'Craven Cottage': 'كرافن كوتيج',
+    # 13 Dec top-up: stadiums still Latin inside Arabic headlines
+    'Ennio Tardini': 'إنيو تارديني', 'Anoeta Stadium': 'أنويتا', 'Anoeta': 'أنويتا',
+    'Estadio de Riazor': 'ريازور', 'Riyadh Air Metropolitano': 'متروبوليتانو',
+    'Selhurst Park': 'سلهيرست بارك', 'Coventry Building Society Arena': 'كوفنتري',
+    'Stadium of Light': 'ستاديوم أوف لايت', 'Santiago Bernabéu Stadium': 'سانتياجو برنابيو',
 }
 def tar(n): return TEAMS_AR.get(n,n)
 _KEYS=sorted(TEAMS_AR, key=len, reverse=True)
@@ -128,6 +133,7 @@ _PAT=re.compile(r'(?<![A-Za-z])(' + '|'.join(re.escape(k) for k in _KEYS) + r')(
 def loc(s):
     # replace Latin club/venue names, then tidy the spacing the swap can leave behind
     out=_PAT.sub(lambda m: TEAMS_AR[m.group(1)], s or '')
+    out=re.sub(r'\s+(Stadium|Arena)\b','',out)
     return re.sub(r'\s{2,}',' ',out).strip()
 def _mins(v):
     # feed sends Arabic-Indic digits with a prime, e.g. "\u0668\u0668\u2032" (88') or "\u0669\u0660+\u0663" (90+3).
