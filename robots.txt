@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 Disallow: /admin/
+Disallow: /math/
 
 Sitemap: https://zainarena.site/sitemap.xml
