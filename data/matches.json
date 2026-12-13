@@ -1,25 +1,8 @@
 {
- "fetched_at": "2026-12-13T12:57:28.542690Z",
+ "fetched_at": "2026-12-13T14:20:20.983641Z",
  "today": {
   "date": "2026-12-13",
   "live": [
-   {
-    "league": "الدوري الإيطالي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
-    "home": "لاتسيو",
-    "home_logo": "https://media.api-sports.io/football/teams/487.png",
-    "away": "روما",
-    "away_logo": "https://media.api-sports.io/football/teams/497.png",
-    "time": "١:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٠'",
-    "hs": 1,
-    "as": 1,
-    "stale": false
-   }
-  ],
-  "upcoming": [
    {
     "league": "الدوري الإسباني",
     "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
@@ -28,11 +11,12 @@
     "away": "فالنسيا",
     "away_logo": "https://media.api-sports.io/football/teams/532.png",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٥٢'",
+    "hs": 2,
+    "as": 2,
+    "stale": false
    },
    {
     "league": "الدوري التركي",
@@ -42,11 +26,12 @@
     "away": "قونية سبور",
     "away_logo": "https://media.api-sports.io/football/teams/607.png",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٥١'",
+    "hs": 1,
+    "as": 1,
+    "stale": false
    },
    {
     "league": "الدوري التركي",
@@ -56,11 +41,12 @@
     "away": "باشاك شهير",
     "away_logo": "https://media.api-sports.io/football/teams/564.png",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٥٦'",
+    "hs": 1,
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري الإيطالي",
@@ -70,11 +56,12 @@
     "away": "تورينو",
     "away_logo": "https://media.api-sports.io/football/teams/503.png",
     "time": "٤:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
+    "hs": 1,
+    "as": 1,
+    "stale": false
    },
    {
     "league": "الدوري الفرنسي",
@@ -84,11 +71,12 @@
     "away": "ليل",
     "away_logo": "https://media.api-sports.io/football/teams/79.png",
     "time": "٤:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
-    "as": 0
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري الإنجليزي الممتاز",
@@ -98,11 +86,12 @@
     "away": "بورنموث",
     "away_logo": "https://media.api-sports.io/football/teams/35.png",
     "time": "٤:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
+    "hs": 1,
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري الإنجليزي الممتاز",
@@ -112,11 +101,12 @@
     "away": "إيفرتون",
     "away_logo": "https://media.api-sports.io/football/teams/45.png",
     "time": "٤:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
-    "as": 0
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري الإنجليزي الممتاز",
@@ -126,12 +116,15 @@
     "away": "نوتنغهام فورست",
     "away_logo": "https://media.api-sports.io/football/teams/65.png",
     "time": "٤:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
-   },
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
+    "hs": 1,
+    "as": 0,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الألماني",
     "lg_logo": "https://media.api-sports.io/football/leagues/78.png",
@@ -338,6 +331,20 @@
     "away": "جنتشلربيرليجي",
     "away_logo": "https://media.api-sports.io/football/teams/997.png",
     "time": "١٢:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 1
+   },
+   {
+    "league": "الدوري الإيطالي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
+    "home": "لاتسيو",
+    "home_logo": "https://media.api-sports.io/football/teams/487.png",
+    "away": "روما",
+    "away_logo": "https://media.api-sports.io/football/teams/497.png",
+    "time": "١:٣٠ م",
     "status": "finished",
     "status_label": "انتهت",
     "minute": null,
