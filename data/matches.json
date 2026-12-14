@@ -1,143 +1,6 @@
 {
- "fetched_at": "2026-12-14T21:29:03.594866Z",
+ "fetched_at": "2026-12-14T22:44:19.347949Z",
  "today": {
-  "date": "2026-12-14",
-  "live": [
-   {
-    "league": "الدوري الإيطالي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
-    "home": "يوفنتوس",
-    "home_logo": "https://media.api-sports.io/football/teams/496.png",
-    "away": "مونزا",
-    "away_logo": "https://media.api-sports.io/football/teams/1579.png",
-    "time": "٩:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧٢'",
-    "hs": 1,
-    "as": 0,
-    "stale": false
-   },
-   {
-    "league": "الدوري الإسباني",
-    "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
-    "home": "إسبانيول",
-    "home_logo": "https://media.api-sports.io/football/teams/540.png",
-    "away": "سيلتا فيغو",
-    "away_logo": "https://media.api-sports.io/football/teams/538.png",
-    "time": "١٠:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٥'",
-    "hs": 1,
-    "as": 0,
-    "stale": false
-   },
-   {
-    "league": "الدوري الإنجليزي الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
-    "home": "هال سيتي",
-    "home_logo": "https://media.api-sports.io/football/teams/64.png",
-    "away": "توتنهام",
-    "away_logo": "https://media.api-sports.io/football/teams/47.png",
-    "time": "١٠:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٥'",
-    "hs": 2,
-    "as": 0,
-    "stale": false
-   }
-  ],
-  "upcoming": [],
-  "finished": [
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "سموحة",
-    "home_logo": "https://media.api-sports.io/football/teams/1044.png",
-    "away": "الزمالك",
-    "away_logo": "https://media.api-sports.io/football/teams/1040.png",
-    "time": "٥:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 1,
-    "as": 0
-   },
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "زد إف سي",
-    "home_logo": "https://media.api-sports.io/football/teams/7520.png",
-    "away": "بتروجيت",
-    "away_logo": "https://media.api-sports.io/football/teams/1041.png",
-    "time": "٥:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 5,
-    "as": 2
-   },
-   {
-    "league": "الدوري التركي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
-    "home": "غازي عنتاب",
-    "home_logo": "https://media.api-sports.io/football/teams/3573.png",
-    "away": "بشكتاش",
-    "away_logo": "https://media.api-sports.io/football/teams/549.png",
-    "time": "٧:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 1,
-    "as": 3
-   },
-   {
-    "league": "الدوري الإيطالي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
-    "home": "أتالانتا",
-    "home_logo": "https://media.api-sports.io/football/teams/499.png",
-    "away": "جنوى",
-    "away_logo": "https://media.api-sports.io/football/teams/495.png",
-    "time": "٧:٣٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 3,
-    "as": 0
-   },
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "بيراميدز",
-    "home_logo": "https://media.api-sports.io/football/teams/1036.png",
-    "away": "البنك الأهلي",
-    "away_logo": "https://media.api-sports.io/football/teams/15570.png",
-    "time": "٨:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 2,
-    "as": 0
-   },
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "الأهلي",
-    "home_logo": "https://media.api-sports.io/football/teams/1577.png",
-    "away": "بترول أسيوط",
-    "away_logo": "https://media.api-sports.io/football/teams/18021.png",
-    "time": "٨:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 4,
-    "as": 1
-   }
-  ]
- },
- "tomorrow": {
   "date": "2026-12-15",
   "live": [],
   "upcoming": [
@@ -212,6 +75,12 @@
     "as": 0
    }
   ],
+  "finished": []
+ },
+ "tomorrow": {
+  "date": "2026-12-16",
+  "live": [],
+  "upcoming": [],
   "finished": []
  }
 }
