@@ -126,6 +126,12 @@ TEAMS_AR={
     'Estadio de Riazor': 'ريازور', 'Riyadh Air Metropolitano': 'متروبوليتانو',
     'Selhurst Park': 'سلهيرست بارك', 'Coventry Building Society Arena': 'كوفنتري',
     'Stadium of Light': 'ستاديوم أوف لايت', 'Santiago Bernabéu Stadium': 'سانتياجو برنابيو',
+    # 14 Dec top-up: Turkish/English clubs and 6 stadiums still Latin
+    'Gaziantep FK': 'غازي عنتاب', 'Gaziantep': 'غازي عنتاب', 'Hull City': 'هال سيتي',
+    'New Balance Arena': 'نيو بالانس أرينا', 'New Balance': 'نيو بالانس',
+    'RCDE Stadium': 'آر سي دي إي', 'RCDE': 'آر سي دي إي',
+    'MKM Stadium': 'إم كي إم', 'MKM': 'إم كي إم', 'MEWA Arena': 'ميفا أرينا', 'MEWA': 'ميفا',
+    'Egypt': 'مصر',
 }
 def tar(n): return TEAMS_AR.get(n,n)
 _KEYS=sorted(TEAMS_AR, key=len, reverse=True)
