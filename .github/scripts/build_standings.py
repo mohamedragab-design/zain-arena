@@ -256,8 +256,8 @@ def main():
         rel.append('</ul>')
         body.append(''.join(rel))
         open(path, 'w', encoding='utf-8').write(page(
-            path, 'ترتيب %s: النقاط والأهداف | ZAIN ARENA' % name,
-            'جدول ترتيب %s كامل: النقاط والمباريات والأهداف لكل فريق، محدّث تلقائيًا. من ZAIN ARENA.' % name,
+            path, '%s: جدول الترتيب بالنقاط والأهداف | زين أرينا' % name,
+            'جدول %s كامل: نقاط كل فريق، الأهداف له وعليه، والفارق والمركز. البيانات من نفس مصدر التطبيق وبتتحدّث بعد كل جولة.' % name,
             ''.join(body), [('matches/', 'مباريات اليوم'), ('standings/', 'ترتيب البطولات'), ('', name)]))
         new_urls.append(path)
         lead = rows[0]
