@@ -1,70 +1,8 @@
 {
- "fetched_at": "2026-12-14T18:49:22.586689Z",
+ "fetched_at": "2026-12-14T20:04:28.450512Z",
  "today": {
   "date": "2026-12-14",
   "live": [
-   {
-    "league": "الدوري التركي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
-    "home": "غازي عنتاب",
-    "home_logo": "https://media.api-sports.io/football/teams/3573.png",
-    "away": "بشكتاش",
-    "away_logo": "https://media.api-sports.io/football/teams/549.png",
-    "time": "٧:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٤'",
-    "hs": 0,
-    "as": 2,
-    "stale": false
-   },
-   {
-    "league": "الدوري الإيطالي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
-    "home": "أتالانتا",
-    "home_logo": "https://media.api-sports.io/football/teams/499.png",
-    "away": "جنوى",
-    "away_logo": "https://media.api-sports.io/football/teams/495.png",
-    "time": "٧:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٧'",
-    "hs": 2,
-    "as": 0,
-    "stale": false
-   },
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "بيراميدز",
-    "home_logo": "https://media.api-sports.io/football/teams/1036.png",
-    "away": "البنك الأهلي",
-    "away_logo": "https://media.api-sports.io/football/teams/15570.png",
-    "time": "٨:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٤٤'",
-    "hs": 1,
-    "as": 0,
-    "stale": false
-   },
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "الأهلي",
-    "home_logo": "https://media.api-sports.io/football/teams/1577.png",
-    "away": "بترول أسيوط",
-    "away_logo": "https://media.api-sports.io/football/teams/18021.png",
-    "time": "٨:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٤٤'",
-    "hs": 1,
-    "as": 0,
-    "stale": false
-   }
-  ],
-  "upcoming": [
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -73,12 +11,15 @@
     "away": "مونزا",
     "away_logo": "https://media.api-sports.io/football/teams/1579.png",
     "time": "٩:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٤'",
     "hs": 0,
-    "as": 0
-   },
+    "as": 0,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الإسباني",
     "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
@@ -136,6 +77,62 @@
     "minute": null,
     "hs": 5,
     "as": 2
+   },
+   {
+    "league": "الدوري التركي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
+    "home": "غازي عنتاب",
+    "home_logo": "https://media.api-sports.io/football/teams/3573.png",
+    "away": "بشكتاش",
+    "away_logo": "https://media.api-sports.io/football/teams/549.png",
+    "time": "٧:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 3
+   },
+   {
+    "league": "الدوري الإيطالي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
+    "home": "أتالانتا",
+    "home_logo": "https://media.api-sports.io/football/teams/499.png",
+    "away": "جنوى",
+    "away_logo": "https://media.api-sports.io/football/teams/495.png",
+    "time": "٧:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 3,
+    "as": 0
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "بيراميدز",
+    "home_logo": "https://media.api-sports.io/football/teams/1036.png",
+    "away": "البنك الأهلي",
+    "away_logo": "https://media.api-sports.io/football/teams/15570.png",
+    "time": "٨:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 0
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "الأهلي",
+    "home_logo": "https://media.api-sports.io/football/teams/1577.png",
+    "away": "بترول أسيوط",
+    "away_logo": "https://media.api-sports.io/football/teams/18021.png",
+    "time": "٨:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 4,
+    "as": 1
    }
   ]
  },
