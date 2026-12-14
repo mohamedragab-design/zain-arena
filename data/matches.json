@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T06:53:22.384104Z",
+ "fetched_at": "2026-12-14T09:23:20.571677Z",
  "today": {
   "date": "2026-12-14",
   "live": [],
@@ -35,7 +35,7 @@
    {
     "league": "الدوري التركي",
     "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
-    "home": "Gaziantep FK",
+    "home": "غازي عنتاب",
     "home_logo": "https://media.api-sports.io/football/teams/3573.png",
     "away": "بشكتاش",
     "away_logo": "https://media.api-sports.io/football/teams/549.png",
@@ -119,7 +119,7 @@
    {
     "league": "الدوري الإنجليزي الممتاز",
     "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
-    "home": "Hull City",
+    "home": "هال سيتي",
     "home_logo": "https://media.api-sports.io/football/teams/64.png",
     "away": "توتنهام",
     "away_logo": "https://media.api-sports.io/football/teams/47.png",
