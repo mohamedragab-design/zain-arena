@@ -1,9 +1,8 @@
 {
- "fetched_at": "2026-12-14T13:08:50.330015Z",
+ "fetched_at": "2026-12-14T15:23:28.532250Z",
  "today": {
   "date": "2026-12-14",
-  "live": [],
-  "upcoming": [
+  "live": [
    {
     "league": "الدوري المصري الممتاز",
     "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
@@ -12,11 +11,12 @@
     "away": "الزمالك",
     "away_logo": "https://media.api-sports.io/football/teams/1040.png",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
-    "as": 0
+    "as": 0,
+    "stale": false
    },
    {
     "league": "الدوري المصري الممتاز",
@@ -26,12 +26,15 @@
     "away": "بتروجيت",
     "away_logo": "https://media.api-sports.io/football/teams/1041.png",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٣'",
     "hs": 0,
-    "as": 0
-   },
+    "as": 1,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري التركي",
     "lg_logo": "https://media.api-sports.io/football/leagues/203.png",

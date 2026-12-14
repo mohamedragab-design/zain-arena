@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T13:08:52.667825Z",
+ "updated_at": "2026-12-14T15:23:30.092989Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4560,9 +4560,9 @@
     "home": "سموحة",
     "away": "الزمالك",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/1044.png",
@@ -4573,11 +4573,11 @@
     "home": "زد إف سي",
     "away": "بتروجيت",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٣'",
     "hs": 0,
-    "as": 0,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/7520.png",
     "away_logo": "https://media.api-sports.io/football/teams/1041.png"
    },
