@@ -1,23 +1,8 @@
 {
- "fetched_at": "2026-12-14T15:23:28.532250Z",
+ "fetched_at": "2026-12-14T17:02:05.068944Z",
  "today": {
   "date": "2026-12-14",
   "live": [
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "سموحة",
-    "home_logo": "https://media.api-sports.io/football/teams/1044.png",
-    "away": "الزمالك",
-    "away_logo": "https://media.api-sports.io/football/teams/1040.png",
-    "time": "٥:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "١٥'",
-    "hs": 0,
-    "as": 0,
-    "stale": false
-   },
    {
     "league": "الدوري المصري الممتاز",
     "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
@@ -28,9 +13,9 @@
     "time": "٥:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٣'",
-    "hs": 0,
-    "as": 1,
+    "minute": "٩٠'",
+    "hs": 5,
+    "as": 2,
     "stale": false
    }
   ],
@@ -134,7 +119,22 @@
     "as": 0
    }
   ],
-  "finished": []
+  "finished": [
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "سموحة",
+    "home_logo": "https://media.api-sports.io/football/teams/1044.png",
+    "away": "الزمالك",
+    "away_logo": "https://media.api-sports.io/football/teams/1040.png",
+    "time": "٥:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 0
+   }
+  ]
  },
  "tomorrow": {
   "date": "2026-12-15",
