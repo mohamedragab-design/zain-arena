@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T17:51:14.231758Z",
+ "updated_at": "2026-12-15T18:59:32.648610Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4681,9 +4681,9 @@
     "time": "٧:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٣'",
+    "minute": "٨٤'",
     "hs": 2,
-    "as": 0,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/2929.png",
     "away_logo": "https://media.api-sports.io/football/teams/2934.png"
    },
@@ -4692,11 +4692,11 @@
     "home": "أولمبيك القناة",
     "away": "الاتحاد السكندري",
     "time": "٨:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٤'",
     "hs": 0,
-    "as": 0,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/13822.png",
     "away_logo": "https://media.api-sports.io/football/teams/1572.png"
    },
@@ -4705,9 +4705,9 @@
     "home": "وادي دجلة",
     "away": "سيراميكا كليوباترا",
     "time": "٨:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٤'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/1046.png",
