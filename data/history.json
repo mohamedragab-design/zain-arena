@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T16:23:29.780606Z",
+ "updated_at": "2026-12-15T17:51:14.231758Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4676,39 +4676,13 @@
   "2026-12-15": [
    {
     "league": "دوري روشن السعودي",
-    "home": "الحزم",
-    "away": "القادسية",
-    "time": "٤:٥٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٦٤'",
-    "hs": 1,
-    "as": 3,
-    "home_logo": "https://media.api-sports.io/football/teams/2945.png",
-    "away_logo": "https://media.api-sports.io/football/teams/2933.png"
-   },
-   {
-    "league": "الدوري المصري الممتاز",
-    "home": "الجونة",
-    "away": "أبو قير للأسمدة",
-    "time": "٥:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٤٩'",
-    "hs": 1,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/1574.png",
-    "away_logo": "https://media.api-sports.io/football/teams/15731.png"
-   },
-   {
-    "league": "دوري روشن السعودي",
     "home": "الأهلي السعودي",
     "away": "الاتفاق",
     "time": "٧:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٣'",
+    "hs": 2,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/2929.png",
     "away_logo": "https://media.api-sports.io/football/teams/2934.png"
@@ -4738,6 +4712,32 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/1046.png",
     "away_logo": "https://media.api-sports.io/football/teams/14651.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الحزم",
+    "away": "القادسية",
+    "time": "٤:٥٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 6,
+    "home_logo": "https://media.api-sports.io/football/teams/2945.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2933.png"
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "الجونة",
+    "away": "أبو قير للأسمدة",
+    "time": "٥:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 1,
+    "home_logo": "https://media.api-sports.io/football/teams/1574.png",
+    "away_logo": "https://media.api-sports.io/football/teams/15731.png"
    }
   ],
   "2026-12-16": [
