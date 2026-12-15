@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T03:05:10.825967Z",
+ "updated_at": "2026-12-15T05:07:18.818850Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4738,6 +4738,99 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/1046.png",
     "away_logo": "https://media.api-sports.io/football/teams/14651.png"
+   }
+  ],
+  "2026-12-16": [
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الفتح",
+    "away": "الخلود",
+    "time": "٤:٣٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/2931.png",
+    "away_logo": "https://media.api-sports.io/football/teams/10509.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الشباب",
+    "away": "نيوم",
+    "time": "٤:٤٥ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/2940.png",
+    "away_logo": "https://media.api-sports.io/football/teams/10513.png"
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "المقاولون العرب",
+    "away": "مودرن سبورت",
+    "time": "٥:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1575.png",
+    "away_logo": "https://media.api-sports.io/football/teams/16431.png"
+   },
+   {
+    "league": "كأس القارات للأندية",
+    "home": "باريس سان جيرمان",
+    "away": "ماميلودي صنداونز",
+    "time": "٦:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/85.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2699.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الفيحاء",
+    "away": "النصر",
+    "time": "٧:٣٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/2944.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2939.png"
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "AL Masry",
+    "away": "غزل المحلة",
+    "time": "٨:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1031.png",
+    "away_logo": "https://media.api-sports.io/football/teams/13819.png"
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "إنبي",
+    "away": "طلائع الجيش",
+    "time": "٨:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1037.png",
+    "away_logo": "https://media.api-sports.io/football/teams/1039.png"
    }
   ]
  }
