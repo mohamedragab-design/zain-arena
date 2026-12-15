@@ -1,83 +1,6 @@
 {
- "fetched_at": "2026-12-15T21:37:22.627234Z",
+ "fetched_at": "2026-12-15T22:57:46.393988Z",
  "today": {
-  "date": "2026-12-15",
-  "live": [],
-  "upcoming": [],
-  "finished": [
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "الحزم",
-    "home_logo": "https://media.api-sports.io/football/teams/2945.png",
-    "away": "القادسية",
-    "away_logo": "https://media.api-sports.io/football/teams/2933.png",
-    "time": "٤:٥٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 1,
-    "as": 6
-   },
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "الجونة",
-    "home_logo": "https://media.api-sports.io/football/teams/1574.png",
-    "away": "أبو قير للأسمدة",
-    "away_logo": "https://media.api-sports.io/football/teams/15731.png",
-    "time": "٥:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 1,
-    "as": 1
-   },
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "الأهلي السعودي",
-    "home_logo": "https://media.api-sports.io/football/teams/2929.png",
-    "away": "الاتفاق",
-    "away_logo": "https://media.api-sports.io/football/teams/2934.png",
-    "time": "٧:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 3,
-    "as": 1
-   },
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "أولمبيك القناة",
-    "home_logo": "https://media.api-sports.io/football/teams/13822.png",
-    "away": "الاتحاد السكندري",
-    "away_logo": "https://media.api-sports.io/football/teams/1572.png",
-    "time": "٨:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 0,
-    "as": 2
-   },
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "وادي دجلة",
-    "home_logo": "https://media.api-sports.io/football/teams/1046.png",
-    "away": "سيراميكا كليوباترا",
-    "away_logo": "https://media.api-sports.io/football/teams/14651.png",
-    "time": "٨:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 1,
-    "as": 1
-   }
-  ]
- },
- "tomorrow": {
   "date": "2026-12-16",
   "live": [],
   "upcoming": [
@@ -180,6 +103,12 @@
     "as": 0
    }
   ],
+  "finished": []
+ },
+ "tomorrow": {
+  "date": "2026-12-17",
+  "live": [],
+  "upcoming": [],
   "finished": []
  }
 }
