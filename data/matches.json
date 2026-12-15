@@ -1,24 +1,8 @@
 {
- "fetched_at": "2026-12-15T20:13:33.048809Z",
+ "fetched_at": "2026-12-15T21:37:22.627234Z",
  "today": {
   "date": "2026-12-15",
-  "live": [
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "أولمبيك القناة",
-    "home_logo": "https://media.api-sports.io/football/teams/13822.png",
-    "away": "الاتحاد السكندري",
-    "away_logo": "https://media.api-sports.io/football/teams/1572.png",
-    "time": "٨:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٩٠'",
-    "hs": 0,
-    "as": 2,
-    "stale": false
-   }
-  ],
+  "live": [],
   "upcoming": [],
   "finished": [
    {
@@ -62,6 +46,20 @@
     "minute": null,
     "hs": 3,
     "as": 1
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "أولمبيك القناة",
+    "home_logo": "https://media.api-sports.io/football/teams/13822.png",
+    "away": "الاتحاد السكندري",
+    "away_logo": "https://media.api-sports.io/football/teams/1572.png",
+    "time": "٨:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 2
    },
    {
     "league": "الدوري المصري الممتاز",
