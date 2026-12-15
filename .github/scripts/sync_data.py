@@ -131,6 +131,9 @@ TEAMS_AR={
     'New Balance Arena': 'نيو بالانس أرينا', 'New Balance': 'نيو بالانس',
     'RCDE Stadium': 'آر سي دي إي', 'RCDE': 'آر سي دي إي',
     'MKM Stadium': 'إم كي إم', 'MKM': 'إم كي إم', 'MEWA Arena': 'ميفا أرينا', 'MEWA': 'ميفا',
+    'AL Masry': 'المصري البورسعيدي', 'Abu Qair Semad': 'أبو قير للأسمدة', 'Al Kholood': 'الخلود',
+    'Al Shabab': 'الشباب', 'Al-Hazm': 'الحزم', 'Al-Qadisiyah FC': 'القادسية', 'Enppi': 'إنبي',
+    'Mamelodi Sundowns': 'ماميلودي صنداونز', 'Paris Saint Germain': 'باريس سان جيرمان',
     'Egypt': 'مصر',
 }
 def tar(n): return TEAMS_AR.get(n,n)
