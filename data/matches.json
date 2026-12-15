@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T09:30:33.013182Z",
+ "fetched_at": "2026-12-15T09:31:41.480634Z",
  "today": {
   "date": "2026-12-15",
   "live": [],
@@ -154,7 +154,7 @@
    {
     "league": "الدوري المصري الممتاز",
     "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "AL Masry",
+    "home": "المصري البورسعيدي",
     "home_logo": "https://media.api-sports.io/football/teams/1031.png",
     "away": "غزل المحلة",
     "away_logo": "https://media.api-sports.io/football/teams/13819.png",
