@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T19:09:02.998991Z",
+ "updated_at": "2026-12-16T19:56:03.084433Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4748,8 +4748,8 @@
     "time": "٨:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "HT",
-    "hs": 0,
+    "minute": "٨٠'",
+    "hs": 1,
     "as": 2,
     "home_logo": "https://media.api-sports.io/football/teams/1031.png",
     "away_logo": "https://media.api-sports.io/football/teams/13819.png"
@@ -4761,8 +4761,8 @@
     "time": "٨:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "HT",
-    "hs": 0,
+    "minute": "٨٤'",
+    "hs": 1,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/1037.png",
     "away_logo": "https://media.api-sports.io/football/teams/1039.png"
