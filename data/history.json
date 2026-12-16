@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T03:28:30.941711Z",
+ "updated_at": "2026-12-16T04:09:26.160897Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4831,6 +4831,34 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/1037.png",
     "away_logo": "https://media.api-sports.io/football/teams/1039.png"
+   }
+  ],
+  "2026-12-17": [
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الرياض",
+    "away": "الاتحاد السعودي",
+    "time": "٤:٤٥ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/10511.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2938.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الهلال",
+    "away": "أبها",
+    "time": "٦:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/2932.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2951.png"
    }
   ]
  }
