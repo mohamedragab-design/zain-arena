@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T16:00:22.045798Z",
+ "updated_at": "2026-12-16T17:06:18.147545Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4742,41 +4742,15 @@
   ],
   "2026-12-16": [
    {
-    "league": "دوري روشن السعودي",
-    "home": "الفتح",
-    "away": "الخلود",
-    "time": "٤:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧٠'",
-    "hs": 1,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/2931.png",
-    "away_logo": "https://media.api-sports.io/football/teams/10509.png"
-   },
-   {
-    "league": "دوري روشن السعودي",
-    "home": "الشباب",
-    "away": "نيوم",
-    "time": "٤:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٤'",
-    "hs": 0,
-    "as": 1,
-    "home_logo": "https://media.api-sports.io/football/teams/2940.png",
-    "away_logo": "https://media.api-sports.io/football/teams/10513.png"
-   },
-   {
     "league": "الدوري المصري الممتاز",
     "home": "المقاولون العرب",
     "away": "مودرن سبورت",
     "time": "٥:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "HT",
+    "minute": "٨٩'",
     "hs": 1,
-    "as": 0,
+    "as": 2,
     "home_logo": "https://media.api-sports.io/football/teams/1575.png",
     "away_logo": "https://media.api-sports.io/football/teams/16431.png"
    },
@@ -4785,11 +4759,11 @@
     "home": "الفيحاء",
     "away": "النصر",
     "time": "٦:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
+    "hs": 1,
+    "as": 2,
     "home_logo": "https://media.api-sports.io/football/teams/2944.png",
     "away_logo": "https://media.api-sports.io/football/teams/2939.png"
    },
@@ -4798,10 +4772,10 @@
     "home": "باريس سان جيرمان",
     "away": "ماميلودي صنداونز",
     "time": "٦:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
+    "hs": 1,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/85.png",
     "away_logo": "https://media.api-sports.io/football/teams/2699.png"
@@ -4831,6 +4805,32 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/1037.png",
     "away_logo": "https://media.api-sports.io/football/teams/1039.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الفتح",
+    "away": "الخلود",
+    "time": "٤:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 2,
+    "home_logo": "https://media.api-sports.io/football/teams/2931.png",
+    "away_logo": "https://media.api-sports.io/football/teams/10509.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الشباب",
+    "away": "نيوم",
+    "time": "٤:٤٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 4,
+    "as": 2,
+    "home_logo": "https://media.api-sports.io/football/teams/2940.png",
+    "away_logo": "https://media.api-sports.io/football/teams/10513.png"
    }
   ],
   "2026-12-17": [
