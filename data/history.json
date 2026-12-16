@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T17:55:00.374608Z",
+ "updated_at": "2026-12-16T18:24:32.158314Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4742,39 +4742,13 @@
   ],
   "2026-12-16": [
    {
-    "league": "دوري روشن السعودي",
-    "home": "الفيحاء",
-    "away": "النصر",
-    "time": "٦:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٤'",
-    "hs": 2,
-    "as": 4,
-    "home_logo": "https://media.api-sports.io/football/teams/2944.png",
-    "away_logo": "https://media.api-sports.io/football/teams/2939.png"
-   },
-   {
-    "league": "كأس القارات للأندية",
-    "home": "باريس سان جيرمان",
-    "away": "ماميلودي صنداونز",
-    "time": "٦:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٤'",
-    "hs": 1,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/85.png",
-    "away_logo": "https://media.api-sports.io/football/teams/2699.png"
-   },
-   {
     "league": "الدوري المصري الممتاز",
     "home": "المصري البورسعيدي",
     "away": "غزل المحلة",
     "time": "٨:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٣'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/1031.png",
@@ -4785,9 +4759,9 @@
     "home": "إنبي",
     "away": "طلائع الجيش",
     "time": "٨:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٤'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/1037.png",
@@ -4831,6 +4805,32 @@
     "as": 3,
     "home_logo": "https://media.api-sports.io/football/teams/1575.png",
     "away_logo": "https://media.api-sports.io/football/teams/16431.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الفيحاء",
+    "away": "النصر",
+    "time": "٦:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 4,
+    "home_logo": "https://media.api-sports.io/football/teams/2944.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2939.png"
+   },
+   {
+    "league": "كأس القارات للأندية",
+    "home": "باريس سان جيرمان",
+    "away": "ماميلودي صنداونز",
+    "time": "٦:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/85.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2699.png"
    }
   ],
   "2026-12-17": [
