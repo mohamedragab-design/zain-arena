@@ -1,9 +1,8 @@
 {
- "fetched_at": "2026-12-16T14:16:15.664720Z",
+ "fetched_at": "2026-12-16T15:10:42.059957Z",
  "today": {
   "date": "2026-12-16",
-  "live": [],
-  "upcoming": [
+  "live": [
    {
     "league": "دوري روشن السعودي",
     "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
@@ -12,11 +11,12 @@
     "away": "الخلود",
     "away_logo": "https://media.api-sports.io/football/teams/10509.png",
     "time": "٤:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
     "hs": 0,
-    "as": 0
+    "as": 0,
+    "stale": false
    },
    {
     "league": "دوري روشن السعودي",
@@ -26,12 +26,15 @@
     "away": "نيوم",
     "away_logo": "https://media.api-sports.io/football/teams/10513.png",
     "time": "٤:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
-    "as": 0
-   },
+    "as": 0,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري المصري الممتاز",
     "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
