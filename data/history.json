@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T19:56:03.084433Z",
+ "updated_at": "2026-12-16T20:24:29.950874Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4742,32 +4742,6 @@
   ],
   "2026-12-16": [
    {
-    "league": "الدوري المصري الممتاز",
-    "home": "المصري البورسعيدي",
-    "away": "غزل المحلة",
-    "time": "٨:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٠'",
-    "hs": 1,
-    "as": 2,
-    "home_logo": "https://media.api-sports.io/football/teams/1031.png",
-    "away_logo": "https://media.api-sports.io/football/teams/13819.png"
-   },
-   {
-    "league": "الدوري المصري الممتاز",
-    "home": "إنبي",
-    "away": "طلائع الجيش",
-    "time": "٨:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٤'",
-    "hs": 1,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/1037.png",
-    "away_logo": "https://media.api-sports.io/football/teams/1039.png"
-   },
-   {
     "league": "دوري روشن السعودي",
     "home": "الفتح",
     "away": "الخلود",
@@ -4831,6 +4805,32 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/85.png",
     "away_logo": "https://media.api-sports.io/football/teams/2699.png"
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "المصري البورسعيدي",
+    "away": "غزل المحلة",
+    "time": "٨:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 2,
+    "home_logo": "https://media.api-sports.io/football/teams/1031.png",
+    "away_logo": "https://media.api-sports.io/football/teams/13819.png"
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "إنبي",
+    "away": "طلائع الجيش",
+    "time": "٨:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1037.png",
+    "away_logo": "https://media.api-sports.io/football/teams/1039.png"
    }
   ],
   "2026-12-17": [

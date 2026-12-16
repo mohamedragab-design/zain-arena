@@ -1,39 +1,8 @@
 {
- "fetched_at": "2026-12-16T19:56:00.674685Z",
+ "fetched_at": "2026-12-16T20:24:27.748013Z",
  "today": {
   "date": "2026-12-16",
-  "live": [
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "المصري البورسعيدي",
-    "home_logo": "https://media.api-sports.io/football/teams/1031.png",
-    "away": "غزل المحلة",
-    "away_logo": "https://media.api-sports.io/football/teams/13819.png",
-    "time": "٨:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٠'",
-    "hs": 1,
-    "as": 2,
-    "stale": false
-   },
-   {
-    "league": "الدوري المصري الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
-    "home": "إنبي",
-    "home_logo": "https://media.api-sports.io/football/teams/1037.png",
-    "away": "طلائع الجيش",
-    "away_logo": "https://media.api-sports.io/football/teams/1039.png",
-    "time": "٨:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٤'",
-    "hs": 1,
-    "as": 0,
-    "stale": false
-   }
-  ],
+  "live": [],
   "upcoming": [],
   "finished": [
    {
@@ -104,6 +73,34 @@
     "status_label": "انتهت",
     "minute": null,
     "hs": 2,
+    "as": 0
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "المصري البورسعيدي",
+    "home_logo": "https://media.api-sports.io/football/teams/1031.png",
+    "away": "غزل المحلة",
+    "away_logo": "https://media.api-sports.io/football/teams/13819.png",
+    "time": "٨:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 2
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "إنبي",
+    "home_logo": "https://media.api-sports.io/football/teams/1037.png",
+    "away": "طلائع الجيش",
+    "away_logo": "https://media.api-sports.io/football/teams/1039.png",
+    "time": "٨:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
     "as": 0
    }
   ]
