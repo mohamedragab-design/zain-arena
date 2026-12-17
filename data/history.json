@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T14:35:41.055158Z",
+ "updated_at": "2026-12-17T15:28:15.858224Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4839,11 +4839,11 @@
     "home": "الرياض",
     "away": "الاتحاد السعودي",
     "time": "٤:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
     "hs": 0,
-    "as": 0,
+    "as": 2,
     "home_logo": "https://media.api-sports.io/football/teams/10511.png",
     "away_logo": "https://media.api-sports.io/football/teams/2938.png"
    },
