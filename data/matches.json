@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T09:12:45.932179Z",
+ "fetched_at": "2026-12-17T09:25:28.129682Z",
  "today": {
   "date": "2026-12-17",
   "live": [],
@@ -72,7 +72,7 @@
     "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
     "home": "بيراميدز",
     "home_logo": "https://media.api-sports.io/football/teams/1036.png",
-    "away": "Al Hilal Omdurman",
+    "away": "الهلال السوداني",
     "away_logo": "https://media.api-sports.io/football/teams/5237.png",
     "time": "٦:٠٠ م",
     "status": "scheduled",
@@ -128,7 +128,7 @@
     "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
     "home": "شباب بلوزداد",
     "home_logo": "https://media.api-sports.io/football/teams/904.png",
-    "away": "Maniema Union",
+    "away": "مانييما يونيون",
     "away_logo": "https://media.api-sports.io/football/teams/8064.png",
     "time": "٩:٠٠ م",
     "status": "scheduled",
@@ -140,9 +140,9 @@
    {
     "league": "دوري أبطال أفريقيا",
     "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
-    "home": "ES Tunis",
+    "home": "الترجي التونسي",
     "home_logo": "https://media.api-sports.io/football/teams/980.png",
-    "away": "Petro de Luanda",
+    "away": "بترو أتلتيكو لواندا",
     "away_logo": "https://media.api-sports.io/football/teams/4922.png",
     "time": "٩:٠٠ م",
     "status": "scheduled",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T09:12:47.827177Z",
+ "updated_at": "2026-12-17T09:25:29.688816Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4891,7 +4891,7 @@
    {
     "league": "دوري أبطال أفريقيا",
     "home": "بيراميدز",
-    "away": "Al Hilal Omdurman",
+    "away": "الهلال السوداني",
     "time": "٦:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -4943,7 +4943,7 @@
    {
     "league": "كأس الكونفدرالية الأفريقية",
     "home": "شباب بلوزداد",
-    "away": "Maniema Union",
+    "away": "مانييما يونيون",
     "time": "٩:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -4955,8 +4955,8 @@
    },
    {
     "league": "دوري أبطال أفريقيا",
-    "home": "ES Tunis",
-    "away": "Petro de Luanda",
+    "home": "الترجي التونسي",
+    "away": "بترو أتلتيكو لواندا",
     "time": "٩:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
