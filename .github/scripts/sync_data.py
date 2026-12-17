@@ -134,6 +134,8 @@ TEAMS_AR={
     'AL Masry': 'المصري البورسعيدي', 'Abu Qair Semad': 'أبو قير للأسمدة', 'Al Kholood': 'الخلود',
     'Al Shabab': 'الشباب', 'Al-Hazm': 'الحزم', 'Al-Qadisiyah FC': 'القادسية', 'Enppi': 'إنبي',
     'Mamelodi Sundowns': 'ماميلودي صنداونز', 'Paris Saint Germain': 'باريس سان جيرمان',
+    'Al Hilal Omdurman': 'الهلال السوداني', 'Maniema Union': 'مانييما يونيون', 'ES Tunis': 'الترجي التونسي',
+    'Petro de Luanda': 'بترو أتلتيكو لواندا',
     'Egypt': 'مصر',
 }
 def tar(n): return TEAMS_AR.get(n,n)
