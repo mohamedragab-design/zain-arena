@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T15:27:39.310765Z",
+ "fetched_at": "2026-12-18T16:00:24.734480Z",
  "today": {
   "date": "2026-12-18",
   "live": [
@@ -13,8 +13,8 @@
     "time": "٤:٤٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٠'",
-    "hs": 0,
+    "minute": "٥٣'",
+    "hs": 2,
     "as": 0,
     "stale": false
    }
