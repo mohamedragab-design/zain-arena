@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T21:01:43.925706Z",
+ "updated_at": "2026-12-18T21:56:24.524607Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4863,45 +4863,6 @@
   ],
   "2026-12-18": [
    {
-    "league": "دوري أبطال أفريقيا",
-    "home": "الترجي التونسي",
-    "away": "بترو أتلتيكو لواندا",
-    "time": "٩:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٩٠'",
-    "hs": 4,
-    "as": 3,
-    "home_logo": "https://media.api-sports.io/football/teams/980.png",
-    "away_logo": "https://media.api-sports.io/football/teams/4922.png"
-   },
-   {
-    "league": "الدوري الألماني",
-    "home": "بايرن ميونخ",
-    "away": "فيردر بريمن",
-    "time": "٩:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٧٠'",
-    "hs": 2,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/157.png",
-    "away_logo": "https://media.api-sports.io/football/teams/162.png"
-   },
-   {
-    "league": "الدوري الإيطالي",
-    "home": "ليتشي",
-    "away": "إنتر ميلان",
-    "time": "٩:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٥'",
-    "hs": 0,
-    "as": 3,
-    "home_logo": "https://media.api-sports.io/football/teams/867.png",
-    "away_logo": "https://media.api-sports.io/football/teams/505.png"
-   },
-   {
     "league": "دوري روشن السعودي",
     "home": "الخليج سيهات",
     "away": "الدرعية",
@@ -4991,6 +4952,45 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/904.png",
     "away_logo": "https://media.api-sports.io/football/teams/8064.png"
+   },
+   {
+    "league": "دوري أبطال أفريقيا",
+    "home": "الترجي التونسي",
+    "away": "بترو أتلتيكو لواندا",
+    "time": "٩:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 4,
+    "as": 3,
+    "home_logo": "https://media.api-sports.io/football/teams/980.png",
+    "away_logo": "https://media.api-sports.io/football/teams/4922.png"
+   },
+   {
+    "league": "الدوري الألماني",
+    "home": "بايرن ميونخ",
+    "away": "فيردر بريمن",
+    "time": "٩:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/157.png",
+    "away_logo": "https://media.api-sports.io/football/teams/162.png"
+   },
+   {
+    "league": "الدوري الإيطالي",
+    "home": "ليتشي",
+    "away": "إنتر ميلان",
+    "time": "٩:٤٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 5,
+    "home_logo": "https://media.api-sports.io/football/teams/867.png",
+    "away_logo": "https://media.api-sports.io/football/teams/505.png"
    }
   ],
   "2026-12-19": [
