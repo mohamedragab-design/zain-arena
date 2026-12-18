@@ -1,23 +1,8 @@
 {
- "fetched_at": "2026-12-18T17:55:08.081877Z",
+ "fetched_at": "2026-12-18T18:24:50.877636Z",
  "today": {
   "date": "2026-12-18",
   "live": [
-   {
-    "league": "دوري أبطال أفريقيا",
-    "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
-    "home": "بيراميدز",
-    "home_logo": "https://media.api-sports.io/football/teams/1036.png",
-    "away": "الهلال السوداني",
-    "away_logo": "https://media.api-sports.io/football/teams/5237.png",
-    "time": "٦:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٧'",
-    "hs": 1,
-    "as": 1,
-    "stale": false
-   },
    {
     "league": "الدوري التركي",
     "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
@@ -28,7 +13,7 @@
     "time": "٧:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٤'",
+    "minute": "٥٦'",
     "hs": 3,
     "as": 0,
     "stale": false
@@ -43,7 +28,7 @@
     "time": "٧:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٣'",
+    "minute": "٥٦'",
     "hs": 0,
     "as": 0,
     "stale": false
@@ -58,9 +43,9 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٣'",
+    "minute": "٤٣'",
     "hs": 0,
-    "as": 0,
+    "as": 1,
     "stale": false
    }
   ],
@@ -150,6 +135,20 @@
     "minute": null,
     "hs": 2,
     "as": 0
+   },
+   {
+    "league": "دوري أبطال أفريقيا",
+    "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
+    "home": "بيراميدز",
+    "home_logo": "https://media.api-sports.io/football/teams/1036.png",
+    "away": "الهلال السوداني",
+    "away_logo": "https://media.api-sports.io/football/teams/5237.png",
+    "time": "٦:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 1
    }
   ]
  },

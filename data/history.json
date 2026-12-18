@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T17:55:10.758080Z",
+ "updated_at": "2026-12-18T18:24:52.753260Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4863,26 +4863,13 @@
   ],
   "2026-12-18": [
    {
-    "league": "دوري أبطال أفريقيا",
-    "home": "بيراميدز",
-    "away": "الهلال السوداني",
-    "time": "٦:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٧'",
-    "hs": 1,
-    "as": 1,
-    "home_logo": "https://media.api-sports.io/football/teams/1036.png",
-    "away_logo": "https://media.api-sports.io/football/teams/5237.png"
-   },
-   {
     "league": "الدوري التركي",
     "home": "أميد",
     "away": "جوزتبه",
     "time": "٧:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٤'",
+    "minute": "٥٦'",
     "hs": 3,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/3579.png",
@@ -4895,7 +4882,7 @@
     "time": "٧:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٣'",
+    "minute": "٥٦'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/1004.png",
@@ -4908,9 +4895,9 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٣'",
+    "minute": "٤٣'",
     "hs": 0,
-    "as": 0,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/512.png",
     "away_logo": "https://media.api-sports.io/football/teams/487.png"
    },
@@ -4991,6 +4978,19 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/2936.png",
     "away_logo": "https://media.api-sports.io/football/teams/2930.png"
+   },
+   {
+    "league": "دوري أبطال أفريقيا",
+    "home": "بيراميدز",
+    "away": "الهلال السوداني",
+    "time": "٦:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 1,
+    "home_logo": "https://media.api-sports.io/football/teams/1036.png",
+    "away_logo": "https://media.api-sports.io/football/teams/5237.png"
    }
   ],
   "2026-12-19": [
