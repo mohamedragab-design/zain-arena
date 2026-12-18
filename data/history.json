@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T08:35:45.701718Z",
+ "updated_at": "2026-12-18T09:24:30.676126Z",
  "dates": {
   "2026-12-07": [
    {
@@ -5049,7 +5049,7 @@
    {
     "league": "كأس الكونفدرالية الأفريقية",
     "home": "ريد أروز",
-    "away": "Singida Black Stars",
+    "away": "سينجيدا بلاك ستارز",
     "time": "٣:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -5191,8 +5191,8 @@
    },
    {
     "league": "كأس الكونفدرالية الأفريقية",
-    "home": "Durban City",
-    "away": "Al Ahli Tripoli",
+    "home": "ديربان سيتي",
+    "away": "الأهلي طرابلس",
     "time": "٦:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -5204,8 +5204,8 @@
    },
    {
     "league": "كأس الكونفدرالية الأفريقية",
-    "home": "1º de Agosto",
-    "away": "ASC Kara",
+    "home": "أول أغوستو",
+    "away": "أسيك كارا",
     "time": "٦:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -5217,7 +5217,7 @@
    },
    {
     "league": "دوري أبطال أفريقيا",
-    "home": "Club Africain",
+    "home": "النادي الإفريقي",
     "away": "مولودية الجزائر",
     "time": "٦:٠٠ م",
     "status": "scheduled",
@@ -5231,7 +5231,7 @@
    {
     "league": "دوري أبطال أفريقيا",
     "home": "الزمالك",
-    "away": "Young Africans",
+    "away": "يانج أفريكانز",
     "time": "٦:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -5295,8 +5295,8 @@
    },
    {
     "league": "كأس الكونفدرالية الأفريقية",
-    "home": "FAR Rabat",
-    "away": "Azam",
+    "home": "الجيش الملكي",
+    "away": "أزام",
     "time": "٩:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -5308,8 +5308,8 @@
    },
    {
     "league": "دوري أبطال أفريقيا",
-    "home": "Renaissance Berkane",
-    "away": "Simba",
+    "home": "نهضة بركان",
+    "away": "سيمبا",
     "time": "٩:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -5321,8 +5321,8 @@
    },
    {
     "league": "دوري أبطال أفريقيا",
-    "home": "Maghreb Fès",
-    "away": "Horoya",
+    "home": "المغرب الفاسي",
+    "away": "هورويا",
     "time": "٩:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
