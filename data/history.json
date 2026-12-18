@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T14:34:33.507681Z",
+ "updated_at": "2026-12-18T15:27:41.902723Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4864,25 +4864,12 @@
   "2026-12-18": [
    {
     "league": "دوري روشن السعودي",
-    "home": "الخليج سيهات",
-    "away": "الدرعية",
-    "time": "٣:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٦٩'",
-    "hs": 1,
-    "as": 5,
-    "home_logo": "https://media.api-sports.io/football/teams/2928.png",
-    "away_logo": "https://media.api-sports.io/football/teams/26738.png"
-   },
-   {
-    "league": "دوري روشن السعودي",
     "home": "التعاون",
     "away": "الفيصلي",
     "time": "٤:٤٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/2936.png",
@@ -4991,6 +4978,19 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/867.png",
     "away_logo": "https://media.api-sports.io/football/teams/505.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الخليج سيهات",
+    "away": "الدرعية",
+    "time": "٣:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 5,
+    "home_logo": "https://media.api-sports.io/football/teams/2928.png",
+    "away_logo": "https://media.api-sports.io/football/teams/26738.png"
    }
   ],
   "2026-12-19": [
