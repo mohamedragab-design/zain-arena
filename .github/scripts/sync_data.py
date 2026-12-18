@@ -136,6 +136,11 @@ TEAMS_AR={
     'Mamelodi Sundowns': 'ماميلودي صنداونز', 'Paris Saint Germain': 'باريس سان جيرمان',
     'Al Hilal Omdurman': 'الهلال السوداني', 'Maniema Union': 'مانييما يونيون', 'ES Tunis': 'الترجي التونسي',
     'Petro de Luanda': 'بترو أتلتيكو لواندا',
+    '1º de Agosto': 'أول أغوستو', 'ASC Kara': 'أسيك كارا', 'Al Ahli Tripoli': 'الأهلي طرابلس',
+    'Azam': 'أزام', 'Club Africain': 'النادي الإفريقي', 'Durban City': 'ديربان سيتي',
+    'FAR Rabat': 'الجيش الملكي', 'Horoya': 'هورويا', 'Maghreb Fès': 'المغرب الفاسي',
+    'Renaissance Berkane': 'نهضة بركان', 'Simba': 'سيمبا', 'Singida Black Stars': 'سينجيدا بلاك ستارز',
+    'Young Africans': 'يانج أفريكانز',
     'Egypt': 'مصر',
 }
 def tar(n): return TEAMS_AR.get(n,n)
