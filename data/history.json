@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T16:58:18.916693Z",
+ "updated_at": "2026-12-18T17:26:32.358024Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4869,7 +4869,7 @@
     "time": "٦:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٥'",
+    "minute": "٥٧'",
     "hs": 1,
     "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/1036.png",
@@ -4880,10 +4880,10 @@
     "home": "أميد",
     "away": "جوزتبه",
     "time": "٧:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٤'",
+    "hs": 2,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/3579.png",
     "away_logo": "https://media.api-sports.io/football/teams/994.png"
@@ -4893,9 +4893,9 @@
     "home": "قاسم باشا",
     "away": "فنربخشة",
     "time": "٧:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٣'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/1004.png",
