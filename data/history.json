@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T18:24:52.753260Z",
+ "updated_at": "2026-12-18T19:14:52.094981Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4863,41 +4863,15 @@
   ],
   "2026-12-18": [
    {
-    "league": "الدوري التركي",
-    "home": "أميد",
-    "away": "جوزتبه",
-    "time": "٧:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٦'",
-    "hs": 3,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/3579.png",
-    "away_logo": "https://media.api-sports.io/football/teams/994.png"
-   },
-   {
-    "league": "الدوري التركي",
-    "home": "قاسم باشا",
-    "away": "فنربخشة",
-    "time": "٧:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٦'",
-    "hs": 0,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/1004.png",
-    "away_logo": "https://media.api-sports.io/football/teams/611.png"
-   },
-   {
     "league": "الدوري الإيطالي",
     "home": "فروزينوني",
     "away": "لاتسيو",
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٣'",
+    "minute": "٧٠'",
     "hs": 0,
-    "as": 1,
+    "as": 6,
     "home_logo": "https://media.api-sports.io/football/teams/512.png",
     "away_logo": "https://media.api-sports.io/football/teams/487.png"
    },
@@ -4991,6 +4965,32 @@
     "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/1036.png",
     "away_logo": "https://media.api-sports.io/football/teams/5237.png"
+   },
+   {
+    "league": "الدوري التركي",
+    "home": "أميد",
+    "away": "جوزتبه",
+    "time": "٧:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 3,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/3579.png",
+    "away_logo": "https://media.api-sports.io/football/teams/994.png"
+   },
+   {
+    "league": "الدوري التركي",
+    "home": "قاسم باشا",
+    "away": "فنربخشة",
+    "time": "٧:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1004.png",
+    "away_logo": "https://media.api-sports.io/football/teams/611.png"
    }
   ],
   "2026-12-19": [

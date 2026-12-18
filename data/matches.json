@@ -1,38 +1,8 @@
 {
- "fetched_at": "2026-12-18T18:24:50.877636Z",
+ "fetched_at": "2026-12-18T19:14:49.518554Z",
  "today": {
   "date": "2026-12-18",
   "live": [
-   {
-    "league": "الدوري التركي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
-    "home": "أميد",
-    "home_logo": "https://media.api-sports.io/football/teams/3579.png",
-    "away": "جوزتبه",
-    "away_logo": "https://media.api-sports.io/football/teams/994.png",
-    "time": "٧:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٦'",
-    "hs": 3,
-    "as": 0,
-    "stale": false
-   },
-   {
-    "league": "الدوري التركي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
-    "home": "قاسم باشا",
-    "home_logo": "https://media.api-sports.io/football/teams/1004.png",
-    "away": "فنربخشة",
-    "away_logo": "https://media.api-sports.io/football/teams/611.png",
-    "time": "٧:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٦'",
-    "hs": 0,
-    "as": 0,
-    "stale": false
-   },
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -43,9 +13,9 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٣'",
+    "minute": "٧٠'",
     "hs": 0,
-    "as": 1,
+    "as": 6,
     "stale": false
    }
   ],
@@ -149,6 +119,34 @@
     "minute": null,
     "hs": 1,
     "as": 1
+   },
+   {
+    "league": "الدوري التركي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
+    "home": "أميد",
+    "home_logo": "https://media.api-sports.io/football/teams/3579.png",
+    "away": "جوزتبه",
+    "away_logo": "https://media.api-sports.io/football/teams/994.png",
+    "time": "٧:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 3,
+    "as": 0
+   },
+   {
+    "league": "الدوري التركي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
+    "home": "قاسم باشا",
+    "home_logo": "https://media.api-sports.io/football/teams/1004.png",
+    "away": "فنربخشة",
+    "away_logo": "https://media.api-sports.io/football/teams/611.png",
+    "time": "٧:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 0
    }
   ]
  },
