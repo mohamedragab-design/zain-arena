@@ -1,25 +1,8 @@
 {
- "fetched_at": "2026-12-18T16:00:24.734480Z",
+ "fetched_at": "2026-12-18T16:58:16.124108Z",
  "today": {
   "date": "2026-12-18",
   "live": [
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "التعاون",
-    "home_logo": "https://media.api-sports.io/football/teams/2936.png",
-    "away": "الفيصلي",
-    "away_logo": "https://media.api-sports.io/football/teams/2930.png",
-    "time": "٤:٤٥ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٣'",
-    "hs": 2,
-    "as": 0,
-    "stale": false
-   }
-  ],
-  "upcoming": [
    {
     "league": "دوري أبطال أفريقيا",
     "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
@@ -28,12 +11,15 @@
     "away": "الهلال السوداني",
     "away_logo": "https://media.api-sports.io/football/teams/5237.png",
     "time": "٦:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
-   },
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
+    "hs": 1,
+    "as": 1,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري التركي",
     "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
@@ -147,6 +133,20 @@
     "minute": null,
     "hs": 1,
     "as": 5
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
+    "home": "التعاون",
+    "home_logo": "https://media.api-sports.io/football/teams/2936.png",
+    "away": "الفيصلي",
+    "away_logo": "https://media.api-sports.io/football/teams/2930.png",
+    "time": "٤:٤٥ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 0
    }
   ]
  },
