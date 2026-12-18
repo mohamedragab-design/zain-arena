@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T12:41:03.155972Z",
+ "updated_at": "2026-12-18T13:41:26.656858Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4867,11 +4867,11 @@
     "home": "الخليج سيهات",
     "away": "الدرعية",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٢٩'",
     "hs": 0,
-    "as": 0,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/2928.png",
     "away_logo": "https://media.api-sports.io/football/teams/26738.png"
    },
