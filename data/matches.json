@@ -1,23 +1,8 @@
 {
- "fetched_at": "2026-12-18T20:28:20.693958Z",
+ "fetched_at": "2026-12-18T21:01:42.225861Z",
  "today": {
   "date": "2026-12-18",
   "live": [
-   {
-    "league": "كأس الكونفدرالية الأفريقية",
-    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
-    "home": "شباب بلوزداد",
-    "home_logo": "https://media.api-sports.io/football/teams/904.png",
-    "away": "مانييما يونيون",
-    "away_logo": "https://media.api-sports.io/football/teams/8064.png",
-    "time": "٩:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٢'",
-    "hs": 1,
-    "as": 0,
-    "stale": false
-   },
    {
     "league": "دوري أبطال أفريقيا",
     "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
@@ -28,9 +13,9 @@
     "time": "٩:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٩'",
-    "hs": 3,
-    "as": 2,
+    "minute": "٩٠'",
+    "hs": 4,
+    "as": 3,
     "stale": false
    },
    {
@@ -43,8 +28,8 @@
     "time": "٩:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٤'",
-    "hs": 1,
+    "minute": "٧٠'",
+    "hs": 2,
     "as": 0,
     "stale": false
    },
@@ -58,9 +43,9 @@
     "time": "٩:٤٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٨'",
+    "minute": "٥٥'",
     "hs": 0,
-    "as": 2,
+    "as": 3,
     "stale": false
    }
   ],
@@ -149,6 +134,20 @@
     "minute": null,
     "hs": 2,
     "as": 6
+   },
+   {
+    "league": "كأس الكونفدرالية الأفريقية",
+    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
+    "home": "شباب بلوزداد",
+    "home_logo": "https://media.api-sports.io/football/teams/904.png",
+    "away": "مانييما يونيون",
+    "away_logo": "https://media.api-sports.io/football/teams/8064.png",
+    "time": "٩:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 0
    }
   ]
  },

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T20:28:22.350098Z",
+ "updated_at": "2026-12-18T21:01:43.925706Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4863,28 +4863,15 @@
   ],
   "2026-12-18": [
    {
-    "league": "كأس الكونفدرالية الأفريقية",
-    "home": "شباب بلوزداد",
-    "away": "مانييما يونيون",
-    "time": "٩:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٥٢'",
-    "hs": 1,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/904.png",
-    "away_logo": "https://media.api-sports.io/football/teams/8064.png"
-   },
-   {
     "league": "دوري أبطال أفريقيا",
     "home": "الترجي التونسي",
     "away": "بترو أتلتيكو لواندا",
     "time": "٩:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٩'",
-    "hs": 3,
-    "as": 2,
+    "minute": "٩٠'",
+    "hs": 4,
+    "as": 3,
     "home_logo": "https://media.api-sports.io/football/teams/980.png",
     "away_logo": "https://media.api-sports.io/football/teams/4922.png"
    },
@@ -4895,8 +4882,8 @@
     "time": "٩:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٤'",
-    "hs": 1,
+    "minute": "٧٠'",
+    "hs": 2,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/157.png",
     "away_logo": "https://media.api-sports.io/football/teams/162.png"
@@ -4908,9 +4895,9 @@
     "time": "٩:٤٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٨'",
+    "minute": "٥٥'",
     "hs": 0,
-    "as": 2,
+    "as": 3,
     "home_logo": "https://media.api-sports.io/football/teams/867.png",
     "away_logo": "https://media.api-sports.io/football/teams/505.png"
    },
@@ -4991,6 +4978,19 @@
     "as": 6,
     "home_logo": "https://media.api-sports.io/football/teams/512.png",
     "away_logo": "https://media.api-sports.io/football/teams/487.png"
+   },
+   {
+    "league": "كأس الكونفدرالية الأفريقية",
+    "home": "شباب بلوزداد",
+    "away": "مانييما يونيون",
+    "time": "٩:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/904.png",
+    "away_logo": "https://media.api-sports.io/football/teams/8064.png"
    }
   ],
   "2026-12-19": [
