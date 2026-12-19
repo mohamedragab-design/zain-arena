@@ -141,6 +141,8 @@ TEAMS_AR={
     'FAR Rabat': 'الجيش الملكي', 'Horoya': 'هورويا', 'Maghreb Fès': 'المغرب الفاسي',
     'Renaissance Berkane': 'نهضة بركان', 'Simba': 'سيمبا', 'Singida Black Stars': 'سينجيدا بلاك ستارز',
     'Young Africans': 'يانج أفريكانز',
+    'CS Sfaxien': 'الصفاقسي', 'Colombe': 'كولومبي سبورтив', 'Nouadhibou': 'نواذيبو',
+    'Orlando Pirates': 'أورلاندو بايرتس', 'Réal Bamako': 'ريال باماكو', 'Wiliete': 'ويليتي بنغيلا',
     'Egypt': 'مصر',
 }
 def tar(n): return TEAMS_AR.get(n,n)
