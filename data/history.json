@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T15:54:23.107453Z",
+ "updated_at": "2026-12-19T16:19:58.844704Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4995,27 +4995,14 @@
   ],
   "2026-12-19": [
    {
-    "league": "الدوري الإيطالي",
-    "home": "ساسولو",
-    "away": "بارما",
-    "time": "٤:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٧'",
-    "hs": 1,
-    "as": 1,
-    "home_logo": "https://media.api-sports.io/football/teams/488.png",
-    "away_logo": "https://media.api-sports.io/football/teams/523.png"
-   },
-   {
     "league": "الدوري الألماني",
     "home": "باير ليفركوزن",
     "away": "أينتراخت فرانكفورت",
     "time": "٤:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٥٦'",
-    "hs": 1,
+    "minute": "٨٦'",
+    "hs": 2,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/168.png",
     "away_logo": "https://media.api-sports.io/football/teams/169.png"
@@ -5027,9 +5014,9 @@
     "time": "٤:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٥٧'",
-    "hs": 0,
-    "as": 1,
+    "minute": "٨٧'",
+    "hs": 3,
+    "as": 2,
     "home_logo": "https://media.api-sports.io/football/teams/170.png",
     "away_logo": "https://media.api-sports.io/football/teams/185.png"
    },
@@ -5040,7 +5027,7 @@
     "time": "٤:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٥٦'",
+    "minute": "٨٦'",
     "hs": 1,
     "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/1660.png",
@@ -5053,9 +5040,9 @@
     "time": "٤:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٥٦'",
+    "minute": "٨٦'",
     "hs": 2,
-    "as": 1,
+    "as": 2,
     "home_logo": "https://media.api-sports.io/football/teams/164.png",
     "away_logo": "https://media.api-sports.io/football/teams/192.png"
    },
@@ -5066,8 +5053,8 @@
     "time": "٥:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٥'",
-    "hs": 0,
+    "minute": "٥٨'",
+    "hs": 1,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/35.png",
     "away_logo": "https://media.api-sports.io/football/teams/1346.png"
@@ -5079,7 +5066,7 @@
     "time": "٥:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٥'",
+    "minute": "٥٢'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/63.png",
@@ -5092,7 +5079,7 @@
     "time": "٥:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٣'",
+    "minute": "٥٢'",
     "hs": 1,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/50.png",
@@ -5105,9 +5092,9 @@
     "time": "٥:١٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٧'",
+    "minute": "HT",
     "hs": 0,
-    "as": 1,
+    "as": 2,
     "home_logo": "https://media.api-sports.io/football/teams/532.png",
     "away_logo": "https://media.api-sports.io/football/teams/540.png"
    },
@@ -5116,10 +5103,10 @@
     "home": "غلطة سراي",
     "away": "ألانيا سبور",
     "time": "٦:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٤'",
+    "hs": 1,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/645.png",
     "away_logo": "https://media.api-sports.io/football/teams/996.png"
@@ -5129,13 +5116,26 @@
     "home": "أول أغوستو",
     "away": "أسيك كارا",
     "time": "٦:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/4913.png",
     "away_logo": "https://media.api-sports.io/football/teams/6424.png"
+   },
+   {
+    "league": "دوري أبطال أفريقيا",
+    "home": "الزمالك",
+    "away": "يانج أفريكانز",
+    "time": "٦:٠٠ م",
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
+    "hs": 1,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1040.png",
+    "away_logo": "https://media.api-sports.io/football/teams/5370.png"
    },
    {
     "league": "دوري أبطال أفريقيا",
@@ -5149,19 +5149,6 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/988.png",
     "away_logo": "https://media.api-sports.io/football/teams/906.png"
-   },
-   {
-    "league": "دوري أبطال أفريقيا",
-    "home": "الزمالك",
-    "away": "يانج أفريكانز",
-    "time": "٦:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/1040.png",
-    "away_logo": "https://media.api-sports.io/football/teams/5370.png"
    },
    {
     "league": "الدوري الإيطالي",
@@ -5357,6 +5344,19 @@
     "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/5213.png",
     "away_logo": "https://media.api-sports.io/football/teams/24353.png"
+   },
+   {
+    "league": "الدوري الإيطالي",
+    "home": "ساسولو",
+    "away": "بارما",
+    "time": "٤:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 4,
+    "as": 1,
+    "home_logo": "https://media.api-sports.io/football/teams/488.png",
+    "away_logo": "https://media.api-sports.io/football/teams/523.png"
    }
   ],
   "2026-12-20": [
