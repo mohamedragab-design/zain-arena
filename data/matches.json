@@ -1,68 +1,8 @@
 {
- "fetched_at": "2026-12-19T21:16:42.073602Z",
+ "fetched_at": "2026-12-19T21:52:36.223009Z",
  "today": {
   "date": "2026-12-19",
   "live": [
-   {
-    "league": "كأس الكونفدرالية الأفريقية",
-    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
-    "home": "ديربان سيتي",
-    "home_logo": "https://media.api-sports.io/football/teams/24757.png",
-    "away": "الأهلي طرابلس",
-    "away_logo": "https://media.api-sports.io/football/teams/12424.png",
-    "time": "٩:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٧'",
-    "hs": 0,
-    "as": 5,
-    "stale": false
-   },
-   {
-    "league": "كأس الكونفدرالية الأفريقية",
-    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
-    "home": "الجيش الملكي",
-    "home_logo": "https://media.api-sports.io/football/teams/969.png",
-    "away": "أزام",
-    "away_logo": "https://media.api-sports.io/football/teams/8057.png",
-    "time": "٩:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٥'",
-    "hs": 0,
-    "as": 0,
-    "stale": false
-   },
-   {
-    "league": "دوري أبطال أفريقيا",
-    "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
-    "home": "نهضة بركان",
-    "home_logo": "https://media.api-sports.io/football/teams/962.png",
-    "away": "سيمبا",
-    "away_logo": "https://media.api-sports.io/football/teams/6432.png",
-    "time": "٩:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٦'",
-    "hs": 1,
-    "as": 0,
-    "stale": false
-   },
-   {
-    "league": "دوري أبطال أفريقيا",
-    "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
-    "home": "المغرب الفاسي",
-    "home_logo": "https://media.api-sports.io/football/teams/3453.png",
-    "away": "هورويا",
-    "away_logo": "https://media.api-sports.io/football/teams/4417.png",
-    "time": "٩:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٦'",
-    "hs": 3,
-    "as": 0,
-    "stale": false
-   },
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",
@@ -73,9 +13,9 @@
     "time": "٩:٤٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "HT",
+    "minute": "٨٥'",
     "hs": 0,
-    "as": 2,
+    "as": 3,
     "stale": false
    },
    {
@@ -88,8 +28,8 @@
     "time": "١٠:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤١'",
-    "hs": 2,
+    "minute": "LIVE",
+    "hs": 3,
     "as": 0,
     "stale": false
    }
@@ -403,6 +343,62 @@
     "minute": null,
     "hs": 2,
     "as": 1
+   },
+   {
+    "league": "كأس الكونفدرالية الأفريقية",
+    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
+    "home": "ديربان سيتي",
+    "home_logo": "https://media.api-sports.io/football/teams/24757.png",
+    "away": "الأهلي طرابلس",
+    "away_logo": "https://media.api-sports.io/football/teams/12424.png",
+    "time": "٩:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 5
+   },
+   {
+    "league": "كأس الكونفدرالية الأفريقية",
+    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
+    "home": "الجيش الملكي",
+    "home_logo": "https://media.api-sports.io/football/teams/969.png",
+    "away": "أزام",
+    "away_logo": "https://media.api-sports.io/football/teams/8057.png",
+    "time": "٩:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 0
+   },
+   {
+    "league": "دوري أبطال أفريقيا",
+    "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
+    "home": "نهضة بركان",
+    "home_logo": "https://media.api-sports.io/football/teams/962.png",
+    "away": "سيمبا",
+    "away_logo": "https://media.api-sports.io/football/teams/6432.png",
+    "time": "٩:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 0
+   },
+   {
+    "league": "دوري أبطال أفريقيا",
+    "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
+    "home": "المغرب الفاسي",
+    "home_logo": "https://media.api-sports.io/football/teams/3453.png",
+    "away": "هورويا",
+    "away_logo": "https://media.api-sports.io/football/teams/4417.png",
+    "time": "٩:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 4,
+    "as": 0
    }
   ]
  },
