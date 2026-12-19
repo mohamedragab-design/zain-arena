@@ -25,7 +25,8 @@ WINDOW_DAYS = 30
 
 # ---------- sitemap allow-list ----------
 # The sitemap is a curated set: home, the section hubs, every article (rules +
-# news) and the eight core league pages. Everything else stays live and linked
+# news), every topic landing page (the Arabic search terms) and the eight core
+# league pages. Everything else stays live and linked
 # from the site, it is just not listed here, so Google stops treating hundreds
 # of near-duplicate programmatic pages as crawl targets.
 SITEMAP_HUBS = ('articles/', 'news/', 'topics/', 'matches/', 'teams/',
@@ -46,6 +47,8 @@ def sitemap_keep(url):
     if p.startswith('articles/') and p.endswith('.html'):
         return True
     if p.startswith('news/') and p.endswith('.html'):
+        return True
+    if p.startswith('topics/') and p.endswith('.html'):
         return True
     if p.startswith('leagues/') and p.endswith('.html') and p[len('leagues/'):-5] in SITEMAP_LEAGUES:
         return True
