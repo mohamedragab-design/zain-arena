@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T18:17:07.525829Z",
+ "updated_at": "2026-12-19T19:03:04.191407Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4995,28 +4995,15 @@
   ],
   "2026-12-19": [
    {
-    "league": "دوري أبطال أفريقيا",
-    "home": "النادي الإفريقي",
-    "away": "مولودية الجزائر",
-    "time": "٦:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٨'",
-    "hs": 0,
-    "as": 1,
-    "home_logo": "https://media.api-sports.io/football/teams/988.png",
-    "away_logo": "https://media.api-sports.io/football/teams/906.png"
-   },
-   {
     "league": "الدوري الإيطالي",
     "home": "ميلان",
     "away": "كومو",
     "time": "٧:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٥٢'",
+    "minute": "٨٢'",
     "hs": 1,
-    "as": 0,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/489.png",
     "away_logo": "https://media.api-sports.io/football/teams/895.png"
    },
@@ -5027,7 +5014,7 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٤'",
+    "minute": "٥٤'",
     "hs": 1,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/173.png",
@@ -5040,7 +5027,7 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٤'",
+    "minute": "LIVE",
     "hs": 1,
     "as": 3,
     "home_logo": "https://media.api-sports.io/football/teams/727.png",
@@ -5053,9 +5040,9 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٥'",
+    "minute": "LIVE",
     "hs": 1,
-    "as": 0,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/40.png",
     "away_logo": "https://media.api-sports.io/football/teams/47.png"
    },
@@ -5344,6 +5331,19 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/4913.png",
     "away_logo": "https://media.api-sports.io/football/teams/6424.png"
+   },
+   {
+    "league": "دوري أبطال أفريقيا",
+    "home": "النادي الإفريقي",
+    "away": "مولودية الجزائر",
+    "time": "٦:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 1,
+    "home_logo": "https://media.api-sports.io/football/teams/988.png",
+    "away_logo": "https://media.api-sports.io/football/teams/906.png"
    },
    {
     "league": "دوري أبطال أفريقيا",
