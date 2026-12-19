@@ -15,7 +15,7 @@ import json, os, sys, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
-from build_pages import (BASE, esc, plural, tname, slugify, human_date,
+from build_pages import (BASE, esc, plural, tname, slugify, human_date, prune_sitemap,
                          short_date, page, APP, load_history)
 
 try:
@@ -294,6 +294,7 @@ def main():
                             % (u, today.isoformat()))
             have.add(u)
             added.append(u)
+        sm = prune_sitemap(sm)
         open(sm_path, 'w', encoding='utf-8').write(sm)
         print('reports:', len(made), '| new sitemap urls:', len(added), '| sitemap total:', sm.count('<loc>'))
         if added:

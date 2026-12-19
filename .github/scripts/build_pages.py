@@ -23,6 +23,41 @@ os.environ['TZ'] = TZ
 time.tzset()
 WINDOW_DAYS = 30
 
+# ---------- sitemap allow-list ----------
+# The sitemap is a curated set: home, the section hubs, every article (rules +
+# news) and the eight core league pages. Everything else stays live and linked
+# from the site, it is just not listed here, so Google stops treating hundreds
+# of near-duplicate programmatic pages as crawl targets.
+SITEMAP_HUBS = ('articles/', 'news/', 'topics/', 'matches/', 'teams/',
+                'leagues/', 'standings/', 'reports/', 'download/')
+SITEMAP_LEAGUES = {
+    'aldwry-almsry-almmtaz', 'dwry-rwshn-alsawdy', 'aldwry-alanjlyzy-almmtaz',
+    'aldwry-alasbany', 'aldwry-alaytaly', 'aldwry-alalmany',
+    'aldwry-alfrnsy', 'dwry-abtal-awrwba',
+}
+
+
+def sitemap_keep(url):
+    p = url[len(BASE) + 1:] if url.startswith(BASE + '/') else url
+    if p in ('', BASE):
+        return True
+    if p in SITEMAP_HUBS:
+        return True
+    if p.startswith('articles/') and p.endswith('.html'):
+        return True
+    if p.startswith('news/') and p.endswith('.html'):
+        return True
+    if p.startswith('leagues/') and p.endswith('.html') and p[len('leagues/'):-5] in SITEMAP_LEAGUES:
+        return True
+    return False
+
+
+def prune_sitemap(sm):
+    def _keep(m):
+        return m.group(0) if sitemap_keep(m.group(1)) else ''
+    return re.sub(r'<url><loc>([^<]+)</loc>.*?</url>', _keep, sm, flags=re.S)
+
+
 AR_DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
 TR = {
     'ا': 'a', 'أ': 'a', 'إ': 'a', 'آ': 'a', 'ب': 'b', 'ت': 't', 'ث': 'th',
@@ -663,11 +698,14 @@ def main():
         sm = sm.replace('</urlset>', '<url><loc>%s</loc><lastmod>%s</lastmod><changefreq>daily</changefreq><priority>%s</priority></url></urlset>' % (u, lastmod, pri))
         have.add(u)
         added.append(u)
+    sm = prune_sitemap(sm)
     open(sm_path, 'w', encoding='utf-8').write(sm)
     print('pages written:', written, '| urls in sitemap:', sm.count('<loc>'), '| new urls:', len(added))
     if added:
+        added = [u for u in added if sitemap_keep(u)]
         open('/tmp/indexnow_urls.json', 'w', encoding='utf-8').write(json.dumps(added[:200], ensure_ascii=False))
-        ping_indexnow(added[:200])
+        if added:
+            ping_indexnow(added[:200])
 
 
 if __name__ == '__main__':

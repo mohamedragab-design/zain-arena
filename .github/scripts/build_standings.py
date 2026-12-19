@@ -15,7 +15,7 @@ import json, os, sys, ssl, datetime, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
-from build_pages import (BASE, TZ, BACKEND, esc, plural, tname, slugify,
+from build_pages import (BASE, TZ, BACKEND, esc, plural, tname, slugify, prune_sitemap,
                          human_date, short_date, page, APP)
 
 EXTRA_AR = {
@@ -313,6 +313,7 @@ def main():
                             '<changefreq>daily</changefreq><priority>0.7</priority></url></urlset>' % (u, today))
             have.add(u)
             added.append(u)
+        sm = prune_sitemap(sm)
         open(sm_path, 'w', encoding='utf-8').write(sm)
         print('standings pages:', len(new_urls), '| new sitemap urls:', len(added),
               '| sitemap total:', sm.count('<loc>'))
