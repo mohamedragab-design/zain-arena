@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T09:00:30.232430Z",
+ "updated_at": "2026-12-19T09:23:27.509494Z",
  "dates": {
   "2026-12-07": [
    {
@@ -5531,7 +5531,7 @@
    },
    {
     "league": "كأس الكونفدرالية الأفريقية",
-    "home": "Réal Bamako",
+    "home": "ريال باماكو",
     "away": "بلاك بولز مابوتو",
     "time": "٦:٠٠ م",
     "status": "scheduled",
@@ -5544,8 +5544,8 @@
    },
    {
     "league": "دوري أبطال أفريقيا",
-    "home": "Colombe",
-    "away": "Orlando Pirates",
+    "home": "كولومبي سبورтив",
+    "away": "أورلاندو بايرتس",
     "time": "٦:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -5557,8 +5557,8 @@
    },
    {
     "league": "دوري أبطال أفريقيا",
-    "home": "Wiliete",
-    "away": "Nouadhibou",
+    "home": "ويليتي بنغيلا",
+    "away": "نواذيبو",
     "time": "٦:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
@@ -5649,7 +5649,7 @@
    {
     "league": "كأس الكونفدرالية الأفريقية",
     "home": "اتحاد الجزائر",
-    "away": "CS Sfaxien",
+    "away": "الصفاقسي",
     "time": "٩:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",

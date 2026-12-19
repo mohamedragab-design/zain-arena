@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T09:00:27.300623Z",
+ "fetched_at": "2026-12-19T09:23:25.443113Z",
  "today": {
   "date": "2026-12-19",
   "live": [],
@@ -588,7 +588,7 @@
    {
     "league": "كأس الكونفدرالية الأفريقية",
     "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
-    "home": "Réal Bamako",
+    "home": "ريال باماكو",
     "home_logo": "https://media.api-sports.io/football/teams/12677.png",
     "away": "بلاك بولز مابوتو",
     "away_logo": "https://media.api-sports.io/football/teams/19859.png",
@@ -602,9 +602,9 @@
    {
     "league": "دوري أبطال أفريقيا",
     "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
-    "home": "Colombe",
+    "home": "كولومبي سبورтив",
     "home_logo": "https://media.api-sports.io/football/teams/5400.png",
-    "away": "Orlando Pirates",
+    "away": "أورلاندو بايرتس",
     "away_logo": "https://media.api-sports.io/football/teams/2700.png",
     "time": "٦:٠٠ م",
     "status": "scheduled",
@@ -616,9 +616,9 @@
    {
     "league": "دوري أبطال أفريقيا",
     "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
-    "home": "Wiliete",
+    "home": "ويليتي بنغيلا",
     "home_logo": "https://media.api-sports.io/football/teams/6383.png",
-    "away": "Nouadhibou",
+    "away": "نواذيبو",
     "away_logo": "https://media.api-sports.io/football/teams/6427.png",
     "time": "٦:٠٠ م",
     "status": "scheduled",
@@ -716,7 +716,7 @@
     "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
     "home": "اتحاد الجزائر",
     "home_logo": "https://media.api-sports.io/football/teams/910.png",
-    "away": "CS Sfaxien",
+    "away": "الصفاقسي",
     "away_logo": "https://media.api-sports.io/football/teams/983.png",
     "time": "٩:٠٠ م",
     "status": "scheduled",
