@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T15:18:12.611271Z",
+ "fetched_at": "2026-12-19T15:54:21.204781Z",
  "today": {
   "date": "2026-12-19",
   "live": [
@@ -13,8 +13,8 @@
     "time": "٤:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٥٧'",
-    "hs": 0,
+    "minute": "٨٧'",
+    "hs": 1,
     "as": 1,
     "stale": false
    },
@@ -28,7 +28,7 @@
     "time": "٤:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٥'",
+    "minute": "٥٦'",
     "hs": 1,
     "as": 0,
     "stale": false
@@ -43,7 +43,7 @@
     "time": "٤:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٥'",
+    "minute": "٥٧'",
     "hs": 0,
     "as": 1,
     "stale": false
@@ -58,9 +58,9 @@
     "time": "٤:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٤'",
-    "hs": 0,
-    "as": 0,
+    "minute": "٥٦'",
+    "hs": 1,
+    "as": 1,
     "stale": false
    },
    {
@@ -73,7 +73,7 @@
     "time": "٤:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٥'",
+    "minute": "٥٦'",
     "hs": 2,
     "as": 1,
     "stale": false
@@ -88,7 +88,7 @@
     "time": "٥:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٥'",
+    "minute": "٤٥'",
     "hs": 0,
     "as": 0,
     "stale": false
@@ -103,7 +103,7 @@
     "time": "٥:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٥'",
+    "minute": "٤٥'",
     "hs": 0,
     "as": 0,
     "stale": false
@@ -118,13 +118,11 @@
     "time": "٥:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٣'",
-    "hs": 0,
+    "minute": "٤٣'",
+    "hs": 1,
     "as": 0,
     "stale": false
-   }
-  ],
-  "upcoming": [
+   },
    {
     "league": "الدوري الإسباني",
     "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
@@ -133,12 +131,15 @@
     "away": "إسبانيول",
     "away_logo": "https://media.api-sports.io/football/teams/540.png",
     "time": "٥:١٥ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٢٧'",
     "hs": 0,
-    "as": 0
-   },
+    "as": 1,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري التركي",
     "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
