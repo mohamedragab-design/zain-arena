@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T13:13:21.319680Z",
+ "updated_at": "2026-12-19T13:56:21.180179Z",
  "dates": {
   "2026-12-07": [
    {
@@ -5001,9 +5001,9 @@
     "time": "٢:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٣٠'",
+    "minute": "٥٥'",
     "hs": 1,
-    "as": 0,
+    "as": 3,
     "home_logo": "https://media.api-sports.io/football/teams/55.png",
     "away_logo": "https://media.api-sports.io/football/teams/34.png"
    },
@@ -5012,10 +5012,10 @@
     "home": "إشبيلية",
     "away": "راسينج سانتاندير",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٣'",
+    "hs": 2,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/536.png",
     "away_logo": "https://media.api-sports.io/football/teams/4665.png"
@@ -5025,11 +5025,11 @@
     "home": "باشاك شهير",
     "away": "أرضروم سبور",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
+    "hs": 1,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/564.png",
     "away_logo": "https://media.api-sports.io/football/teams/1009.png"
    },
@@ -5038,11 +5038,11 @@
     "home": "ريد أروز",
     "away": "سينجيدا بلاك ستارز",
     "time": "٣:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٥'",
+    "hs": 1,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/5213.png",
     "away_logo": "https://media.api-sports.io/football/teams/24353.png"
    },
