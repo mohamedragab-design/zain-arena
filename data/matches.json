@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T20:15:31.250389Z",
+ "fetched_at": "2026-12-19T20:54:29.222781Z",
  "today": {
   "date": "2026-12-19",
   "live": [
@@ -13,9 +13,9 @@
     "time": "٩:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٥٧'",
+    "minute": "٨٧'",
     "hs": 0,
-    "as": 2,
+    "as": 5,
     "stale": false
    },
    {
@@ -28,7 +28,7 @@
     "time": "٩:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٥٥'",
+    "minute": "٨٥'",
     "hs": 0,
     "as": 0,
     "stale": false
@@ -43,7 +43,7 @@
     "time": "٩:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٥٦'",
+    "minute": "٨٦'",
     "hs": 1,
     "as": 0,
     "stale": false
@@ -58,8 +58,8 @@
     "time": "٩:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٥٦'",
-    "hs": 2,
+    "minute": "٨٦'",
+    "hs": 3,
     "as": 0,
     "stale": false
    },
@@ -73,9 +73,9 @@
     "time": "٩:٤٥ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٢٩'",
+    "minute": "HT",
     "hs": 0,
-    "as": 1,
+    "as": 2,
     "stale": false
    },
    {
@@ -88,7 +88,7 @@
     "time": "١٠:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١١'",
+    "minute": "٤١'",
     "hs": 2,
     "as": 0,
     "stale": false
