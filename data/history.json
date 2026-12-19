@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T10:01:29.429160Z",
+ "updated_at": "2026-12-19T10:54:20.831970Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4999,9 +4999,9 @@
     "home": "قونية سبور",
     "away": "أيوب سبور",
     "time": "١٢:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/607.png",
@@ -5191,19 +5191,6 @@
    },
    {
     "league": "كأس الكونفدرالية الأفريقية",
-    "home": "ديربان سيتي",
-    "away": "الأهلي طرابلس",
-    "time": "٦:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/24757.png",
-    "away_logo": "https://media.api-sports.io/football/teams/12424.png"
-   },
-   {
-    "league": "كأس الكونفدرالية الأفريقية",
     "home": "أول أغوستو",
     "away": "أسيك كارا",
     "time": "٦:٠٠ م",
@@ -5292,6 +5279,19 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/40.png",
     "away_logo": "https://media.api-sports.io/football/teams/47.png"
+   },
+   {
+    "league": "كأس الكونفدرالية الأفريقية",
+    "home": "ديربان سيتي",
+    "away": "الأهلي طرابلس",
+    "time": "٩:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/24757.png",
+    "away_logo": "https://media.api-sports.io/football/teams/12424.png"
    },
    {
     "league": "كأس الكونفدرالية الأفريقية",

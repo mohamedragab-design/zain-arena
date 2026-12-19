@@ -1,9 +1,8 @@
 {
- "fetched_at": "2026-12-19T10:01:27.633330Z",
+ "fetched_at": "2026-12-19T10:54:18.712925Z",
  "today": {
   "date": "2026-12-19",
-  "live": [],
-  "upcoming": [
+  "live": [
    {
     "league": "الدوري التركي",
     "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
@@ -12,12 +11,15 @@
     "away": "أيوب سبور",
     "away_logo": "https://media.api-sports.io/football/teams/3588.png",
     "time": "١٢:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
-    "as": 0
-   },
+    "as": 0,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الإنجليزي الممتاز",
     "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
@@ -217,20 +219,6 @@
    {
     "league": "كأس الكونفدرالية الأفريقية",
     "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
-    "home": "ديربان سيتي",
-    "home_logo": "https://media.api-sports.io/football/teams/24757.png",
-    "away": "الأهلي طرابلس",
-    "away_logo": "https://media.api-sports.io/football/teams/12424.png",
-    "time": "٦:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
-   },
-   {
-    "league": "كأس الكونفدرالية الأفريقية",
-    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
     "home": "أول أغوستو",
     "home_logo": "https://media.api-sports.io/football/teams/4913.png",
     "away": "أسيك كارا",
@@ -320,6 +308,20 @@
     "away": "توتنهام",
     "away_logo": "https://media.api-sports.io/football/teams/47.png",
     "time": "٧:٣٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0
+   },
+   {
+    "league": "كأس الكونفدرالية الأفريقية",
+    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
+    "home": "ديربان سيتي",
+    "home_logo": "https://media.api-sports.io/football/teams/24757.png",
+    "away": "الأهلي طرابلس",
+    "away_logo": "https://media.api-sports.io/football/teams/12424.png",
+    "time": "٩:٠٠ م",
     "status": "scheduled",
     "status_label": "لاحقاً اليوم",
     "minute": null,
