@@ -1,25 +1,8 @@
 {
- "fetched_at": "2026-12-19T12:20:54.313361Z",
+ "fetched_at": "2026-12-19T13:13:19.482056Z",
  "today": {
   "date": "2026-12-19",
   "live": [
-   {
-    "league": "الدوري التركي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
-    "home": "قونية سبور",
-    "home_logo": "https://media.api-sports.io/football/teams/607.png",
-    "away": "أيوب سبور",
-    "away_logo": "https://media.api-sports.io/football/teams/3588.png",
-    "time": "١٢:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٤'",
-    "hs": 1,
-    "as": 0,
-    "stale": false
-   }
-  ],
-  "upcoming": [
    {
     "league": "الدوري الإنجليزي الممتاز",
     "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
@@ -28,12 +11,15 @@
     "away": "نيوكاسل",
     "away_logo": "https://media.api-sports.io/football/teams/34.png",
     "time": "٢:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
-   },
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٣٠'",
+    "hs": 1,
+    "as": 0,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الإسباني",
     "lg_logo": "https://media.api-sports.io/football/leagues/140.png",
@@ -399,7 +385,22 @@
     "as": 0
    }
   ],
-  "finished": []
+  "finished": [
+   {
+    "league": "الدوري التركي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
+    "home": "قونية سبور",
+    "home_logo": "https://media.api-sports.io/football/teams/607.png",
+    "away": "أيوب سبور",
+    "away_logo": "https://media.api-sports.io/football/teams/3588.png",
+    "time": "١٢:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 0
+   }
+  ]
  },
  "tomorrow": {
   "date": "2026-12-20",
