@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T10:54:20.831970Z",
+ "updated_at": "2026-12-19T11:16:18.486510Z",
  "dates": {
   "2026-12-07": [
    {
@@ -5001,8 +5001,8 @@
     "time": "١٢:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٥'",
-    "hs": 0,
+    "minute": "٤٥'",
+    "hs": 1,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/607.png",
     "away_logo": "https://media.api-sports.io/football/teams/3588.png"
