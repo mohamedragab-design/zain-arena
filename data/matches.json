@@ -1,38 +1,8 @@
 {
- "fetched_at": "2026-12-19T17:50:27.348576Z",
+ "fetched_at": "2026-12-19T18:17:04.414850Z",
  "today": {
   "date": "2026-12-19",
   "live": [
-   {
-    "league": "الدوري التركي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
-    "home": "غلطة سراي",
-    "home_logo": "https://media.api-sports.io/football/teams/645.png",
-    "away": "ألانيا سبور",
-    "away_logo": "https://media.api-sports.io/football/teams/996.png",
-    "time": "٦:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٥'",
-    "hs": 1,
-    "as": 0,
-    "stale": false
-   },
-   {
-    "league": "كأس الكونفدرالية الأفريقية",
-    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
-    "home": "أول أغوستو",
-    "home_logo": "https://media.api-sports.io/football/teams/4913.png",
-    "away": "أسيك كارا",
-    "away_logo": "https://media.api-sports.io/football/teams/6424.png",
-    "time": "٦:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٥'",
-    "hs": 1,
-    "as": 0,
-    "stale": false
-   },
    {
     "league": "دوري أبطال أفريقيا",
     "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
@@ -43,23 +13,8 @@
     "time": "٦:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٥٨'",
+    "minute": "٨٨'",
     "hs": 0,
-    "as": 1,
-    "stale": false
-   },
-   {
-    "league": "دوري أبطال أفريقيا",
-    "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
-    "home": "الزمالك",
-    "home_logo": "https://media.api-sports.io/football/teams/1040.png",
-    "away": "يانج أفريكانز",
-    "away_logo": "https://media.api-sports.io/football/teams/5370.png",
-    "time": "٦:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٥'",
-    "hs": 3,
     "as": 1,
     "stale": false
    },
@@ -73,7 +28,7 @@
     "time": "٧:٠٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٤'",
+    "minute": "٥٢'",
     "hs": 1,
     "as": 0,
     "stale": false
@@ -88,7 +43,7 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٤'",
+    "minute": "٤٤'",
     "hs": 1,
     "as": 0,
     "stale": false
@@ -103,9 +58,9 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٤'",
+    "minute": "٤٤'",
     "hs": 1,
-    "as": 1,
+    "as": 3,
     "stale": false
    },
    {
@@ -118,8 +73,8 @@
     "time": "٧:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٥'",
-    "hs": 0,
+    "minute": "٤٥'",
+    "hs": 1,
     "as": 0,
     "stale": false
    }
@@ -406,6 +361,48 @@
     "minute": null,
     "hs": 0,
     "as": 2
+   },
+   {
+    "league": "الدوري التركي",
+    "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
+    "home": "غلطة سراي",
+    "home_logo": "https://media.api-sports.io/football/teams/645.png",
+    "away": "ألانيا سبور",
+    "away_logo": "https://media.api-sports.io/football/teams/996.png",
+    "time": "٦:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 1
+   },
+   {
+    "league": "كأس الكونفدرالية الأفريقية",
+    "lg_logo": "https://media.api-sports.io/football/leagues/20.png",
+    "home": "أول أغوستو",
+    "home_logo": "https://media.api-sports.io/football/teams/4913.png",
+    "away": "أسيك كارا",
+    "away_logo": "https://media.api-sports.io/football/teams/6424.png",
+    "time": "٦:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 0
+   },
+   {
+    "league": "دوري أبطال أفريقيا",
+    "lg_logo": "https://media.api-sports.io/football/leagues/12.png",
+    "home": "الزمالك",
+    "home_logo": "https://media.api-sports.io/football/teams/1040.png",
+    "away": "يانج أفريكانز",
+    "away_logo": "https://media.api-sports.io/football/teams/5370.png",
+    "time": "٦:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 3,
+    "as": 1
    }
   ]
  },
