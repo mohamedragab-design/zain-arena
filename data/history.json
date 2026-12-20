@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T11:16:36.732127Z",
+ "updated_at": "2026-12-20T11:53:02.533492Z",
  "dates": {
   "2026-12-07": [
    {
@@ -5367,7 +5367,7 @@
     "time": "١٢:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٤٣'",
+    "minute": "٥٤'",
     "hs": 1,
     "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/997.png",
@@ -5378,10 +5378,10 @@
     "home": "فيورنتينا",
     "away": "بولونيا",
     "time": "١:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٣'",
+    "hs": 1,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/502.png",
     "away_logo": "https://media.api-sports.io/football/teams/500.png"
