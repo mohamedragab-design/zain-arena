@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T11:53:00.885945Z",
+ "fetched_at": "2026-12-20T12:21:19.065378Z",
  "today": {
   "date": "2026-12-20",
   "live": [
@@ -13,8 +13,8 @@
     "time": "١٢:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "٥٤'",
-    "hs": 1,
+    "minute": "٨٤'",
+    "hs": 2,
     "as": 1,
     "stale": false
    },
@@ -28,7 +28,7 @@
     "time": "١:٣٠ م",
     "status": "live",
     "status_label": "مباشر الآن",
-    "minute": "١٣'",
+    "minute": "٤٣'",
     "hs": 1,
     "as": 0,
     "stale": false
