@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T03:07:06.988988Z",
+ "updated_at": "2026-12-20T04:03:27.374373Z",
  "dates": {
   "2026-12-07": [
    {
@@ -5684,6 +5684,73 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/544.png",
     "away_logo": "https://media.api-sports.io/football/teams/541.png"
+   }
+  ],
+  "2026-12-21": [
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الرياض",
+    "away": "الهلال",
+    "time": "٤:٤٥ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/10511.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2932.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الاتحاد السعودي",
+    "away": "الشباب",
+    "time": "٧:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/2938.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2940.png"
+   },
+   {
+    "league": "الدوري التركي",
+    "home": "طرابزون سبور",
+    "away": "كوجالي سبور",
+    "time": "٧:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/998.png",
+    "away_logo": "https://media.api-sports.io/football/teams/7411.png"
+   },
+   {
+    "league": "الدوري الإسباني",
+    "home": "أتلتيك بلباو",
+    "away": "ريال بيتيس",
+    "time": "١٠:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/531.png",
+    "away_logo": "https://media.api-sports.io/football/teams/543.png"
+   },
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "home": "تشيلسي",
+    "away": "أستون فيلا",
+    "time": "١٠:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/49.png",
+    "away_logo": "https://media.api-sports.io/football/teams/66.png"
    }
   ]
  }
