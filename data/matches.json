@@ -1,9 +1,8 @@
 {
- "fetched_at": "2026-12-20T10:21:23.039770Z",
+ "fetched_at": "2026-12-20T10:54:53.096854Z",
  "today": {
   "date": "2026-12-20",
-  "live": [],
-  "upcoming": [
+  "live": [
    {
     "league": "الدوري التركي",
     "lg_logo": "https://media.api-sports.io/football/leagues/203.png",
@@ -12,12 +11,15 @@
     "away": "جوروم",
     "away_logo": "https://media.api-sports.io/football/teams/6343.png",
     "time": "١٢:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٣'",
     "hs": 0,
-    "as": 0
-   },
+    "as": 0,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الإيطالي",
     "lg_logo": "https://media.api-sports.io/football/leagues/135.png",

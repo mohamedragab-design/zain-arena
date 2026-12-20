@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T10:21:25.663780Z",
+ "updated_at": "2026-12-20T10:54:55.564051Z",
  "dates": {
   "2026-12-07": [
    {
@@ -5365,9 +5365,9 @@
     "home": "جنتشلربيرليجي",
     "away": "جوروم",
     "time": "١٢:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٣'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/997.png",
