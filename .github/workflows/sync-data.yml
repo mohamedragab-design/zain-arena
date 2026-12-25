@@ -3,9 +3,7 @@ on:
   schedule:
     - cron: '*/30 * * * *'
   push:
-    paths:
-      - '.github/scripts/sync_data.py'
-      - '.github/workflows/sync-data.yml'
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: write
