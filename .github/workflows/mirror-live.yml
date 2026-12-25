@@ -1,4 +1,4 @@
-name: Mirror news and previews from the live site
+name: Mirror articles, news and previews from the live site
 on:
   push:
     branches: [main]
@@ -21,6 +21,19 @@ jobs:
         run: |
           git config user.name "zainarena-mirror"
           git config user.email "mirror@zainarena.site"
-          git add news previews
-          git diff --cached --quiet || git commit -m "Mirror news and previews from the live site"
-          git push
+          git add articles news previews
+          if git diff --cached --quiet; then
+            echo "nothing to mirror"
+            exit 0
+          fi
+          git commit -m "Mirror articles, news and previews from the live site"
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            echo "push rejected, rebasing (attempt $attempt)"
+            git pull --rebase --autostash || true
+            sleep 5
+          done
+          echo "could not push after 3 attempts"
+          exit 1
