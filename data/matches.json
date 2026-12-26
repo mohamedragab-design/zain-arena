@@ -1,12 +1,6 @@
 {
- "fetched_at": "2026-12-25T20:28:00.860995Z",
+ "fetched_at": "2026-12-26T00:23:02.592672Z",
  "today": {
-  "date": "2026-12-25",
-  "live": [],
-  "upcoming": [],
-  "finished": []
- },
- "tomorrow": {
   "date": "2026-12-26",
   "live": [],
   "upcoming": [
@@ -109,6 +103,12 @@
     "as": 0
    }
   ],
+  "finished": []
+ },
+ "tomorrow": {
+  "date": "2026-12-27",
+  "live": [],
+  "upcoming": [],
   "finished": []
  }
 }
