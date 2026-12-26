@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T00:23:04.374868Z",
+ "updated_at": "2026-12-26T06:20:20.290137Z",
  "dates": {
   "2026-12-07": [
    {
@@ -5409,6 +5409,86 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/34.png",
     "away_logo": "https://media.api-sports.io/football/teams/50.png"
+   }
+  ],
+  "2026-12-27": [
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "home": "كوفنتري",
+    "away": "تشيلسي",
+    "time": "٤:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1346.png",
+    "away_logo": "https://media.api-sports.io/football/teams/49.png"
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "إنبي",
+    "away": "البنك الأهلي",
+    "time": "٥:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1037.png",
+    "away_logo": "https://media.api-sports.io/football/teams/15570.png"
+   },
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "home": "مانشستر يونايتد",
+    "away": "نوتنغهام فورست",
+    "time": "٦:٣٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/33.png",
+    "away_logo": "https://media.api-sports.io/football/teams/65.png"
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "مودرن سبورت",
+    "away": "المصري البورسعيدي",
+    "time": "٨:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/16431.png",
+    "away_logo": "https://media.api-sports.io/football/teams/1031.png"
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "بيراميدز",
+    "away": "الزمالك",
+    "time": "٨:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1036.png",
+    "away_logo": "https://media.api-sports.io/football/teams/1040.png"
+   },
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "home": "كريستال بالاس",
+    "away": "أرسنال",
+    "time": "٩:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/52.png",
+    "away_logo": "https://media.api-sports.io/football/teams/42.png"
    }
   ]
  }

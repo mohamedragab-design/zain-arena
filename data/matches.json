@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T00:23:02.592672Z",
+ "fetched_at": "2026-12-26T06:20:18.745074Z",
  "today": {
   "date": "2026-12-26",
   "live": [],
@@ -108,7 +108,92 @@
  "tomorrow": {
   "date": "2026-12-27",
   "live": [],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
+    "home": "كوفنتري",
+    "home_logo": "https://media.api-sports.io/football/teams/1346.png",
+    "away": "تشيلسي",
+    "away_logo": "https://media.api-sports.io/football/teams/49.png",
+    "time": "٤:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "إنبي",
+    "home_logo": "https://media.api-sports.io/football/teams/1037.png",
+    "away": "البنك الأهلي",
+    "away_logo": "https://media.api-sports.io/football/teams/15570.png",
+    "time": "٥:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0
+   },
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
+    "home": "مانشستر يونايتد",
+    "home_logo": "https://media.api-sports.io/football/teams/33.png",
+    "away": "نوتنغهام فورست",
+    "away_logo": "https://media.api-sports.io/football/teams/65.png",
+    "time": "٦:٣٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "مودرن سبورت",
+    "home_logo": "https://media.api-sports.io/football/teams/16431.png",
+    "away": "المصري البورسعيدي",
+    "away_logo": "https://media.api-sports.io/football/teams/1031.png",
+    "time": "٨:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "بيراميدز",
+    "home_logo": "https://media.api-sports.io/football/teams/1036.png",
+    "away": "الزمالك",
+    "away_logo": "https://media.api-sports.io/football/teams/1040.png",
+    "time": "٨:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0
+   },
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
+    "home": "كريستال بالاس",
+    "home_logo": "https://media.api-sports.io/football/teams/52.png",
+    "away": "أرسنال",
+    "away_logo": "https://media.api-sports.io/football/teams/42.png",
+    "time": "٩:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0
+   }
+  ],
   "finished": []
  }
 }
