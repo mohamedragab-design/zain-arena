@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T13:30:48.169202Z",
+ "updated_at": "2026-12-26T18:30:30.668162Z",
  "dates": {
   "2026-12-07": [
    {
@@ -5321,79 +5321,14 @@
   "2026-12-26": [
    {
     "league": "الدوري الإنجليزي الممتاز",
-    "home": "أستون فيلا",
-    "away": "ليدز",
-    "time": "٢:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "HT",
-    "hs": 2,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/66.png",
-    "away_logo": "https://media.api-sports.io/football/teams/63.png"
-   },
-   {
-    "league": "الدوري الإنجليزي الممتاز",
-    "home": "إيفرتون",
-    "away": "سندرلاند",
-    "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/45.png",
-    "away_logo": "https://media.api-sports.io/football/teams/746.png"
-   },
-   {
-    "league": "الدوري الإنجليزي الممتاز",
-    "home": "فولهام",
-    "away": "برايتون",
-    "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/36.png",
-    "away_logo": "https://media.api-sports.io/football/teams/51.png"
-   },
-   {
-    "league": "الدوري الإنجليزي الممتاز",
-    "home": "إبسويتش",
-    "away": "برينتفورد",
-    "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/57.png",
-    "away_logo": "https://media.api-sports.io/football/teams/55.png"
-   },
-   {
-    "league": "الدوري الإنجليزي الممتاز",
-    "home": "توتنهام",
-    "away": "بورنموث",
-    "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/47.png",
-    "away_logo": "https://media.api-sports.io/football/teams/35.png"
-   },
-   {
-    "league": "الدوري الإنجليزي الممتاز",
     "home": "هال سيتي",
     "away": "ليفربول",
     "time": "٧:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "HT",
     "hs": 0,
-    "as": 0,
+    "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/64.png",
     "away_logo": "https://media.api-sports.io/football/teams/40.png"
    },
@@ -5409,6 +5344,71 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/34.png",
     "away_logo": "https://media.api-sports.io/football/teams/50.png"
+   },
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "home": "أستون فيلا",
+    "away": "ليدز",
+    "time": "٢:٣٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/66.png",
+    "away_logo": "https://media.api-sports.io/football/teams/63.png"
+   },
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "home": "إيفرتون",
+    "away": "سندرلاند",
+    "time": "٥:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 2,
+    "home_logo": "https://media.api-sports.io/football/teams/45.png",
+    "away_logo": "https://media.api-sports.io/football/teams/746.png"
+   },
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "home": "فولهام",
+    "away": "برايتون",
+    "time": "٥:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 4,
+    "home_logo": "https://media.api-sports.io/football/teams/36.png",
+    "away_logo": "https://media.api-sports.io/football/teams/51.png"
+   },
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "home": "إبسويتش",
+    "away": "برينتفورد",
+    "time": "٥:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/57.png",
+    "away_logo": "https://media.api-sports.io/football/teams/55.png"
+   },
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "home": "توتنهام",
+    "away": "بورنموث",
+    "time": "٥:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/47.png",
+    "away_logo": "https://media.api-sports.io/football/teams/35.png"
    }
   ],
   "2026-12-27": [
