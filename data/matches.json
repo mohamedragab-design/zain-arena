@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T02:03:44.326852Z",
+ "fetched_at": "2026-12-27T09:03:34.698557Z",
  "today": {
   "date": "2026-12-27",
   "live": [],
@@ -94,7 +94,64 @@
  "tomorrow": {
   "date": "2026-12-28",
   "live": [],
-  "upcoming": [],
+  "upcoming": [
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "الجونة",
+    "home_logo": "https://media.api-sports.io/football/teams/1574.png",
+    "away": "غزل المحلة",
+    "away_logo": "https://media.api-sports.io/football/teams/13819.png",
+    "time": "٥:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "المقاولون العرب",
+    "home_logo": "https://media.api-sports.io/football/teams/1575.png",
+    "away": "أبو قير للأسمدة",
+    "away_logo": "https://media.api-sports.io/football/teams/15731.png",
+    "time": "٥:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "أولمبيك القناة",
+    "home_logo": "https://media.api-sports.io/football/teams/13822.png",
+    "away": "بتروجيت",
+    "away_logo": "https://media.api-sports.io/football/teams/1041.png",
+    "time": "٨:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
+    "home": "الأهلي",
+    "home_logo": "https://media.api-sports.io/football/teams/1577.png",
+    "away": "الاتحاد السكندري",
+    "away_logo": "https://media.api-sports.io/football/teams/1572.png",
+    "time": "٨:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0
+   }
+  ],
   "finished": []
  }
 }

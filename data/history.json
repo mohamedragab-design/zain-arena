@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T02:03:46.430020Z",
+ "updated_at": "2026-12-27T09:03:36.596645Z",
  "dates": {
   "2026-12-07": [
    {
@@ -5227,6 +5227,60 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/52.png",
     "away_logo": "https://media.api-sports.io/football/teams/42.png"
+   }
+  ],
+  "2026-12-28": [
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "الجونة",
+    "away": "غزل المحلة",
+    "time": "٥:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1574.png",
+    "away_logo": "https://media.api-sports.io/football/teams/13819.png"
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "المقاولون العرب",
+    "away": "أبو قير للأسمدة",
+    "time": "٥:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1575.png",
+    "away_logo": "https://media.api-sports.io/football/teams/15731.png"
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "أولمبيك القناة",
+    "away": "بتروجيت",
+    "time": "٨:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/13822.png",
+    "away_logo": "https://media.api-sports.io/football/teams/1041.png"
+   },
+   {
+    "league": "الدوري المصري الممتاز",
+    "home": "الأهلي",
+    "away": "الاتحاد السكندري",
+    "time": "٨:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1577.png",
+    "away_logo": "https://media.api-sports.io/football/teams/1572.png"
    }
   ]
  }
