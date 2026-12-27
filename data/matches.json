@@ -1,23 +1,8 @@
 {
- "fetched_at": "2026-12-27T09:03:34.698557Z",
+ "fetched_at": "2026-12-27T16:24:52.694300Z",
  "today": {
   "date": "2026-12-27",
-  "live": [],
-  "upcoming": [
-   {
-    "league": "الدوري الإنجليزي الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
-    "home": "كوفنتري",
-    "home_logo": "https://media.api-sports.io/football/teams/1346.png",
-    "away": "تشيلسي",
-    "away_logo": "https://media.api-sports.io/football/teams/49.png",
-    "time": "٤:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
-   },
+  "live": [
    {
     "league": "الدوري المصري الممتاز",
     "lg_logo": "https://media.api-sports.io/football/leagues/233.png",
@@ -26,12 +11,15 @@
     "away": "البنك الأهلي",
     "away_logo": "https://media.api-sports.io/football/teams/15570.png",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
-   },
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٤٧'",
+    "hs": 1,
+    "as": 0,
+    "stale": false
+   }
+  ],
+  "upcoming": [
    {
     "league": "الدوري الإنجليزي الممتاز",
     "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
@@ -89,7 +77,22 @@
     "as": 0
    }
   ],
-  "finished": []
+  "finished": [
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
+    "home": "كوفنتري",
+    "home_logo": "https://media.api-sports.io/football/teams/1346.png",
+    "away": "تشيلسي",
+    "away_logo": "https://media.api-sports.io/football/teams/49.png",
+    "time": "٤:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 1,
+    "as": 3
+   }
+  ]
  },
  "tomorrow": {
   "date": "2026-12-28",
