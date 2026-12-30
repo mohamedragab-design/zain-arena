@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T03:07:21.040688Z",
+ "updated_at": "2026-12-30T10:59:24.378872Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4499,6 +4499,73 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/57.png",
     "away_logo": "https://media.api-sports.io/football/teams/49.png"
+   }
+  ],
+  "2026-12-31": [
+   {
+    "league": "كأس مصر",
+    "home": "بيراميدز",
+    "away": "البنك الأهلي",
+    "time": "٣:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1036.png",
+    "away_logo": "https://media.api-sports.io/football/teams/15570.png"
+   },
+   {
+    "league": "كأس مصر",
+    "home": "الزمالك",
+    "away": "إنبي",
+    "time": "٣:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1040.png",
+    "away_logo": "https://media.api-sports.io/football/teams/1037.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الاتفاق",
+    "away": "الفيحاء",
+    "time": "٣:١٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/2934.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2944.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الخلود",
+    "away": "الحزم",
+    "time": "٥:١٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/10509.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2945.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "الاتحاد السعودي",
+    "away": "التعاون",
+    "time": "٧:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/2938.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2936.png"
    }
   ]
  }
