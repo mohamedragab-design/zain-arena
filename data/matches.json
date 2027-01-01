@@ -1,87 +1,6 @@
 {
- "fetched_at": "2027-01-01T16:57:59.910111Z",
+ "fetched_at": "2027-01-01T22:31:27.627638Z",
  "today": {
-  "date": "2027-01-01",
-  "live": [
-   {
-    "league": "كأس مصر",
-    "lg_logo": "https://media.api-sports.io/football/leagues/714.png",
-    "home": "الأهلي",
-    "home_logo": "https://media.api-sports.io/football/teams/1577.png",
-    "away": "بتروجيت",
-    "away_logo": "https://media.api-sports.io/football/teams/1041.png",
-    "time": "٥:٠٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "٨٢'",
-    "hs": 0,
-    "as": 0,
-    "stale": false
-   },
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "النصر",
-    "home_logo": "https://media.api-sports.io/football/teams/2939.png",
-    "away": "الهلال",
-    "away_logo": "https://media.api-sports.io/football/teams/2932.png",
-    "time": "٦:٣٠ م",
-    "status": "live",
-    "status_label": "مباشر الآن",
-    "minute": "١٥'",
-    "hs": 0,
-    "as": 0,
-    "stale": false
-   }
-  ],
-  "upcoming": [
-   {
-    "league": "الدوري الإنجليزي الممتاز",
-    "lg_logo": "https://media.api-sports.io/football/leagues/39.png",
-    "home": "ليدز",
-    "home_logo": "https://media.api-sports.io/football/teams/63.png",
-    "away": "إيفرتون",
-    "away_logo": "https://media.api-sports.io/football/teams/45.png",
-    "time": "١٠:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0
-   }
-  ],
-  "finished": [
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "أبها",
-    "home_logo": "https://media.api-sports.io/football/teams/2951.png",
-    "away": "الفتح",
-    "away_logo": "https://media.api-sports.io/football/teams/2931.png",
-    "time": "٢:٥٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 2,
-    "as": 0
-   },
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "نيوم",
-    "home_logo": "https://media.api-sports.io/football/teams/10513.png",
-    "away": "الأهلي السعودي",
-    "away_logo": "https://media.api-sports.io/football/teams/2929.png",
-    "time": "٤:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 2,
-    "as": 2
-   }
-  ]
- },
- "tomorrow": {
   "date": "2027-01-02",
   "live": [],
   "upcoming": [
@@ -422,6 +341,12 @@
     "as": 0
    }
   ],
+  "finished": []
+ },
+ "tomorrow": {
+  "date": "2027-01-03",
+  "live": [],
+  "upcoming": [],
   "finished": []
  }
 }
