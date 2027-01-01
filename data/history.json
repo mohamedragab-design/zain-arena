@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T08:42:49.433413Z",
+ "updated_at": "2027-01-01T16:58:01.683865Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4449,39 +4449,13 @@
   ],
   "2027-01-01": [
    {
-    "league": "دوري روشن السعودي",
-    "home": "أبها",
-    "away": "الفتح",
-    "time": "٢:٥٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/2951.png",
-    "away_logo": "https://media.api-sports.io/football/teams/2931.png"
-   },
-   {
-    "league": "دوري روشن السعودي",
-    "home": "نيوم",
-    "away": "الأهلي السعودي",
-    "time": "٤:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
-    "hs": 0,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/10513.png",
-    "away_logo": "https://media.api-sports.io/football/teams/2929.png"
-   },
-   {
     "league": "كأس مصر",
     "home": "الأهلي",
     "away": "بتروجيت",
     "time": "٥:٠٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "٨٢'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/1577.png",
@@ -4492,9 +4466,9 @@
     "home": "النصر",
     "away": "الهلال",
     "time": "٦:٣٠ م",
-    "status": "scheduled",
-    "status_label": "لاحقاً اليوم",
-    "minute": null,
+    "status": "live",
+    "status_label": "مباشر الآن",
+    "minute": "١٥'",
     "hs": 0,
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/2939.png",
@@ -4512,6 +4486,32 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/63.png",
     "away_logo": "https://media.api-sports.io/football/teams/45.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "أبها",
+    "away": "الفتح",
+    "time": "٢:٥٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/2951.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2931.png"
+   },
+   {
+    "league": "دوري روشن السعودي",
+    "home": "نيوم",
+    "away": "الأهلي السعودي",
+    "time": "٤:٠٠ م",
+    "status": "finished",
+    "status_label": "انتهت",
+    "minute": null,
+    "hs": 2,
+    "as": 2,
+    "home_logo": "https://media.api-sports.io/football/teams/10513.png",
+    "away_logo": "https://media.api-sports.io/football/teams/2929.png"
    }
   ],
   "2027-01-02": [
