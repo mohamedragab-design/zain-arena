@@ -1,83 +1,6 @@
 {
- "fetched_at": "2026-12-31T20:17:53.014382Z",
+ "fetched_at": "2027-01-01T01:28:28.884507Z",
  "today": {
-  "date": "2026-12-31",
-  "live": [],
-  "upcoming": [],
-  "finished": [
-   {
-    "league": "كأس مصر",
-    "lg_logo": "https://media.api-sports.io/football/leagues/714.png",
-    "home": "بيراميدز",
-    "home_logo": "https://media.api-sports.io/football/teams/1036.png",
-    "away": "البنك الأهلي",
-    "away_logo": "https://media.api-sports.io/football/teams/15570.png",
-    "time": "٣:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 1,
-    "as": 0
-   },
-   {
-    "league": "كأس مصر",
-    "lg_logo": "https://media.api-sports.io/football/leagues/714.png",
-    "home": "الزمالك",
-    "home_logo": "https://media.api-sports.io/football/teams/1040.png",
-    "away": "إنبي",
-    "away_logo": "https://media.api-sports.io/football/teams/1037.png",
-    "time": "٣:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 0,
-    "as": 1
-   },
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "الاتفاق",
-    "home_logo": "https://media.api-sports.io/football/teams/2934.png",
-    "away": "الفيحاء",
-    "away_logo": "https://media.api-sports.io/football/teams/2944.png",
-    "time": "٣:١٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 2,
-    "as": 1
-   },
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "الخلود",
-    "home_logo": "https://media.api-sports.io/football/teams/10509.png",
-    "away": "الحزم",
-    "away_logo": "https://media.api-sports.io/football/teams/2945.png",
-    "time": "٥:١٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 1,
-    "as": 3
-   },
-   {
-    "league": "دوري روشن السعودي",
-    "lg_logo": "https://media.api-sports.io/football/leagues/307.png",
-    "home": "الاتحاد السعودي",
-    "home_logo": "https://media.api-sports.io/football/teams/2938.png",
-    "away": "التعاون",
-    "away_logo": "https://media.api-sports.io/football/teams/2936.png",
-    "time": "٧:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 2,
-    "as": 2
-   }
-  ]
- },
- "tomorrow": {
   "date": "2027-01-01",
   "live": [],
   "upcoming": [
@@ -152,6 +75,12 @@
     "as": 0
    }
   ],
+  "finished": []
+ },
+ "tomorrow": {
+  "date": "2027-01-02",
+  "live": [],
+  "upcoming": [],
   "finished": []
  }
 }

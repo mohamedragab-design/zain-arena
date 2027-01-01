@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T20:17:54.904829Z",
+ "updated_at": "2027-01-01T01:28:30.943613Z",
  "dates": {
   "2026-12-07": [
    {
@@ -1482,60 +1482,6 @@
     "as": 1,
     "home_logo": "https://media.api-sports.io/football/teams/529.png",
     "away_logo": "https://media.api-sports.io/football/teams/530.png"
-   }
-  ],
-  "2026-12-01": [
-   {
-    "league": "كأس الرابطة المصرية",
-    "home": "البنك الأهلي",
-    "away": "سموحة",
-    "time": "٥:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 1,
-    "as": 1,
-    "home_logo": "https://media.api-sports.io/football/teams/15570.png",
-    "away_logo": "https://media.api-sports.io/football/teams/1044.png"
-   },
-   {
-    "league": "كأس الرابطة المصرية",
-    "home": "بيراميدز",
-    "away": "مودرن سبورت",
-    "time": "٨:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 4,
-    "as": 2,
-    "home_logo": "https://media.api-sports.io/football/teams/1036.png",
-    "away_logo": "https://media.api-sports.io/football/teams/16431.png"
-   },
-   {
-    "league": "كأس الكونفدرالية الأفريقية",
-    "home": "شباب بلوزداد",
-    "away": "AC Douane",
-    "time": "٩:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 6,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/904.png",
-    "away_logo": "https://media.api-sports.io/football/teams/17924.png"
-   },
-   {
-    "league": "الدوري الإنجليزي الممتاز",
-    "home": "Coventry",
-    "away": "Ipswich",
-    "time": "١٠:٠٠ م",
-    "status": "finished",
-    "status_label": "انتهت",
-    "minute": null,
-    "hs": 2,
-    "as": 0,
-    "home_logo": "https://media.api-sports.io/football/teams/1346.png",
-    "away_logo": "https://media.api-sports.io/football/teams/57.png"
    }
   ],
   "2026-12-09": [
