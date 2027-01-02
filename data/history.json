@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T02:58:23.364041Z",
+ "updated_at": "2027-01-02T09:52:09.864175Z",
  "dates": {
   "2026-12-07": [
    {
@@ -4642,6 +4642,216 @@
     "as": 0,
     "home_logo": "https://media.api-sports.io/football/teams/540.png",
     "away_logo": "https://media.api-sports.io/football/teams/529.png"
+   }
+  ],
+  "2027-01-03": [
+   {
+    "league": "الدوري الإيطالي",
+    "home": "إنتر ميلان",
+    "away": "ساسولو",
+    "time": "١:٣٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/505.png",
+    "away_logo": "https://media.api-sports.io/football/teams/488.png"
+   },
+   {
+    "league": "الدوري الإسباني",
+    "home": "فياريال",
+    "away": "إشبيلية",
+    "time": "٣:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/533.png",
+    "away_logo": "https://media.api-sports.io/football/teams/536.png"
+   },
+   {
+    "league": "الدوري الإيطالي",
+    "home": "كومو",
+    "away": "ليتشي",
+    "time": "٤:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/895.png",
+    "away_logo": "https://media.api-sports.io/football/teams/867.png"
+   },
+   {
+    "league": "الدوري الإيطالي",
+    "home": "أودينيزي",
+    "away": "أتالانتا",
+    "time": "٤:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/494.png",
+    "away_logo": "https://media.api-sports.io/football/teams/499.png"
+   },
+   {
+    "league": "الدوري الفرنسي",
+    "home": "لومان",
+    "away": "ليون",
+    "time": "٤:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/1298.png",
+    "away_logo": "https://media.api-sports.io/football/teams/80.png"
+   },
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "home": "تشيلسي",
+    "away": "نيوكاسل",
+    "time": "٤:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/49.png",
+    "away_logo": "https://media.api-sports.io/football/teams/34.png"
+   },
+   {
+    "league": "الدوري الإسباني",
+    "home": "ريال مدريد",
+    "away": "خيتافي",
+    "time": "٥:١٥ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/541.png",
+    "away_logo": "https://media.api-sports.io/football/teams/546.png"
+   },
+   {
+    "league": "الدوري الفرنسي",
+    "home": "ليل",
+    "away": "ستراسبورج",
+    "time": "٦:١٥ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/79.png",
+    "away_logo": "https://media.api-sports.io/football/teams/95.png"
+   },
+   {
+    "league": "الدوري الفرنسي",
+    "home": "باريس إف سي",
+    "away": "لوهافر",
+    "time": "٦:١٥ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/114.png",
+    "away_logo": "https://media.api-sports.io/football/teams/111.png"
+   },
+   {
+    "league": "الدوري الإنجليزي الممتاز",
+    "home": "مانشستر سيتي",
+    "away": "توتنهام",
+    "time": "٦:٣٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/50.png",
+    "away_logo": "https://media.api-sports.io/football/teams/47.png"
+   },
+   {
+    "league": "الدوري الإيطالي",
+    "home": "بارما",
+    "away": "نابولي",
+    "time": "٧:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/523.png",
+    "away_logo": "https://media.api-sports.io/football/teams/492.png"
+   },
+   {
+    "league": "الدوري الإسباني",
+    "home": "مالقة",
+    "away": "إلتشي",
+    "time": "٧:٣٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/535.png",
+    "away_logo": "https://media.api-sports.io/football/teams/797.png"
+   },
+   {
+    "league": "الدوري الإسباني",
+    "home": "راسينج سانتاندير",
+    "away": "أتلتيك بلباو",
+    "time": "٧:٣٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/4665.png",
+    "away_logo": "https://media.api-sports.io/football/teams/531.png"
+   },
+   {
+    "league": "الدوري الإيطالي",
+    "home": "بولونيا",
+    "away": "يوفنتوس",
+    "time": "٩:٤٥ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/500.png",
+    "away_logo": "https://media.api-sports.io/football/teams/496.png"
+   },
+   {
+    "league": "الدوري الفرنسي",
+    "home": "لانس",
+    "away": "باريس سان جيرمان",
+    "time": "٩:٤٥ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/116.png",
+    "away_logo": "https://media.api-sports.io/football/teams/85.png"
+   },
+   {
+    "league": "الدوري الإسباني",
+    "home": "سيلتا فيغو",
+    "away": "ديبورتيفو لاكورونيا",
+    "time": "١٠:٠٠ م",
+    "status": "scheduled",
+    "status_label": "لاحقاً اليوم",
+    "minute": null,
+    "hs": 0,
+    "as": 0,
+    "home_logo": "https://media.api-sports.io/football/teams/538.png",
+    "away_logo": "https://media.api-sports.io/football/teams/544.png"
    }
   ]
  }
